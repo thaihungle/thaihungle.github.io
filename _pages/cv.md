@@ -1,0 +1,45 @@
+---
+layout: archive
+title: "CURRICULUM VITAE"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+
+{% include base_path %}
+<a href="../files/hungle_cv2021.pdf" itemprop="url">Full CV</a>
+## Education
+
+* *Deakin University*, Australia. **PhD.** in Information Technology, 2017-2020
+* *Hanoi University of Science and Technology*, Vietnam. **Master** in Computer Science (drop out), 2016-2017
+* *Hanoi University of Science and Technology*, Vietnam. **Bachelor** in Information Technology-Center for the Gifted Student, 2010-2015
+* *Hanoi Amsterdam High School for The Gifted Student*, Vietnam. Mathematics, graduate of 2010
+
+
+
+## Work experience
+
+* *Cinnamon AI*, Vietnam. AI Researcher, 2017-2019
+* *Viettel R&D*, Vietnam. Research Engineer, 2015-2017
+
+  
+
+## Publications
+
+  <ul>{% for post in site.publications reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+  
+## Talks
+
+  <ul>{% for post in site.talks reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+  
+## Teaching
+
+  <ul>{% for post in site.teaching reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+  

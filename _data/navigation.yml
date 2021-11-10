@@ -1,0 +1,27 @@
+# main links links
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Preprints"
+    url: /preprints/
+
+  - title: "Talks"
+    url: /talks/    
+
+  - title: "Teaching"
+    url: /teaching/  
+
+  - title: "Professional Services"
+    url: /prof_services/  
+  
+  - title: "Grants/Awards"
+    url: /grants/
+
+  - title: "Blog Posts"
+    url: /year-archive/
+    
+  - title: "CV"
+    url: /cv/
+    
+

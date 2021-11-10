@@ -1,0 +1,15 @@
+---
+title: "Grants and Awards"
+excerpt: "Grants"
+permalink: /grants/
+author_profile: true
+---
+## Grants
+- *Elucidating Human Brain Connectivity Through Deep Learning and Network Analysis*, **Mini ARC Analog Programme (MAAP)**, *25K AUD* + 1 PhD scholarship. Role: (PI) Design deep learning models, 2021-2023
+
+## Awards
+- <a href="https://www.deakin.edu.au/students/studying/awards-and-recognition/research-prizes-awards-and-medals/alfred-deakin-medals-for-doctoral-theses" target="_blank">Alfred Deakin Medals for Doctoral Theses</a>, *2K AUD*, 2020
+- <a href="https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs" target="_blank">PhD Scholarship at Deakin University</a>, *28K AUD* + monthly stipends, 2017
+
+
+

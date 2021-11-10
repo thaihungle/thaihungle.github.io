@@ -1,0 +1,31 @@
+---
+permalink: /
+title: "Homepage of Dr. Hung Le"
+excerpt: "About me"
+author_profile: true
+redirect_from: 
+  - /about/
+  - /about.html
+---
+## About
+I am Hưng, a postdoctoral research fellow at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
+<a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>. 
+
+## My Research
+My current research focus is machine learning, deep learning and artificial memory. Inspired by biological systems and traditional computer architectures, I deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. In particular, I am keen to invent new deep models with access to artificial neural memory and have created a body of work in advancing this area including multi-modal and generative memory, theoretical foundation for memory operations, general-proposed neural computers and memory-based reinforcement learning agents. Applications include health, dialog system, reinforcement learning, machine reasoning and natural language processing.
+
+## Current Projects
+- <a href="/posts/2021-11-10-Arch">**Neural Memory Architecture**</a> <br>
+*Construct cognitive architectures using deep neural networks* 
+- <a href="/posts/2021-11-10-MemRL">**Lean Reinforcement Learning**</a> <br>
+*Endow RL agents with memory to achieve sample-efficiency* 
+- <a href="/posts/2021-11-10-HAI">**Human-AI Symbiosis**</a> <br>
+*Build trustworthy AI agents that are aware of human's needs* 
+
+<a href="https://a2i2.deakin.edu.au/study-with-us/" target="_blank">*For PhD students*</a> 
+
+## Past Topics
+- **Memory and Attention in Deep Learning** (my PhD at Deakin University, 2017-2020)
+<a href="files/thesis_main.pdf">**PhD. Thesis**</a>
+- **Graphical & Topic Model** (when I did Master at HUST, 2016-2017 dropout)
+- **Fuzzy Logics** (when I did Bachelor Honours at HUST, 2015)
