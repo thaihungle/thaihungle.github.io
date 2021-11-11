@@ -20,6 +20,7 @@ redirect_from:
 
 ## Work experience
 
+* *Deakin University*, Australia. Associate Research Fellow, 2019-2021
 * *Cinnamon AI*, Vietnam. AI Researcher, 2017-2019
 * *Viettel R&D*, Vietnam. Research Engineer, 2015-2017
 

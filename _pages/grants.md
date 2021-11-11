@@ -1,4 +1,5 @@
 ---
+layout: archive
 title: "Grants and Awards"
 excerpt: "Grants"
 permalink: /grants/

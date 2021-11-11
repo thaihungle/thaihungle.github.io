@@ -13,7 +13,12 @@ layout: default
 {% endif %}
 
 <div id="main" role="main">
-  {% include sidebar.html %}
+  {% if page.url == "/cv/" %}
+  	{% include sidebar.html %}
+  {% endif %}
+  {% if page.url != "/cv/" %}
+  	{% include sidebar2.html %}
+  {% endif %}
 
   <div class="archive">
     {% unless page.header.overlay_color or page.header.overlay_image %}

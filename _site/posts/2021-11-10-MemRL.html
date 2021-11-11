@@ -52,7 +52,7 @@
 
 
   <meta property="og:type" content="article">
-  <meta property="article:published_time" content="2021-11-10T00:00:00-08:00">
+  <meta property="article:published_time" content="2021-11-11T00:00:00-08:00">
 
 
 
@@ -216,8 +216,6 @@
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Australia</li>
       
       
-        <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Deakin University</li>
-      
       
       
         <li><a href="mailto:thai.le(_at_)deakin.edu.au"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
@@ -269,7 +267,7 @@
   <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
     <meta itemprop="headline" content="Lean Reinforcement Learning">
     <meta itemprop="description" content="Current RL is inefficient">
-    <meta itemprop="datePublished" content="November 10, 2021">
+    <meta itemprop="datePublished" content="November 11, 2021">
     
 
     <div class="page__inner-wrap">
@@ -282,15 +280,15 @@
 
 
   
-	  less than 1 minute read
+	  1 minute read
 	
 </p>
           
         
         
         
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2021-11-10T00:00:00-08:00">November 10, 2021</time></p>
-        
+          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2021-11-11T00:00:00-08:00">November 11, 2021</time></p>   
+     
         
              
         
@@ -301,7 +299,19 @@
       <section class="page__content" itemprop="text">
         <h2 id="current-rl-is-inefficient">Current RL is inefficient</h2>
 
-<p>Despite huge successes on breaking human records, current training of RL agents is prohibitively expensive in terms of time, GPUs, and samples.</p>
+<p>Despite huge successes on breaking human records, current training of RL agents is prohibitively expensive in terms of time, GPUs, and samples. For examples, it requires hundreds of millions or even billions environment steps to reach human-level performance on Atari games-a common benchmark in modern RL. That is only doable with simulation, not real-world problems like robotics or industrial planning. The problem of sample-inefficiency is exacerbated in real environments, which can be stochastic, partially observable, noisy or long-term.  Another issue is model complexity. RL algorithms are getting more complicated, coupled with numerous hyperparameters that need to be tuned carefully. That again accelerates the cost of training RL agents.</p>
+
+<center><img src="/images/blogs/rl.svg" /><br /><i>Reinforcement Learning (source: Wikipedia)</i><br /></center>
+
+<h2 id="memory-is-the-key-for-sample-efficiency">Memory is the key for sample-efficiency</h2>
+
+<p>One typical example of memory usage in RL is replay buffer. Firstly introduced in Deep Q-Networks, the replay buffer stores past observations (transitions) to build a database for training the value network via supervised learning. This does not enable sample-efficiency immediately, however, since training networks with gradient descent is slow, and low-quality value networks often induces unreasonable policies. A complementary solution is to augment the training with explicit working or episodic memory. Working memory helps most in partially observable setting by maintaining trajectory history that is critical to making decision in late timesteps. In a different light, episodic memory enables quick utilization of past good behaviors, directly encouraging taking actions that ripe high rewards in the past. Both are beneficial to reduce training complexity.</p>
+
+<h2 id="some-of-our-works-on-this-topic">Some of our works on this topic</h2>
+
+<ul>
+  <li><a href="/publication/2021-11-08-MBEC"><em>Model-Based Episodic Memory Induces Dynamic Hybrid Controls</em></a> <br /></li>
+</ul>
 
 
         
@@ -495,11 +505,10 @@
       <li><a href="http://github.com/thaihungle"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
     
     
-    <li><a href="http://localhost:4000/feed.xml"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a></li>
   </ul>
 </div>
 
-<div class="page__footer-copyright">&copy; 2021 Hung Le. Powered by <a href="http://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+<div class="page__footer-copyright">&copy; 2021 Hung Le.</div>
 
       </footer>
     </div>

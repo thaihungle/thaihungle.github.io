@@ -84,7 +84,7 @@ author:
   avatar           : "icon.jpg"
   bio              : "Research Fellow at A2I2, Deakin University, VIC, Australia."
   location         : "Australia"
-  employer         : Deakin University
+  employer         : #Deakin University
   googlescholar    : "https://scholar.google.com.au/citations?user=q2HbxngAAAAJ&hl=en"
   email            : "thai.le(_at_)deakin.edu.au"
   researchgate     :  "https://www.researchgate.net/profile/Hung-Le-8"

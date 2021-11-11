@@ -1,4 +1,5 @@
 ---
+layout: archive
 title: "Professional Services"
 excerpt: "Services"
 permalink: /prof_services/
