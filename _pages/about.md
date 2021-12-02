@@ -26,7 +26,7 @@ My current research focus is machine learning, deep learning and artificial memo
 
 ## Past Topics
 - **Memory and Attention in Deep Learning** (my PhD at Deakin University, 2017-2020)
-<a href="files/thesis_main.pdf">**PhD. Thesis**</a>
+<a href="files/thesis_main.pdf">**PhD. Thesis**</a>. My great supervisors: <a href="https://truyentran.github.io" target="_blank">A/Prof.  Truyen Tran</a> and <a href="https://svethav.github.io" target="_blank">Prof.  Svetha Venkatesh</a>
 - **Graphical & Topic Model** (when I did Master at HUST, 2016-2017 dropout)
 - **Kalman Filter & Optimal Control** (when I worked at Viettel R&D, 2015-2017)
 - **Fuzzy Logics** (when I did Bachelor Honours at HUST, 2015)
