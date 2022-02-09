@@ -14,9 +14,15 @@ layout: default
 
 <div id="main" role="main">
   {% if page.url == "/cv/" %}
-  	{% include sidebar.html %}
+  	{% include sidebar4.html %}
   {% endif %}
-  {% if page.url != "/cv/" %}
+  {% if page.url == "/publications/" %}
+  	{% include sidebar3.html %}
+  {% endif %}
+  {% if page.url == "/preprints/" %}
+  	{% include sidebar5.html %}
+  {% endif %}
+  {% if page.url != "/cv/" and page.url != "/publications/" and page.url != "/preprints/" %}
   	{% include sidebar2.html %}
   {% endif %}
 
