@@ -22,7 +22,7 @@ My current research focus is machine learning, deep learning and artificial memo
 - <a href="/posts/2021-11-10-HAI">**Human-AI Symbiosis**</a> <br>
 *Build trustworthy AI agents that are aware of human's needs* 
 
-<a href="https://a2i2.deakin.edu.au/study-with-us/" target="_blank">*For PhD students*</a> 
+<a href="https://a2i2.deakin.edu.au/study-with-us/" target="_blank">*For PhD students*</a>. I am looking for 1-2 PhD students who want to work directly with me on neural memory or reinforcement learning topics. Ping me if you find it interesting.  
 
 ## Past Topics
 - **Memory and Attention in Deep Learning** (my PhD at Deakin University, 2017-2020)
