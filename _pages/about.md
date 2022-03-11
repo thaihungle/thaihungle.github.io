@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 ## About
-I am Hưng, a postdoctoral research fellow at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
+I am Hưng, a research lecturer at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
 <a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>. 
 
 ## My Research
