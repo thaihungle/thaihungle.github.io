@@ -12,7 +12,7 @@ I am Hưng, a research lecturer at <a href="http://a2i2.deakin.edu.au" target="_
 <a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>. 
 
 ## My Research
-My current research focus is machine learning, deep learning and artificial memory. Inspired by biological systems and traditional computer architectures, I deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. In particular, I am keen to invent new deep models with access to artificial neural memory and have created a body of work in advancing this area including multi-modal and generative memory, theoretical foundation for memory operations, general-purpose neural computers and memory-based reinforcement learning agents. Applications include health, dialog system, reinforcement learning, machine reasoning and natural language processing.
+My current research focus is machine learning, deep learning and artificial memory. Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. In particular, I am keen to invent new deep models with access to artificial neural memory and have created a body of work in advancing this area including multi-modal and generative memory, theoretical foundation for memory operations, general-purpose neural computers and memory-based reinforcement learning agents. Applications include health, dialog system, reinforcement learning, machine reasoning and natural language processing.
 
 ## Current Projects
 - <a href="/posts/2021-11-10-Arch">**Neural Memory Architecture**</a> <br>
