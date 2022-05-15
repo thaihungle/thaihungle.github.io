@@ -1,5 +1,5 @@
 ---
-title: 'Neurocoder: Learning General-Purpose Computation Using Stored Neural Programs'
+title: 'Neurocoder: General-Purpose Computation Using Stored Neural Programs'
 collection: preprints
 permalink: /preprints/2022-05-16-Neurocoder
 excerpt: 'Authors: **Hung Le**, Svetha Venkatesh.<br><a href="https://arxiv.org/abs/2009.11443">Link</a>'
