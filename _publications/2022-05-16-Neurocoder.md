@@ -2,7 +2,7 @@
 title: 'Neurocoder: General-Purpose Computation Using Stored Neural Programs'
 collection: preprints
 permalink: /preprints/2022-05-16-Neurocoder
-excerpt: 'Authors: **Hung Le**, Svetha Venkatesh.<br><a href="https://arxiv.org/abs/2009.11443">Link</a>'
+excerpt: 'Authors: **Hung Le**, Svetha Venkatesh.<br><a href="files/Neurocoder.pdf">PDF</a>&bull;<a href="https://proceedings.mlr.press/v162/le22b/le22b.pdf">Link</a>'
 date: 2022-05-16
 venue: '<span style="color:blue">ICML (Spotlight)</span>'
 ---
