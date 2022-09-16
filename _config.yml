@@ -189,7 +189,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
-
+  lectures:
+    output: true
+    permalink: /:collection/:path/
 
 # Defaults
 defaults:
@@ -229,7 +231,7 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # preprints
+  # _preprints
   - scope:
       path: ""
       type: preprints
@@ -255,7 +257,17 @@ defaults:
       layout: talk
       author_profile: true
       share: true
-
+  # _lectures
+  - scope:
+      path: ""
+      type: lectures
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
 # Sass/SCSS
 sass:
   sass_dir: _sass

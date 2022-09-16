@@ -6,6 +6,9 @@ main:
   - title: "Preprints"
     url: /preprints/
 
+  - title: "Lectures"
+    url: /lectures/  
+
   - title: "Talks"
     url: /talks/    
 

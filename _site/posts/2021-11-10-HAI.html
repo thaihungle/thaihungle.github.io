@@ -167,6 +167,9 @@
             <li class="masthead__menu-item"><a href="http://localhost:4000/preprints/">Preprints</a></li>
           
             
+            <li class="masthead__menu-item"><a href="http://localhost:4000/lectures/">Lectures</a></li>
+          
+            
             <li class="masthead__menu-item"><a href="http://localhost:4000/talks/">Talks</a></li>
           
             
@@ -191,7 +194,11 @@
   </div>
 </div>
 
-    
+    <script
+  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"
+  type="text/javascript">
+</script>
+
 
 
 
@@ -230,14 +237,14 @@
 </p>
           
         
+
         
-        
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2021-11-13T00:00:00-08:00">November 13, 2021</time></p>   
+          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2021-11-13T00:00:00-08:00">November 13, 2021</time></p>
      
+
+
         
-             
-        
-    
+
         </header>
       
 
@@ -357,7 +364,155 @@
 
     <h2 class="archive__item-title" itemprop="headline">
       
-        <a href="http://localhost:4000/posts/2021-11-13-PM" rel="permalink">Program Memory
+        <a href="http://localhost:4000/posts/2022-07-12-PM_method2" rel="permalink">Program Memory: Method (part 2)
+</a>
+      
+    </h2>
+    
+    
+      <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> 
+
+
+  
+	  2 minute read
+	
+</p>
+    
+
+        
+         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2022-07-12T00:00:00-07:00">July 12, 2022</time></p>
+        
+
+    
+    <p class="archive__item-excerpt" itemprop="description"><p>When a human programmer codes, he often uses core libraries to construct his programs. Most of the time, the program memory stores these static libraries, and let big programs be created dynamically during computation.  The libraries are unitary components constructing bigger programs. Maintaining small and functionally independent sub-programs such as libraries encourage program utilisations since an immense program must refer to different libraries to complete its task. Indeed, it also eliminates redundancies as the stored programs-the core libraries are not overlapping each other.</p>
+
+</p>
+    
+    
+    
+
+  </article>
+</div>
+
+        
+          
+
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    
+
+    <h2 class="archive__item-title" itemprop="headline">
+      
+        <a href="http://localhost:4000/posts/2022-05-31-PM_method" rel="permalink">Program Memory: Method (part 1)
+</a>
+      
+    </h2>
+    
+    
+      <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> 
+
+
+  
+	  6 minute read
+	
+</p>
+    
+
+        
+         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2022-05-31T00:00:00-07:00">May 31, 2022</time></p>
+        
+
+    
+    <p class="archive__item-excerpt" itemprop="description"><p>A neural network uses its weight to compute inputs and return outputs as computation results. Hence, the weight can be viewed as the neural network’s program. If we maintain a program memory of different weights responsible for various computation functions, we have a neural Universal Turing Machine. Obvious scenarios where a Program Memory may help:</p>
+
+<ul>
+  <li>Multi-task learning</li>
+  <li>A complicated task that can be decomposed into sub-tasks</li>
+  <li>Continual learning</li>
+  <li>Adaptive learning</li>
+</ul>
+
+<h2 id="program-memory">Program Memory</h2>
+
+<p>A naïve approach treats each matrix weight of a neural network as a separate program and maintains the program memory as a 3d tensor. Formally, let $M_p\in R^{N\times w \times h}$ the program memory; we have $M_p(i)$ the $i$-th matrix weight $W\in R^{w \times h}$. $M_p$ can generally be just a list of weights of arbitrary sizes. However, we restrict $M_p$ to a tensor consisting of equal-size weights to compute fast with matrix multiplication.</p>
+
+<p>Given the program memory, we need a mechanism to compose the program used in the neural network $\mathcal{N}$ to compute some input $x$. Assume we have this program (a.k.a working program) $W_p$, the computation runs as $y=\mathcal{N}(x;W_p)$. The network can have multiple weights or layers, so we actually need numerous working programs such that $y=\mathcal{N}(x;W_p^1,W_p^2,..,W_p^K)$ where $K$ is the number of weights required.</p>
+
+<p>Now comes the core part of Program Memory: composing working program $W_p$. In computer programming, when we want to compute $x$, we call functions or programs that specialise in handling $x$. If we know $x$, we know $W_p$. Hence, the working program is also conditioned on the input $x$ as: $W_p=f(x;M_p)$. One simple way to compose the working program $W_p$ is using a linear combination of programs in $M_p$:
+\(W_p=\sum_{i=1}^N{w(i)M_p(i)}\tag{1}\)
+where the coefficients are generated by a neural network $w=g_\theta(x)$. This approach assumes that the network $g$ can learn to select the right program for $x$ <em>without</em> knowing the content of $M_p$. In the simple case of a single working program, it produces outputs:
+\(y=\mathcal{N}(x;\sum_{i=1}^N{w(i)M_p(i)})\tag{2}\)</p>
+
+<p><strong>Relation to Mixture of Experts</strong>. The above approach is closely related to a classic adaptive computing model named Mixture of Mixture of Experts (MoE;[1]). In MoE, the outputs of multiple neural networks (a.k.a programs) are linearly combined to compute $y$. Actually, they are equivalent when $\mathcal{N}$ is a single-layer neural network without any activation function. That is,
+\(y=\sum_{i=1}^N{w(i)M_p(i)}x\tag{3}\)
+However, the fundamental difference is that MoE combines the outputs while Program Memory combines the programs. The outcome will be so different as $\mathcal{N}$ becomes non-linear and complicated.</p>
+
+<h2 id="neural-stored-program-memory">Neural Stored-Program Memory</h2>
+
+<p>When a human programmer calls a function, it is unlikely that he doesn’t know anything about it.  At least, he knows the purpose of the function, its name and where to find it. Neural Stored-Program Memory (NSM; [2]) realizes this idea by associating each program with an identifier (a.k.a a key in data structure or an address in computer architecture). The program memory now becomes a key-value memory: $M_p={M_p^k\in R^{N\times d},M_p^v\in R^{N\times w \times h}}$ . The key-value binding creates an indirection in the program/functional space. To work with the program (value), we can refer to its identifier (key). NSM accesses the program key by attention mechanism to generate the attention weight $w$  as follows,
+\(w=\text{softmax}(\beta^p\frac{q^{p}\cdot\mathbf{M}^k_{p}(i)}{||q^{p}||\cdot||\mathbf{M}^k_{p}(i))||})\tag{4}\)
+where $q^p$ is the query and $\beta^p$ is the parameter controlling the sharpness of the softmax. They are generated by a neural network conditioned on $x$ :$q^p,\beta^p=g_\theta(x)$ . Given the weight $w$, NSM composes the working program in a similar manner as in Eq. (1):
+\(W_p={\sum_{i=1}^N}w_{t}^{p}\left(i\right)\mathbf{M}^v_{p}\left(i\right)\tag{5}\)</p>
+
+<p>Intuitively, if $w$  becomes a one-hot vector, we retrieve one of the $N$ programs in $M_p$ that can compute $x$. Most of the time, the working program will be a mixture of stored programs in $M_p$. This can be useful in a situation each program corresponds to some basic function, and we combine functions to compute complicated things (e.g. combining addition and multiplication programs to compute the expression $x=3\times5+6$).</p>
+
+<p><strong>Learning</strong>. There are two main components needed training. The first is the programs. Initialized randomly, the programs $M_p^v(i)$  and its keys $M_p^k(i)$ need training to work well with the data when they are accessed. The second is the routing network $g$ (also known as the program controller), which learns to select and combine relevant programs to produce working programs. By employing the attention mechanism, the whole system can be trained end-to-end using backpropagation.</p>
+
+<p>In the original paper [2], the program memory is used to provide working weights for the controller of the Neural Turing Machine [3]. Hence, equipped with Program Memory,  NTM becomes Neural Universal Turing Machine (NUTM, see Fig. 1).</p>
+
+<p><img src="/images/image-20220711185955617.png" alt="image-20220711185955617" style="zoom:67%;" /></p>
+
+<p><strong>Adaptive Program Selection</strong>. As the attention weights are generated from the input $x$, we expect the program changes as $x$ changes. For example, in a sequence $x_{1,..,T}$ where a sub-sequence $x_{1,..t}$ should be handled by one program (e.g. store them into data memory) and the other  $x_{t+1,T}$ handled by the other (e.g. sort them by values), we expect a big change in the attention pattern. As shown in Fig. 3, NUTM attends differently when the input sequence changes from encoding to decoding phase, leading to change in the controlling program and hence data addressing modes as expected.</p>
+
+<p><img src="/images/image-20220711200816863.png" alt="image-20220711200816863" style="zoom:80%;" /></p>
+
+<p><strong>Issues</strong>. Several prominent issues of Program Memory and the like are:</p>
+
+<ul>
+  <li>
+    <p><em>Program collapse</em>: there are multiple programs but only one or few are actually used. In other cases, the programs converge to the same weight. This will downgrade the capability of the universal neural network to a single-purpose model.</p>
+  </li>
+  <li>
+    <p><em>Perseveration</em>: the input changes, yet the program does not. This phenomenon can be attributed to a weak program controller which fails to respond to the change in the data.</p>
+  </li>
+  <li>
+    <p><em>Overparameterization</em>: the number of learnable parameters is redundant. As the current approaches treat a weight or a network as a program, the number of weights/networks scales as the program memory $M_p$ grows in size. The worst thing is that many parameters will be untouched and unshared, leading to inefficient learning and poor generalization. This can partially result in the program collapse. In <a href=" /posts/2022-07-12-PM_method2">the next article </a>, we will consider a potential solution for this issue.</p>
+  </li>
+</ul>
+
+<h3 id="reference">Reference</h3>
+<p>[1] Jacobs, R., Jordan, M. I., Nowlan. S. J. and Hinton, G. E. (1991) Adaptive mixtures of local experts. <em>Neural Computation</em>, 3, 79-87</p>
+
+<p>[2] Le, Hung, Truyen Tran, and Svetha Venkatesh. “Neural Stored-program Memory.” In <em>International Conference on Learning Representations</em>. 2019.</p>
+
+<p>[3] Graves, Alex, Greg Wayne, and Ivo Danihelka. “Neural turing machines.” <em>arXiv preprint arXiv:1410.5401</em> (2014).</p>
+
+</p>
+    
+    
+    
+
+  </article>
+</div>
+
+        
+          
+
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    
+
+    <h2 class="archive__item-title" itemprop="headline">
+      
+        <a href="http://localhost:4000/posts/2021-11-13-PM" rel="permalink">Program Memory: Introduction
 </a>
       
     </h2>
@@ -421,100 +576,6 @@
 
     
     <p class="archive__item-excerpt" itemprop="description"><p>Imagine this, you only have short-term memory. You can only remember what happen during the day, and when you wake up, your mind refreshes. Without long-term memory, you cannot remember even your birthday, your last month’s payment or where had you been last week. To survive, you must note down every thing, and re-learn these facts every morning.  That would be so inconvenient for dementia patients who suffer this kind of disease. In the same vein, if your mind only revolves around System 2 (slow and sophisticated), you will fail to think quickly and intuitively, and process life events effortfully. No matter how simple System 1, it is required and stands apart from System 2. It seems like a good model of memory should treat the memory as a bunch of modules, representing different functions and collaborating to deliver the desired outcome. Inspired by this observations, I wrote couple of papers based on multi-memory systems that analyze various aspects of memory functions such as item-relational storage, view/channel fusion, information encoder-decoder.</p>
-
-</p>
-    
-    
-    
-
-  </article>
-</div>
-
-        
-          
-
-
-
-
-
-<div class="grid__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    
-
-    <h2 class="archive__item-title" itemprop="headline">
-      
-        <a href="http://localhost:4000/posts/2021-11-13-MemRes" rel="permalink">Memory for Memorization and Reasoning
-</a>
-      
-    </h2>
-    
-    
-      <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> 
-
-
-  
-	  less than 1 minute read
-	
-</p>
-    
-
-        
-         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2021-11-13T00:00:00-08:00">November 13, 2021</time></p>
-        
-
-    
-    <p class="archive__item-excerpt" itemprop="description"><p>Check our papers:</p>
-<ul>
-  <li><a href="/publication/2019-01-08-LTRM"><strong>Learning to Remember More with Less Memorization</strong></a></li>
-  <li><a href="/publication/2020-08-11-SAM"><strong>Self-attentive Associative Memory</strong></a></li>
-</ul>
-
-</p>
-    
-    
-    
-
-  </article>
-</div>
-
-        
-          
-
-
-
-
-
-<div class="grid__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    
-
-    <h2 class="archive__item-title" itemprop="headline">
-      
-        <a href="http://localhost:4000/posts/2021-11-13-GenMem" rel="permalink">Deep Generative Memory
-</a>
-      
-    </h2>
-    
-    
-      <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> 
-
-
-  
-	  less than 1 minute read
-	
-</p>
-    
-
-        
-         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> Published:</strong> <time datetime="2021-11-13T00:00:00-08:00">November 13, 2021</time></p>
-        
-
-    
-    <p class="archive__item-excerpt" itemprop="description"><p>Check our papers:</p>
-<ul>
-  <li><a href="/publication/2018-11-18-VMED"><strong>Variational Memory Encoder-Decoder</strong></a></li>
-  <li><a href="/publication/2022-07-02-PGM"><strong>Generative Pseudo-Inverse Memory</strong></a></li>
-</ul>
 
 </p>
     
