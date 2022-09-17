@@ -1,0 +1,19 @@
+---
+layout: archive
+title: "Preprints"
+permalink: /preprints/
+author_profile: true
+---
+
+{% include base_path %}
+ {% assign posts_per_year = site.preprints | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for post in site.preprints reversed %}
+    {% assign year = post.date | date: "%Y" %}
+    {% for current_year in posts_per_year %}
+      {% if last_year != year and current_year.name == year %}
+ 	<h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }} ({{ current_year.size }})</h2>
+      {% endif %}
+    {% endfor %}
+    {% assign last_year = year %}
+  {% include archive-single.html %}
+{% endfor %}
