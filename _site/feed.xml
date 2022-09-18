@@ -1,24 +1,31 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2022-09-17T17:00:40-07:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Home</title><subtitle>Neurocoder</subtitle><author><name>Thai-Hung Le&lt;br&gt;(Lê Thái Hưng)</name><email>thai.le(_at_)deakin.edu.au</email></author><entry><title type="html">Program Memory: Method (part 2)</title><link href="http://localhost:4000/posts/2022-07-12-PM_method2" rel="alternate" type="text/html" title="Program Memory: Method (part 2)" /><published>2022-07-12T00:00:00-07:00</published><updated>2022-07-12T00:00:00-07:00</updated><id>http://localhost:4000/posts/PM_method2</id><content type="html" xml:base="http://localhost:4000/posts/2022-07-12-PM_method2">&lt;p&gt;When a human programmer codes, he often uses core libraries to construct his programs. Most of the time, the program memory stores these static libraries, and let big programs be created dynamically during computation.  The libraries are unitary components constructing bigger programs. Maintaining small and functionally independent sub-programs such as libraries encourage program utilisations since an immense program must refer to different libraries to complete its task. Indeed, it also eliminates redundancies as the stored programs-the core libraries are not overlapping each other.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2022-09-18T16:22:43-07:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Home</title><subtitle>Neurocoder</subtitle><author><name>Thai-Hung Le&lt;br&gt;(Lê Thái Hưng)</name><email>thai.le(_at_)deakin.edu.au</email></author><entry><title type="html">Memory in Reinforcement Learning: Overview</title><link href="http://localhost:4000/posts/2022-09-19-MemRL_Overview" rel="alternate" type="text/html" title="Memory in Reinforcement Learning: Overview" /><published>2022-09-19T00:00:00-07:00</published><updated>2022-09-19T00:00:00-07:00</updated><id>http://localhost:4000/posts/MemRL_Overview</id><content type="html" xml:base="http://localhost:4000/posts/2022-09-19-MemRL_Overview"></content><author><name>Thai-Hung Le&lt;br&gt;(Lê Thái Hưng)</name><email>thai.le(_at_)deakin.edu.au</email></author><category term="Reinforcement Learning" /><category term="Memory" /><summary type="html"></summary></entry><entry><title type="html">Program Memory: Method (part 2)</title><link href="http://localhost:4000/posts/2022-07-12-PM_method2" rel="alternate" type="text/html" title="Program Memory: Method (part 2)" /><published>2022-07-12T00:00:00-07:00</published><updated>2022-07-12T00:00:00-07:00</updated><id>http://localhost:4000/posts/PM_method2</id><content type="html" xml:base="http://localhost:4000/posts/2022-07-12-PM_method2">&lt;p&gt;When a human programmer codes, he often uses core libraries to construct his programs. Most of the time, the program memory stores these static libraries, and let big programs be created dynamically during computation.  The libraries are unitary components constructing bigger programs. Maintaining small and functionally independent sub-programs such as libraries encourage program utilisations since an immense program must refer to different libraries to complete its task. Indeed, it also eliminates redundancies as the stored programs-the core libraries are not overlapping each other.&lt;/p&gt;
 
 &lt;h2 id=&quot;singular-programs&quot;&gt;Singular Programs&lt;/h2&gt;
 
-&lt;p&gt;In a recent paper [1], we invent an efficient program memory that stores elementary, sharable, and small programs called &lt;em&gt;singular programs&lt;/em&gt;. A standard program can be composed of singular programs using low-rank approximation (SVD): 
-\(\mathbf{P}=\sum_{n}^{r_{m}}\sigma_{n}u_{n}v_{n}^{\top}\tag{1}\)
-where $\sigma_n,u_n$ and $v_n$ are singular programs (in vector form) retrieved from the program memory $M_p={\mathbf{M_U,M_V,M_S}}$.&lt;/p&gt;
+&lt;p&gt;In a recent paper [1], we invent an efficient program memory that stores elementary, sharable, and small programs called &lt;em&gt;singular programs&lt;/em&gt;. A standard program can be composed of singular programs using low-rank approximation (SVD):&lt;/p&gt;
 
-&lt;p&gt;Here, $\mathbf{M_U}$ and $\mathbf{M_V}$ are the matrices whose rows are singular vector programs ($u,v$) and $\mathbf{M_S}$ is a vector containing singular value programs ($\sigma$). Similar to NSM, the retrieval of these singular programs is done via attention. The only note is we need to ensure  $\sigma_{1}&amp;gt;\sigma_{2}&amp;gt;…&amp;gt;\sigma_{r_m}&amp;gt;0$ during retrieval. Hence,  we normalize the attention results as:
-\(\sigma_{n}=\begin{cases}
+\[\mathbf{P}=\sum_{n}^{r_{m}}\sigma_{n}u_{n}v_{n}^{\top}\tag{1}\]
+
+&lt;p&gt;where $\sigma_n,u_n$ and $v_n$ are singular programs (in vector form) retrieved from the program memory $M_p={\mathbf{M_U,M_V,M_S}}$.&lt;/p&gt;
+
+&lt;p&gt;Here, $\mathbf{M_U}$ and $\mathbf{M_V}$ are the matrices whose rows are singular vector programs ($u,v$) and $\mathbf{M_S}$ is a vector containing singular value programs ($\sigma$). Similar to NSM, the retrieval of these singular programs is done via attention. The only note is we need to ensure  $\sigma_{1}&amp;gt;\sigma_{2}&amp;gt;…&amp;gt;\sigma_{r_m}&amp;gt;0$ during retrieval. Hence,  we normalize the attention results as:&lt;/p&gt;
+
+\[\sigma_{n}=\begin{cases}
 \mathbf{softplus}\left(\sum_{i=1}^{P_{s}}w_{in}^{\sigma}\mathbf{M_S}\left(i\right)\right) &amp;amp; n=r_{m}\\
 \sigma_{n+1}+\mathbf{softplus}\left(\sum_{i=1}^{P_{s}}w_{in}^{\sigma}\mathbf{M_S}\left(i\right)\right) &amp;amp; n&amp;lt;r_{m}
-\end{cases}\tag{2}\)
-where $w^{\sigma}_{in}$ is the attention weight for $i$-th slot in $\mathbf{M_S}$ in the $n$-th component. For singular vectors, the attentional retrieval is simple:
-\(u_{n}=\sum_{i=1}^{P_{u}}w_{in}^{u}\mathbf{M_U}\left(i\right)\qquad v_{n}=\sum_{i=1}^{P_{v}}w_{in}^{v}\mathbf{M_V}\left(i\right)\tag{3}\)
-Unlike those in NSM, the singular programs here are much smaller, which allows efficient manipulation to create sophisticated memory reading.&lt;/p&gt;
+\end{cases}\tag{2}\]
 
-&lt;p&gt;&lt;strong&gt;Orthogonal constraint&lt;/strong&gt;. Simulating unitary functions, singular programs are supposed to be orthogonal in their representation space. In particular, we enforce unitary properties by minimizing
-\(\mathcal{L}_{o}=\left\Vert \mathbf{M_U}\mathbf{M_U}^{\top}-\mathbf{I}+\mathbf{M_V}\mathbf{M_V}^{\top}-\mathbf{I}\right\Vert _{2}\tag{4}\)&lt;/p&gt;
+&lt;p&gt;where $w^{\sigma}_{in}$ is the attention weight for $i$-th slot in $\mathbf{M_S}$ in the $n$-th component. For singular vectors, the attentional retrieval is simple:&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Recurrent attention&lt;/strong&gt;.  A straightforward retrieval will execute $r_m$ attentions in parallel and read $\sigma_n,u_n$ and $v_n$ independently. Another option is to carry out the attention step-by-step and component-by-component using a recurrent program controller. Doing so enables the attention process of the past components to determine the current component attention. Being aware of the past attention makes avoiding program collapse possible, as the model just needs to attend differently from the past. Another benefit of recurrent attention is to make the whole attention process more consistent, targeting a long-term goal to generate the optimal sequence of singular components that best represent the working program.&lt;/p&gt;
+\[u_{n}=\sum_{i=1}^{P_{u}}w_{in}^{u}\mathbf{M_U}\left(i\right)\qquad v_{n}=\sum_{i=1}^{P_{v}}w_{in}^{v}\mathbf{M_V}\left(i\right)\tag{3}\]
+
+&lt;p&gt;Unlike those in NSM, the singular programs here are much smaller, which allows efficient manipulation to create sophisticated memory reading.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Orthogonal constraint&lt;/strong&gt;. Simulating unitary functions, singular programs are supposed to be orthogonal in their representation space. In particular, we enforce unitary properties by minimizing&lt;/p&gt;
+
+\[\mathcal{L}_{o}=\left\Vert \mathbf{M_U}\mathbf{M_U}^{\top}-\mathbf{I}+\mathbf{M_V}\mathbf{M_V}^{\top}-\mathbf{I}\right\Vert _{2}\tag{4}\]
+
+&lt;p&gt;&lt;strong&gt;Recurrent attention&lt;/strong&gt;.  A straightforward retr\mathcal{L}_{o}=\left\Vert \mathbf{M_U}\mathbf{M_U}^{\top}-\mathbf{I}+\mathbf{M_V}\mathbf{M_V}^{\top}-\mathbf{I}\right\Vert _{2}\tag{4}ieval will execute $r_m$ attentions in parallel and read $\sigma_n,u_n$ and $v_n$ independently. Another option is to carry out the attention step-by-step and component-by-component using a recurrent program controller. Doing so enables the attention process of the past components to determine the current component attention. Being aware of the past attention makes avoiding program collapse possible, as the model just needs to attend differently from the past. Another benefit of recurrent attention is to make the whole attention process more consistent, targeting a long-term goal to generate the optimal sequence of singular components that best represent the working program.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Using programs by knowing their names&lt;/strong&gt;. While the vanilla NSM uses identifiers to differentiate programs, the Neurocoder refers to programs by “names”. Intuitively, a name carries certain information on the function of a program. For example, the name &lt;em&gt;quick_sort()&lt;/em&gt;  reveals the algorithm that the program uses to sort. To realise this idea, we can use a neural network to compress the content of the singular program into a low-dimension vector (key or name). The key will represent the program in performing attention.&lt;/p&gt;
 
@@ -38,10 +45,16 @@ Unlike those in NSM, the singular programs here are much smaller, which allows e
 
 &lt;p&gt;&lt;img src=&quot;/images/image-20220713152750225.png&quot; alt=&quot;image-20220713152750225&quot; style=&quot;zoom:80%;&quot; /&gt;&lt;/p&gt;
 
+&lt;h2 id=&quot;where-next&quot;&gt;Where next&lt;/h2&gt;
+
+&lt;p&gt;Neurocoder makes storing efficient programs possible and supports dynamic program creation. However, it does not support dynamic program editing.  After training, the program memory is read-only, making it more like a ROM, storing hard libraries in embedded systems. A fully flexible program memory system needs mechanisms to update the program during inference, replace or delete programs based on current input data.  Another open problem is to interpret the  meaning of the stored programs. What are the instructions carried by these programs?  Are they transferable? Future works will find the answers.&lt;/p&gt;
+
 &lt;h3 id=&quot;reference&quot;&gt;Reference&lt;/h3&gt;
+
 &lt;p&gt;[1] Le, Hung, and Svetha Venkatesh. “Neurocoder: General-purpose computation using stored neural programs.”In ICML (2022).&lt;/p&gt;
 
 &lt;p&gt;[2] Ha, David, Andrew Dai, and Quoc V. Le. “Hypernetworks.” &lt;em&gt;arXiv preprint arXiv:1609.09106&lt;/em&gt; (2016).&lt;/p&gt;</content><author><name>Thai-Hung Le&lt;br&gt;(Lê Thái Hưng)</name><email>thai.le(_at_)deakin.edu.au</email></author><category term="Universal Turing Machine" /><category term="Stored-program" /><category term="Conditional computing" /><category term="Attention" /><summary type="html">When a human programmer codes, he often uses core libraries to construct his programs. Most of the time, the program memory stores these static libraries, and let big programs be created dynamically during computation. The libraries are unitary components constructing bigger programs. Maintaining small and functionally independent sub-programs such as libraries encourage program utilisations since an immense program must refer to different libraries to complete its task. Indeed, it also eliminates redundancies as the stored programs-the core libraries are not overlapping each other.</summary></entry><entry><title type="html">Program Memory: Method (part 1)</title><link href="http://localhost:4000/posts/2022-05-31-PM_method1" rel="alternate" type="text/html" title="Program Memory: Method (part 1)" /><published>2022-05-31T00:00:00-07:00</published><updated>2022-05-31T00:00:00-07:00</updated><id>http://localhost:4000/posts/PM_method1</id><content type="html" xml:base="http://localhost:4000/posts/2022-05-31-PM_method1">&lt;p&gt;A neural network uses its weight to compute inputs and return outputs as computation results. Hence, the weight can be viewed as the neural network’s program. If we maintain a program memory of different weights responsible for various computation functions, we have a neural Universal Turing Machine. Obvious scenarios where a Program Memory may help:&lt;/p&gt;
+
 &lt;ul&gt;
   &lt;li&gt;Multi-task learning&lt;/li&gt;
   &lt;li&gt;A complicated task that can be decomposed into sub-tasks&lt;/li&gt;
@@ -55,21 +68,29 @@ Unlike those in NSM, the singular programs here are much smaller, which allows e
 
 &lt;p&gt;Given the program memory, we need a mechanism to compose the program used in the neural network $\mathcal{N}$ to compute some input $x$. Assume we have this program (a.k.a working program) $W_p$, the computation runs as $y=\mathcal{N}(x;W_p)$. The network can have multiple weights or layers, so we actually need numerous working programs such that $y=\mathcal{N}(x;W_p^1,W_p^2,..,W_p^K)$ where $K$ is the number of weights required.&lt;/p&gt;
 
-&lt;p&gt;Now comes the core part of Program Memory: composing working program $W_p$. In computer programming, when we want to compute $x$, we call functions or programs that specialise in handling $x$. If we know $x$, we know $W_p$. Hence, the working program is also conditioned on the input $x$ as: $W_p=f(x;M_p)$. One simple way to compose the working program $W_p$ is using a linear combination of programs in $M_p$:
-\(W_p=\sum_{i=1}^N{w(i)M_p(i)}\tag{1}\)
-where the coefficients are generated by a neural network $w=g_\theta(x)$. This approach assumes that the network $g$ can learn to select the right program for $x$ &lt;em&gt;without&lt;/em&gt; knowing the content of $M_p$. In the simple case of a single working program, it produces outputs:
-\(y=\mathcal{N}(x;\sum_{i=1}^N{w(i)M_p(i)})\tag{2}\)&lt;/p&gt;
+&lt;p&gt;Now comes the core part of Program Memory: composing working program $W_p$. In computer programming, when we want to compute $x$, we call functions or programs that specialise in handling $x$. If we know $x$, we know $W_p$. Hence, the working program is also conditioned on the input $x$ as: $W_p=f(x;M_p)$. One simple way to compose the working program $W_p$ is using a linear combination of programs in $M_p$:&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Relation to Mixture of Experts&lt;/strong&gt;. The above approach is closely related to a classic adaptive computing model named Mixture of Mixture of Experts (MoE;[1]). In MoE, the outputs of multiple neural networks (a.k.a programs) are linearly combined to compute $y$. Actually, they are equivalent when $\mathcal{N}$ is a single-layer neural network without any activation function. That is,
-\(y=\sum_{i=1}^N{w(i)M_p(i)}x\tag{3}\)
-However, the fundamental difference is that MoE combines the outputs while Program Memory combines the programs. The outcome will be so different as $\mathcal{N}$ becomes non-linear and complicated.&lt;/p&gt;
+\[W_p=\sum_{i=1}^N{w(i)M_p(i)}\tag{1}\]
+
+&lt;p&gt;where the coefficients are generated by a neural network $w=g_\theta(x)$. This approach assumes that the network $g$ can learn to select the right program for $x$ &lt;em&gt;without&lt;/em&gt; knowing the content of $M_p$. In the simple case of a single working program, it produces outputs:&lt;/p&gt;
+
+\[y=\mathcal{N}(x;\sum_{i=1}^N{w(i)M_p(i)})\tag{2}\]
+
+&lt;p&gt;&lt;strong&gt;Relation to Mixture of Experts&lt;/strong&gt;. The above approach is closely related to a classic adaptive computing model named Mixture of Mixture of Experts (MoE;[1]). In MoE, the outputs of multiple neural networks (a.k.a programs) are linearly combined to compute $y$. Actually, they are equivalent when $\mathcal{N}$ is a single-layer neural network without any activation function. That is,&lt;/p&gt;
+
+\[y=\sum_{i=1}^N{w(i)M_p(i)}x\tag{3}\]
+
+&lt;p&gt;However, the fundamental difference is that MoE combines the outputs while Program Memory combines the programs. The outcome will be so different as $\mathcal{N}$ becomes non-linear and complicated.&lt;/p&gt;
 
 &lt;h2 id=&quot;neural-stored-program-memory&quot;&gt;Neural Stored-Program Memory&lt;/h2&gt;
 
-&lt;p&gt;When a human programmer calls a function, it is unlikely that he doesn’t know anything about it.  At least, he knows the purpose of the function, its name and where to find it. Neural Stored-Program Memory (NSM; [2]) realizes this idea by associating each program with an identifier (a.k.a a key in data structure or an address in computer architecture). The program memory now becomes a key-value memory: $M_p={M_p^k\in R^{N\times d},M_p^v\in R^{N\times w \times h}}$ . The key-value binding creates an indirection in the program/functional space. To work with the program (value), we can refer to its identifier (key). NSM accesses the program key by attention mechanism to generate the attention weight $w$  as follows,
-\(w=\text{softmax}(\beta^p\frac{q^{p}\cdot\mathbf{M}^k_{p}(i)}{||q^{p}||\cdot||\mathbf{M}^k_{p}(i))||})\tag{4}\)
-where $q^p$ is the query and $\beta^p$ is the parameter controlling the sharpness of the softmax. They are generated by a neural network conditioned on $x$ :$q^p,\beta^p=g_\theta(x)$ . Given the weight $w$, NSM composes the working program in a similar manner as in Eq. (1):
-\(W_p={\sum_{i=1}^N}w_{t}^{p}\left(i\right)\mathbf{M}^v_{p}\left(i\right)\tag{5}\)&lt;/p&gt;
+&lt;p&gt;When a human programmer calls a function, it is unlikely that he doesn’t know anything about it.  At least, he knows the purpose of the function, its name and where to find it. Neural Stored-Program Memory (NSM; [2]) realizes this idea by associating each program with an identifier (a.k.a a key in data structure or an address in computer architecture). The program memory now becomes a key-value memory: $M_p={M_p^k\in R^{N\times d},M_p^v\in R^{N\times w \times h}}$ . The key-value binding creates an indirection in the program/functional space. To work with the program (value), we can refer to its identifier (key). NSM accesses the program key by attention mechanism to generate the attention weight $w$  as follows,&lt;/p&gt;
+
+\[w=\text{softmax}(\beta^p\frac{q^{p}\cdot\mathbf{M}^k_{p}(i)}{||q^{p}||\cdot||\mathbf{M}^k_{p}(i))||})\tag{4}\]
+
+&lt;p&gt;where $q^p$ is the query and $\beta^p$ is the parameter controlling the sharpness of the softmax. They are generated by a neural network conditioned on $x$ :$q^p,\beta^p=g_\theta(x)$ . Given the weight $w$, NSM composes the working program in a similar manner as in Eq. (1):&lt;/p&gt;
+
+\[W_p={\sum_{i=1}^N}w_{t}^{p}\left(i\right)\mathbf{M}^v_{p}\left(i\right)\tag{5}\]
 
 &lt;p&gt;Intuitively, if $w$  becomes a one-hot vector, we retrieve one of the $N$ programs in $M_p$ that can compute $x$. Most of the time, the working program will be a mixture of stored programs in $M_p$. This can be useful in a situation each program corresponds to some basic function, and we combine functions to compute complicated things (e.g. combining addition and multiplication programs to compute the expression $x=3\times5+6$).&lt;/p&gt;
 
@@ -98,6 +119,7 @@ where $q^p$ is the query and $\beta^p$ is the parameter controlling the sharpnes
 &lt;/ul&gt;
 
 &lt;h3 id=&quot;reference&quot;&gt;Reference&lt;/h3&gt;
+
 &lt;p&gt;[1] Jacobs, R., Jordan, M. I., Nowlan. S. J. and Hinton, G. E. (1991) Adaptive mixtures of local experts. &lt;em&gt;Neural Computation&lt;/em&gt;, 3, 79-87&lt;/p&gt;
 
 &lt;p&gt;[2] Le, Hung, Truyen Tran, and Svetha Venkatesh. “Neural Stored-program Memory.” In &lt;em&gt;International Conference on Learning Representations&lt;/em&gt;. 2019.&lt;/p&gt;

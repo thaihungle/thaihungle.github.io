@@ -51,6 +51,10 @@
 <lastmod>2022-07-12T00:00:00-07:00</lastmod>
 </url>
 <url>
+<loc>http://localhost:4000/posts/2022-09-19-MemRL_Overview</loc>
+<lastmod>2022-09-19T00:00:00-07:00</lastmod>
+</url>
+<url>
 <loc>http://localhost:4000/preprints/2018-02-01-DeepP</loc>
 <lastmod>2019-03-02T00:00:00-08:00</lastmod>
 </url>
@@ -256,6 +260,9 @@
 </url>
 <url>
 <loc>http://localhost:4000/year-archive/</loc>
+</url>
+<url>
+<loc>http://localhost:4000/_pages/news/</loc>
 </url>
 <url>
 <loc>http://localhost:4000/markdown_generator/</loc>
