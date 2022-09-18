@@ -27,19 +27,18 @@ redirect_from:
 
   
 
-## Publications
-
+## Publications ({{ site.publications.size }})
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-## Talks
+## Talks ({{ site.talks.size }})
 
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-## Teaching
+## Teaching ({{ site.teaching.size }})
 
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
