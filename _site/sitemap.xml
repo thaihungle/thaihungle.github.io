@@ -63,10 +63,6 @@
 <lastmod>2019-11-05T00:00:00-08:00</lastmod>
 </url>
 <url>
-<loc>http://localhost:4000/preprints/2021-02-01-Hycedis</loc>
-<lastmod>2021-02-01T00:00:00-08:00</lastmod>
-</url>
-<url>
 <loc>http://localhost:4000/preprints/2021-02-01-PlugPlayRL</loc>
 <lastmod>2021-08-20T00:00:00-07:00</lastmod>
 </url>
@@ -149,6 +145,14 @@
 <url>
 <loc>http://localhost:4000/publications/2022-07-10-TowardTrojan</loc>
 <lastmod>2022-07-10T00:00:00-07:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/publications/2021-09-13-Hycedis</loc>
+<lastmod>2022-09-13T00:00:00-07:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/publications/2022-09-13-IERL</loc>
+<lastmod>2022-09-13T00:00:00-07:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/publications/2022-09-15-ADFDistill</loc>

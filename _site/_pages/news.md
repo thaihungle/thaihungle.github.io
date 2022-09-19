@@ -2,10 +2,12 @@
 <b>09/2022:</b> 3 papers accepted at NeurIPS 2022 and another 2 at ICONIP 2022  <br>
 <b>07/2022:</b> I will serve as Senior Program Committee at AAAI 2023 <br>
 <b>06/2022:</b> 1 paper accepted at ECCV 2022 <br>
-<details> <summary>More news</summary>
-<p>
  <b>05/2022:</b> 1 paper accepted at ICML 2022 <br>
+<details> <summary>Older</summary>
+<p>
  <b>03/2022:</b> I was promoted to Research Lecturer Position (Permanent Track) <br>
+ <b>01/2022:</b> 1 paper accepted at NACCL 2022 <br>
+ <b>12/2021:</b> 1 paper accepted at ICLR 2022 <br>
 </p>
 </details>
 
