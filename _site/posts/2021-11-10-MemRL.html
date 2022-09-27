@@ -37,7 +37,7 @@
 
 
 
-  <meta property="og:description" content="Current RL is inefficient">
+  <meta property="og:description" content="Despite huge successes in breaking human records, current training of RL agents is prohibitively expensive in terms of time, GPUs, and samples. For example, it requires hundreds of millions or even billions of environment steps to reach human-level performance on Atari games-a common benchmark in modern RL. That is only doable with simulation, not real-world problems like robotics or industrial planning. The problem of sample-inefficiency is exacerbated in real environments, which can be stochastic, partially observable, noisy or long-term.  Another issue is model complexity. RL algorithms are getting more complicated, coupled with numerous hyperparameters that need to be tuned carefully. That again accelerates the cost of training RL agents.">
 
 
 
@@ -218,7 +218,7 @@
 
   <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
     <meta itemprop="headline" content="Lean Reinforcement Learning">
-    <meta itemprop="description" content="Current RL is inefficient">
+    <meta itemprop="description" content="Despite huge successes in breaking human records, current training of RL agents is prohibitively expensive in terms of time, GPUs, and samples. For example, it requires hundreds of millions or even billions of environment steps to reach human-level performance on Atari games-a common benchmark in modern RL. That is only doable with simulation, not real-world problems like robotics or industrial planning. The problem of sample-inefficiency is exacerbated in real environments, which can be stochastic, partially observable, noisy or long-term.  Another issue is model complexity. RL algorithms are getting more complicated, coupled with numerous hyperparameters that need to be tuned carefully. That again accelerates the cost of training RL agents.">
     <meta itemprop="datePublished" content="November 11, 2021">
     
 
@@ -249,23 +249,21 @@
       
 
       <section class="page__content" itemprop="text">
-        <h2 id="current-rl-is-inefficient">Current RL is inefficient</h2>
-
-<p>Despite huge successes in breaking human records, current training of RL agents is prohibitively expensive in terms of time, GPUs, and samples. For example, it requires hundreds of millions or even billions of environment steps to reach human-level performance on Atari games-a common benchmark in modern RL. That is only doable with simulation, not real-world problems like robotics or industrial planning. The problem of sample-inefficiency is exacerbated in real environments, which can be stochastic, partially observable, noisy or long-term.  Another issue is model complexity. RL algorithms are getting more complicated, coupled with numerous hyperparameters that need to be tuned carefully. That again accelerates the cost of training RL agents.</p>
+        <p>Despite huge successes in breaking human records, current training of RL agents is prohibitively expensive in terms of time, GPUs, and samples. For example, it requires hundreds of millions or even billions of environment steps to reach human-level performance on Atari games-a common benchmark in modern RL. That is only doable with simulation, not real-world problems like robotics or industrial planning. The problem of sample-inefficiency is exacerbated in real environments, which can be stochastic, partially observable, noisy or long-term.  Another issue is model complexity. RL algorithms are getting more complicated, coupled with numerous hyperparameters that need to be tuned carefully. That again accelerates the cost of training RL agents.</p>
 
 <center><img src="/images/blogs/rl.svg" /><br /><i>Reinforcement Learning (source: Wikipedia)</i><br /></center>
 
 <h2 id="memory-is-the-key-for-sample-efficiency">Memory is the key for sample-efficiency</h2>
 
-<p>One typical example of memory usage in RL is replay buffer. Firstly introduced in Deep Q-Networks, the replay buffer stores past observations (transitions) to build a database for training the value network via supervised learning. This does not enable sample-efficiency immediately, however, since training networks with gradient descent is slow, and low-quality value networks often induces unreasonable policies. A complementary solution is to augment the training with explicit working or episodic memory. Working memory helps most in partially observable setting by maintaining trajectory history that is critical to making decision in late timesteps. In a different light, episodic memory enables quick utilization of past good behaviors, directly encouraging taking actions that ripe high rewards in the past. Both are beneficial to reduce training complexity.</p>
+<p>One typical example of memory usage in RL is replay buffer. Firstly introduced in Deep Q-Networks, the replay buffer stores past observations (transitions) to build a database for training the value network via supervised learning. This does not enable sample-efficiency immediately, however, since training networks with gradient descent is slow, and low-quality value networks often induces unreasonable policies. A complementary solution is to augment the training with explicit working or episodic memory. Working memory helps most in partially observable setting by maintaining trajectory history that is critical to making decision in late timesteps. In a different light, episodic memory enables quick utilization of past good behaviors, directly encouraging taking actions that ripe high rewards in the past. Both are beneficial to reduce training complexity. These are only few among many examples of how memory emerges in RL systems. In <a href="/posts/2022-09-19-MemRL_Overview">the next article</a>, we will have a tour on fundamental memory-based approaches for RL to achieve sample-efficiency.</p>
 
 <h2 id="some-of-our-works-on-this-topic">Some of our works on this topic</h2>
 
 <ul>
   <li><a href="/publication/2021-11-08-MBEC"><em>Model-Based Episodic Memory Induces Dynamic Hybrid Controls</em></a> <br /></li>
   <li><a href="/publication/2021-12-02-EPGT"><em>Episodic Policy Gradient Training</em></a> <br /></li>
+  <li><a href="/publication/2022-09-15-MCPO"><em>Learning to Constrain Policy Optimization with Virtual Trust Region</em></a>  <br /></li>
 </ul>
-
 
         
       </section>
@@ -371,7 +369,7 @@
 
 
   
-	  less than 1 minute read
+	  3 minute read
 	
 </p>
     
@@ -381,7 +379,8 @@
         
 
     
-    <p class="archive__item-excerpt" itemprop="description"><p>
+    <p class="archive__item-excerpt" itemprop="description"><p>Memory is just storage. Whenever computation needs to store interim results, it must ask for memory. This fundamental principle applies to any scenario where memory is required, yet a closer interpretation of memory’s role in each domain reveals a different understanding of its functionality and benefit.
+
 <strong><a href="http://localhost:4000/posts/2022-09-19-MemRL_Overview" rel="permalink"> Read more</a></strong></p></p>
     
     
