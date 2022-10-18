@@ -1,0 +1,427 @@
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+
+<meta charset="utf-8">
+
+
+
+<!-- begin SEO -->
+
+
+
+
+
+
+
+
+
+<title>Memory-Based Reinforcement Learning - Home</title>
+
+
+
+
+
+
+
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Home">
+<meta property="og:title" content="Memory-Based Reinforcement Learning">
+
+
+  <link rel="canonical" href="http://localhost:4000/talks/2022-12-05-AJCAI">
+  <meta property="og:url" content="http://localhost:4000/talks/2022-12-05-AJCAI">
+
+
+
+  <meta property="og:description" content="">
+
+
+
+
+
+  
+
+  
+
+
+
+
+
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2022-12-05T00:00:00-08:00">
+
+
+
+
+
+
+
+
+  <script type="application/ld+json">
+    {
+      "@context" : "http://schema.org",
+      "@type" : "Person",
+      "name" : "Hung Le",
+      "url" : "http://localhost:4000",
+      "sameAs" : null
+    }
+  </script>
+
+
+
+
+
+
+<!-- end SEO -->
+
+
+<link href="http://localhost:4000/feed.xml" type="application/atom+xml" rel="alternate" title="Home Feed">
+
+<!-- http://t.co/dKP3o1e -->
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="http://localhost:4000/assets/css/main.css">
+
+<meta http-equiv="cleartype" content="on">
+    
+
+<!-- start custom head snippets -->
+
+<link rel="apple-touch-icon" sizes="57x57" href="http://localhost:4000/images/apple-touch-icon-57x57.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="60x60" href="http://localhost:4000/images/apple-touch-icon-60x60.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="72x72" href="http://localhost:4000/images/apple-touch-icon-72x72.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="76x76" href="http://localhost:4000/images/apple-touch-icon-76x76.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="114x114" href="http://localhost:4000/images/apple-touch-icon-114x114.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="120x120" href="http://localhost:4000/images/apple-touch-icon-120x120.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="144x144" href="http://localhost:4000/images/apple-touch-icon-144x144.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="152x152" href="http://localhost:4000/images/apple-touch-icon-152x152.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="180x180" href="http://localhost:4000/images/apple-touch-icon-180x180.png?v=M44lzPylqQ">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon-32x32.png?v=M44lzPylqQ" sizes="32x32">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/android-chrome-192x192.png?v=M44lzPylqQ" sizes="192x192">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon-96x96.png?v=M44lzPylqQ" sizes="96x96">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon-16x16.png?v=M44lzPylqQ" sizes="16x16">
+<link rel="manifest" href="http://localhost:4000/images/manifest.json?v=M44lzPylqQ">
+<link rel="mask-icon" href="http://localhost:4000/images/safari-pinned-tab.svg?v=M44lzPylqQ" color="#000000">
+<link rel="shortcut icon" href="/images/favicon.ico?v=M44lzPylqQ">
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-TileImage" content="http://localhost:4000/images/mstile-144x144.png?v=M44lzPylqQ">
+<meta name="msapplication-config" content="http://localhost:4000/images/browserconfig.xml?v=M44lzPylqQ">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="http://localhost:4000/assets/css/academicons.css"/>
+
+<script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      processEscapes: true
+    }
+  });
+</script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+
+<!-- end custom head snippets -->
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VMPFXGBS6Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VMPFXGBS6Q');
+</script>
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <button><div class="navicon"></div></button>
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="http://localhost:4000/">Home</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/publications/">Publications</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/preprints/">Preprints</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/lectures/">Lectures</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/talks/">Talks</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/teaching/">Teaching</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/prof_services/">Professional Services</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/grants/">Grants/Awards</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/year-archive/">Blog Posts</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/cv/">CV</a></li>
+          
+        </ul>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+    
+
+
+
+
+
+<div id="main" role="main">
+  
+
+
+  <div class="sidebar">
+  <img src="/images/brain.svg" alt="Brain">
+  </div>
+
+
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Memory-Based Reinforcement Learning">
+    <meta itemprop="description" content="">
+    <meta itemprop="datePublished" content="December 05, 2022">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 class="page__title" itemprop="headline">Memory-Based Reinforcement Learning
+</h1>
+          
+        
+          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i>Date:</strong> <time datetime="2022-12-05T00:00:00-08:00">December 05, 2022</time></p>
+        
+        
+
+        </header>
+      
+
+      <section class="page__content" itemprop="text">
+        <style>
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #D6EEEE;
+}
+</style>
+
+<link href="https://fonts.googleapis.com/css?family=Schoolbell&amp;v1" rel="stylesheet" />
+
+<p><a href="/talks/2022-12-05-AJCAI">Website</a> •<a href="">Slide</a> •<a href="">Video</a></p>
+<center>
+<span style="font-family:Schoolbell;font-size:3em;color:brown">AJCAI 2022 Tutorial: Memory-Based Reinforcement Learning</span>
+</center>
+<p><br /></p>
+<center>
+<span style="font-family:Courier New;font-size:1.5em;">Hung Le, Deakin University</span>
+</center>
+<p><br /></p>
+<center>
+<img src="\images\ColouredLogo.png" alt="logo" style="width:100px" />
+<img style="border-radius:40%; width:80px" src="\images\HungLe_photo3.jpg" alt="Presenter" />
+<img src="\images\a2i2logo.png" alt="logo" style="width:280px" />
+</center>
+<p><br />
+<br /></p>
+<center><span style="font-family:Schoolbell;font-size:2em;color:brown">Time and Location</span></center>
+
+<p><span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em"><span style="color:blue;"><b>1.30pm</b> – <b>3pm</b></span> (UTC/GMT+8, AWST) on <span style="color:blue;"><b>Monday, 05 December 2022 </b></span> at <br />
+<span style="color:blue;"><b> Hyatt Regency Perth,</b></span>  Perth, WA, Australia.</span></p>
+
+<center><span style="font-family:Schoolbell;font-size:2em;color:brown">Abstract</span></center>
+<p><br />
+<span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
+<span style="color:blue;"><b>Reinforcement learning (RL)</b></span> is a branch of artificial intelligence wherein autonomous agents learn to maximise predefined rewards from the environment. Despite immense successes in breaking human records, the current training of RL agents is prohibitively expensive in terms of time, computing resources, and samples. For example, it requires trillions of playing sessions to reach human-level performance on simple video games. The problem of sample inefficiency is exacerbated in stochastic, partially observable, noisy or long-term real-world environments, whereas humans can show excellent performance under these circumstances without much training. That shortcoming of RL agents can be attributed to the lack of efficient human-like memory mechanisms that hasten learning by smartly utilising past observations. </span></p>
+
+<p><span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
+This tutorial presents recent advances in memory-based reinforcement learning where emerging memory systems enable sample-efficient, adaptive and human-like RL agents. The first part of the tutorial covers the basics of RL and raises the sample inefficiency issue. The second part presents a taxonomy of memory mechanisms that recent lean RL employs to reduce the number of training samples and resemble human memory. The subsequent three sections study the benefits that memory can provide to RL agents, which can be categorised as (1) Quick access to critical experiences; (2) A better representation of observation contexts; and (3) Intrinsic motivation to explore. Finally, the tutorial concludes with discussions on opening challenges and promising future research on memory-based RL. </span></p>
+
+<center><span style="font-family:Schoolbell;font-size:2em;color:brown">Tutorial Outline </span> </center>
+<p><br /></p>
+<table class="center" style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
+<tr>
+<th><span style="color:blue;"><b>Time</b></span></th>
+<th><span style="color:blue;"><b>Topic</b></span></th>
+</tr>
+<tr>
+<td>13:30 &ndash; 13:40</td>
+<td>Introduction and Background</td>
+</tr>
+<tr>
+<td>13:40 &ndash; 13:50</td>
+<td>Taxonomy of Memory in RL</td>
+</tr>
+<tr>
+<td>13:50 &ndash; 14:10</td>
+<td>Memory as Experiences</td>
+</tr>
+<tr>
+<td>14:10 &ndash; 14:20</td>
+<td>Break</td>
+</tr>
+<tr>
+<td>14:30 &ndash; 14:40</td>
+<td>Memory for Better Context</td>
+</tr>
+<tr>
+<td>14:40 &ndash; 15:00</td>
+<td>Memory in Exploration</td>
+</tr>
+<tr>
+<td>15:00 &ndash; 15:10</td>
+<td>Conclusion</td>
+</tr>
+<tr>
+<td>15:10 &ndash; 15:30</td>
+<td>QA</td>
+</tr>
+</table>
+
+<center><span style="font-family:Schoolbell;font-size:2em;color:brown">About Presenter</span> </center>
+<p><br />
+<span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
+<span style="color:blue;"><b>Hung Le</b></span> is a research lecturer at Deakin University, Australia. He is a member of Applied Artificial Intelligence Institute (A2I2) where he works on various topics in machine learning, deep learning and artificial memory. In particular, Hung is keen to invent new deep models with access to artificial neural memory and has created a body of work in advancing this area including multi-modal and generative memory, theoretical foundation for memory operations, general-purpose neural computers and memory-based reinforcement learning agents. Applications include health, dialogue system, reinforcement learning, machine reasoning and natural language processing. He publishes regularly in top ML/RL/AI venues such as ICLR, NeurIPS, ICML, AAAI, KDD, NAACL, ECCV, AAMAS, ICPR, ICONIP and PAKDD. He obtained a Bachelor of Engineering (Honors) from Hanoi University of Science and Technology, and a PhD in Computer Science from Deakin University in 2015 and 2020, respectively.</span></p>
+
+<center><span style="font-family:Schoolbell;font-size:2em;color:brown">Tutorial Materials and Recordings </span></center>
+<p><br /></p>
+
+<p><span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
+TBU
+</span></p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+
+
+
+      </footer>
+
+      
+
+<section class="page__share">
+  
+    <h4 class="page__share-title">Share on</h4>
+  
+
+  <a href="https://twitter.com/intent/tweet?text=http://localhost:4000/talks/2022-12-05-AJCAI" class="btn btn--twitter" title="Share on Twitter"><i class="fab fa-twitter" aria-hidden="true"></i><span> Twitter</span></a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=http://localhost:4000/talks/2022-12-05-AJCAI" class="btn btn--facebook" title="Share on Facebook"><i class="fab fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=http://localhost:4000/talks/2022-12-05-AJCAI" class="btn btn--linkedin" title="Share on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+</section>
+
+      
+
+
+  <nav class="pagination">
+    
+      <a href="http://localhost:4000/talks/2022-04-13-FPT" class="pagination--pager" title="Memory for Lean Reinforcement Learning
+">Previous</a>
+    
+    
+      <a href="#" class="pagination--pager disabled">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+
+    <div class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+<a href="/sitemap/">Sitemap</a>
+<!-- end custom footer snippets -->
+
+        
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+    
+    
+    
+      <li><a href="http://github.com/thaihungle"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+    
+    
+  </ul>
+</div>
+
+<div class="page__footer-copyright">&copy; 2022 Hung Le.</div>
+
+      </footer>
+    </div>
+
+    <script src="http://localhost:4000/assets/js/main.min.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VMPFXGBS6Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VMPFXGBS6Q');
+</script>
+
+
+
+
+  </body>
+</html>
+
