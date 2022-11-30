@@ -231,7 +231,7 @@
       
 
       <section class="page__content" itemprop="text">
-        <p><a href="/talks/2022-12-05-AJCAI">Website</a> •<a href="">Slide</a> •<a href="">Video</a></p>
+        <p><a href="https://ajcai2022.org/tutorials/" target="_blank">Website</a> •<a href="">Slide</a> •<a href="">Video</a></p>
 <style>
 table {
   border-collapse: collapse;
@@ -267,8 +267,9 @@ tr:nth-child(even) {
 <br /></p>
 <center><span style="font-family:Schoolbell;font-size:2em;color:brown">Time and Location</span></center>
 
-<p><span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em"><span style="color:blue;"><b>1.30pm</b> – <b>3.30pm</b></span> (UTC/GMT+8, AWST) on <span style="color:blue;"><b>Monday, 05 December 2022 </b></span> at <br />
-<span style="color:blue;"><b> Hyatt Regency Perth,</b></span>  Perth, WA, Australia.</span></p>
+<p><span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em"><span style="color:blue;"><b>1.30pm</b> – <b>4.30pm</b></span> (UTC/GMT+8, AWST) on <span style="color:blue;"><b>Monday, 05 December 2022 </b></span><br />
+<b>Location: </b><span style="color:blue;"><b> Hyatt Regency Perth,</b></span>  Perth, WA, Australia.</span><br />
+<b>Virtual: </b> <a href="https://teams.microsoft.com/l/meetup-join/19%3a498cd6dde6274edfb47749ae1120784c%40thread.tacv2/1669626786130?context=%7b%22Tid%22%3a%2205894af0-cb28-46d8-8716-74cdb46e2226%22%2c%22Oid%22%3a%22d22e2e28-2cc7-4070-936d-6867540335ac%22%7d" target="_blank">Microsoft Teams</a></p>
 
 <center><span style="font-family:Schoolbell;font-size:2em;color:brown">Abstract</span></center>
 <p><br />
@@ -276,7 +277,7 @@ tr:nth-child(even) {
 <span style="color:blue;"><b>Reinforcement learning (RL)</b></span> is a branch of artificial intelligence wherein autonomous agents learn to maximise predefined rewards from the environment. Despite immense successes in breaking human records, the current training of RL agents is prohibitively expensive in terms of time, computing resources, and samples. For example, it requires trillions of playing sessions to reach human-level performance on simple video games. The problem of sample inefficiency is exacerbated in stochastic, partially observable, noisy or long-term real-world environments, whereas humans can show excellent performance under these circumstances without much training. That shortcoming of RL agents can be attributed to the lack of efficient human-like memory mechanisms that hasten learning by smartly utilising past observations. </span></p>
 
 <p><span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
-This tutorial presents recent advances in memory-based reinforcement learning where emerging memory systems enable sample-efficient, adaptive and human-like RL agents. The first part of the tutorial covers the basics of RL and raises the sample inefficiency issue. The second part presents a taxonomy of memory mechanisms that recent lean RL employs to reduce the number of training samples and resemble human memory. The subsequent three sections study the benefits that memory can provide to RL agents, which can be categorised as (1) Quick access to critical experiences; (2) A better representation of observation contexts; and (3) Intrinsic motivation to explore. Finally, the tutorial concludes with discussions on opening challenges and promising future research on memory-based RL. </span></p>
+This tutorial presents recent advances in memory-based reinforcement learning where emerging memory systems enable sample-efficient, adaptive and human-like RL agents. The first part of the tutorial covers the basics of RL and raises the sample inefficiency issue. The second part presents a taxonomy of memory mechanisms that recent lean RL employs to reduce the number of training samples and resemble human memory. The subsequent three sections study the benefits that memory can provide to RL agents, which can be categorised as (1) Quick access to critical experiences; (2) A better representation of observation contexts; (3) Intrinsic motivation to explore; and (4) Optimisation. Finally, the tutorial concludes with discussions on opening challenges and promising future research on memory-based RL. </span></p>
 
 <center><span style="font-family:Schoolbell;font-size:2em;color:brown">Tutorial Outline </span> </center>
 <p><br /></p>
@@ -298,24 +299,28 @@ This tutorial presents recent advances in memory-based reinforcement learning wh
 <td>Memory as Experiences</td>
 </tr>
 <tr>
-<td>14:10 &ndash; 14:20</td>
-<td>Break</td>
-</tr>
-<tr>
-<td>14:30 &ndash; 14:40</td>
+<td>14:10 &ndash; 14:30</td>
 <td>Memory for Better Context</td>
 </tr>
 <tr>
-<td>14:40 &ndash; 15:00</td>
+<td>14:30 &ndash; 14:50</td>
+<td>QA and Break</td>
+</tr>
+<tr>
+<td>14:50 &ndash; 15:10</td>
 <td>Memory in Exploration</td>
 </tr>
 <tr>
-<td>15:00 &ndash; 15:05</td>
-<td>Conclusion</td>
+<td>15:10 &ndash; 15:30</td>
+<td>Memory for Optimisation</td>
 </tr>
 <tr>
-<td>15:05 &ndash; 15:30</td>
-<td>Demo and QA</td>
+<td>15:30 &ndash; 15:50</td>
+<td>Demo</td>
+</tr>
+<tr>
+<td>15:50 &ndash; 16:30</td>
+<td>Conclusion and QA</td>
 </tr>
 </table>
 
@@ -327,9 +332,15 @@ This tutorial presents recent advances in memory-based reinforcement learning wh
 <center><span style="font-family:Schoolbell;font-size:2em;color:brown">Tutorial Materials and Recordings </span></center>
 <p><br /></p>
 
-<p><span style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
+<div style="width: 90%;font-family:Courier New, Courier, monospace;font-size:1.0em">
+<h3>Benchmark datasets</h3>
+- Discrete-action: <a href="https://www.gymlibrary.dev/environments/atari/" target="_blank">Atari games</a> <br /> 
+- Continous-action: <a href="https://www.gymlibrary.dev/environments/mujoco/" target="_blank">Mujoco</a> 
+<h3>Demo code</h3>
 TBU
-</span></p>
+<h3>Recording</h3>
+TBU
+</div>
 
         
       </section>
