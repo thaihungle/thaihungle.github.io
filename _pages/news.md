@@ -1,5 +1,5 @@
 <b>2022-2023 Intake:</b> I am looking for 1 PhD student who want to work directly with me on neural memory or reinforcement learning topics. Ping me if you find it interesting <a href="https://a2i2.deakin.edu.au/study-with-us/" target="_blank">FYI</a>. <br>
-<b>08/2023:</b> I will serve as Senior Program Committee at AAAI 2023 <br>
+<b>08/2023:</b> I will serve as Senior Program Committee at AAAI 2024 <br>
 <b>04/2023:</b> 1 paper accepted at IJCAI 2023 and another at International Journal of Impact Engineering <br>
 <b>01/2023:</b> 1 paper accepted at ICLR 2023  <br>
 <b>12/2022:</b> I have delivered <a href="/talks/2022-12-05-AJCAI">AJCAI22 tutorial </a> on  Memory-based Reinforcement Learning <br>
