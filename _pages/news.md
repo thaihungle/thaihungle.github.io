@@ -1,4 +1,4 @@
-<b>2024 Intake:</b> I am looking for 1-2 PhD students (full scholarships) who want to work directly with me on neural memory or reinforcement learning topics. Ping me if you find it interesting <a href="https://a2i2.deakin.edu.au/study-with-us/" target="_blank">FYI</a>. <br>
+<b>2024 Intake:</b> I am looking for 1-2 PhD students (<a href="https://a2i2.deakin.edu.au/study-with-us/" target="_blank">full scholarships</a>) who want to work directly with me on neural memory or reinforcement learning topics. Ping me if you find it interesting. <br>
 <b>09/2023:</b> 1 paper accepted at ACML 2023 <br>
 <b>08/2023:</b> I will serve as Senior Program Committee at AAAI 2024 <br>
 <b>04/2023:</b> 1 paper accepted at IJCAI 2023 and another at International Journal of Impact Engineering <br>
