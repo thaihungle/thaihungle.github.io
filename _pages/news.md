@@ -1,13 +1,15 @@
 <b>2024 Intake:</b> I am looking for 1-2 PhD students (<a href="https://a2i2.deakin.edu.au/study-with-us/" target="_blank">full scholarships</a>) who want to work directly with me on neural memory or reinforcement learning topics. Ping me if you find it interesting. <br>
+<b>11/2023:</b> 1 paper accepted at Transactions on Machine Learning Research journal<br>
 <b>09/2023:</b> 1 paper accepted at ACML 2023 and another at Artificial Intelligence journal <br>
 <b>08/2023:</b> I will serve as Senior Program Committee at AAAI 2024 <br>
 <b>07/2023:</b> My 2023 PhD scholarship was given to Hoang Nguyen and Dai Do <br>
-<b>04/2023:</b> 1 paper accepted at IJCAI 2023 and another at International Journal of Impact Engineering <br>
+
 
 
 
 <details> <summary>Older</summary>
 <p>
+ <b>04/2023:</b> 1 paper accepted at IJCAI 2023 and another at International Journal of Impact Engineering <br>
  <b>01/2023:</b> 1 paper accepted at ICLR 2023  <br>
  <b>12/2022:</b> I have delivered <a href="/talks/2022-12-05-AJCAI">AJCAI22 tutorial </a> on  Memory-based Reinforcement Learning <br>
  <b>11/2022:</b> 1 paper accepted at AAAI 2023 <br>
