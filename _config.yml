@@ -88,7 +88,6 @@ author:
   googlescholar    : "https://scholar.google.com.au/citations?user=q2HbxngAAAAJ&hl=en"
   email            : "thai.le(_at_)deakin.edu.au"
   researchgate     :  "https://www.researchgate.net/profile/Hung-Le-8"
-  uri              :  "https://hungleai.substack.com/"
   uri              : "https://www.slideshare.net/HungLe203?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview"
   bitbucket        : 
   codepen          :
@@ -106,7 +105,7 @@ author:
   orcid            : "https://orcid.org/0000-0002-3126-184X"
   pinterest        :
   soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
+  stackoverflow    : "https://hungleai.substack.com/"
   steam            : 
   tumblr           :
   twitter          : # "replacethistwitterhandle"
@@ -115,7 +114,6 @@ author:
   xing             :
   youtube          :
   wikipedia        :
-
 
 # Reading Files
 include:
