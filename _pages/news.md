@@ -1,5 +1,5 @@
 <b>2024 Blog:</b> I plan to transfer my blogs to <a href="https://hungleai.substack.com/" target="_blank">Substack</a> for ease of management<br>
-<b>12/2023:</b> 1 paper accepted at IJCAI 2024<br>
+<b>04/2024:</b> 1 paper accepted at IJCAI 2024<br>
 <b>02/2024:</b> I will deliver a <a href="https://rl-memory-exploration-tutorial.github.io/" target="_blank">tutorial></a> at <a href="https://www.aamas2024-conference.auckland.ac.nz/" target="_blank">AAMAS 2024</a>. 
 The tutorial will be about <a href="/publications/files/AAMAS2024_Tutorial.pdf" target="_blank">exploration in RL</a>. <br> 
 <b>12/2023:</b> 1 paper accepted at AAMAS 2024<br>
