@@ -27,9 +27,9 @@ redirect_from:
 
 ## Research Statistics
 
-{% assign numastar = 0  %}
+{% assign numastar = 1  %}
 {% for post in site.publications reversed %}
- {% if post.excerpt contains 'color:blue' %}
+ {% if post.excerpt contains 'Kha Pham' %}
    {% assign numastar = numastar | plus:1 %}
    {% include archive-single-cv.html %}
 {% endif %}
