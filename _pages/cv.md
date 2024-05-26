@@ -25,11 +25,11 @@ redirect_from:
 * *Cinnamon AI*, Vietnam. **AI Researcher**, 2017-2019
 * *Viettel R&D*, Vietnam. **ML Engineer**, 2015-2017
 
-## Publication Statistics
+## Research Statistics
 
 {% assign numastar = 0  %}
 {% for post in site.publications reversed %}
- {% if post.excerpt contains 'color:blue' %}
+ {% if post.excerpt contains 'blue' %}
    {% assign numastar = numastar | plus:1 %}
 {% endif %}
  {% endfor %}
