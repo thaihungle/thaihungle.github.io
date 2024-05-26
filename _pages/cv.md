@@ -29,7 +29,7 @@ redirect_from:
 
 {% assign numastar = 0  %}
 {% for post in site.publications reversed %}
- {% if post.excerpt contains 'blue' %}
+ {% if post.excerpt contains 'KDD' %}
    {% assign numastar = numastar | plus:1 %}
 {% endif %}
  {% endfor %}
