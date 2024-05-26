@@ -29,8 +29,9 @@ redirect_from:
 
 {% assign numastar = 0  %}
 {% for post in site.publications reversed %}
- {% if post.excerpt contains 'KDD' %}
+ {% if post.excerpt contains 'color:blue' %}
    {% assign numastar = numastar | plus:1 %}
+   {% include archive-single-cv.html %}
 {% endif %}
  {% endfor %}
 
