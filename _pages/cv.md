@@ -28,15 +28,20 @@ redirect_from:
 ## Research Statistics
 
 {% assign numastar = 0  %}
+{% assign numfirst = 0  %}
 {% assign totalp = site.publications.size  %}
 {% for post in site.publications reversed %}
  {% if post.venue contains 'color:blue' %}
    {% assign numastar = numastar | plus:1 %}
 {% endif %}
+ {% if post.excerpt contains 'Authors: **Hung Le**' %}
+   {% assign numfirst = numfirst | plus:1 %}
+{% endif %}
  {% endfor %}
 
 <ul>
   <li> Number of A* papers: {{ numastar }} ({{ numastar | times:100 | divided_by:totalp }}%)</li>
+  <li> Number of first-author papers: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%)</li>
 </ul>
 
 
