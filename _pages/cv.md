@@ -22,10 +22,60 @@ redirect_from:
 
 * *Deakin University*, Australia. **Research Lecturer**, 2022-now
 * *Deakin University*, Australia. **Associate Research Fellow**, 2019-2022
-* *Cinnamon AI*, Vietnam. **AI Researcher**, 2017-2019
+* *Cinnamon AI*, Vietnam. **AI Researcher**, 2017
 * *Viettel R&D*, Vietnam. **ML Engineer**, 2015-2017
 
-  
+## Research Statistics
+
+{% assign numastar = 0  %}
+{% assign numfirst = 0  %}
+{% assign nips = 0  %}
+{% assign iclr = 0  %}
+{% assign icml = 0  %}
+{% assign notastar = 0  %}
+{% assign oral = 0  %}
+{% assign totalp = site.publications.size  %}
+{% for post in site.publications reversed %}
+ {% if post.venue contains 'color:blue' %}
+   {% assign numastar = numastar | plus:1 %}
+{% endif %}
+ {% if post.excerpt contains 'Authors: **Hung Le**' %}
+   {% if post.venue contains 'NeurIPS' %}
+       {% assign nips = nips | plus:1 %}
+   {% endif %}
+   {% if post.venue contains 'ICLR' %}
+       {% assign iclr = iclr | plus:1 %}
+   {% endif %}
+   {% if post.venue contains 'ICML' %}
+       {% assign icml = icml | plus:1 %}
+   {% endif %}
+   {% if post.venue contains 'color:blue' %}
+       {% assign notastar = notastar | plus:1 %}
+   {% endif %}
+   {% if post.venue contains 'Oral' %}
+       {% assign oral = oral | plus:1 %}
+   {% endif %}
+   {% if post.venue contains 'Spotlight' %}
+       {% assign oral = oral | plus:1 %}
+   {% endif %}
+   {% assign numfirst = numfirst | plus:1 %}
+{% endif %}
+ {% endfor %}
+{% assign other = notastar | minus:nips | minus:iclr | minus:icml %}
+<ul>
+  <li> Total number of A* papers: {{ numastar }} ({{ numastar | times:100 | divided_by:totalp }}%)</li>
+  <li> Number of first-author papers: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%):
+<ul>
+    <li>NeurIPS: {{ nips }} ({{ nips | times:100 | divided_by:numfirst }}%)</li>
+    <li>ICLR: {{ iclr }} ({{ iclr | times:100 | divided_by:numfirst }}%)</li>
+    <li>ICML: {{ icml }} ({{ icml | times:100 | divided_by:numfirst }}%)</li>
+    <li>Other A*: {{ other }} ({{ other | times:100 | divided_by:numfirst }}%) </li>
+    <li>Oral/Spotlight: {{ oral }} ({{ oral | times:100 | divided_by:numfirst }}%)</li>
+  </ul>
+</li>
+
+</ul>
+
 
 ## Publications ({{ site.publications.size }})
   <ul>{% for post in site.publications reversed %}
