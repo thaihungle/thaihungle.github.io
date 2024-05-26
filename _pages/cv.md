@@ -25,7 +25,16 @@ redirect_from:
 * *Cinnamon AI*, Vietnam. **AI Researcher**, 2017-2019
 * *Viettel R&D*, Vietnam. **ML Engineer**, 2015-2017
 
-  
+## Stastistic
+
+{% assign num_astar = 0  %}
+{% for post in site.publications reversed %}
+ {% if post.excerpt contains 'color:blue' %}
+   {% assign num_astar = num_astar | plus:1 %}
+{% endif %}
+ {% endfor %}
+
+<h4> Number of A* papers: {{ num_astar }}</h4>
 
 ## Publications ({{ site.publications.size }})
   <ul>{% for post in site.publications reversed %}
