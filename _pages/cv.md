@@ -36,7 +36,7 @@ redirect_from:
  {% endfor %}
 
 <ul>
-  <li> Number of A* papers: {{ numastar }} ({{ numastar*1.0/totalp }})</li>
+  <li> Number of A* papers: {{ numastar }} ({{ numastar | times:100 | divided_by:totalp }}%)</li>
 </ul>
 
 
