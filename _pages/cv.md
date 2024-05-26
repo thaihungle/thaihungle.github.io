@@ -22,21 +22,21 @@ redirect_from:
 
 * *Deakin University*, Australia. **Research Lecturer**, 2022-now
 * *Deakin University*, Australia. **Associate Research Fellow**, 2019-2022
-* *Cinnamon AI*, Vietnam. **AI Researcher**, 2017-2019
+* *Cinnamon AI*, Vietnam. **AI Researcher**, 2017
 * *Viettel R&D*, Vietnam. **ML Engineer**, 2015-2017
 
 ## Research Statistics
 
-{% assign numastar = 1  %}
+{% assign numastar = 0  %}
+{% assign totalp = site.publications.size  %}
 {% for post in site.publications reversed %}
- {% if post.excerpt contains 'Kha Pham' %}
+ {% if post.venue contains 'color:blue' %}
    {% assign numastar = numastar | plus:1 %}
-   {% include archive-single-cv.html %}
 {% endif %}
  {% endfor %}
 
 <ul>
-  <li> Number of A* papers: {{ numastar }}</li>
+  <li> Number of A* papers: {{ numastar }} ({{ numastar*1.0/totalp }})</li>
 </ul>
 
 
