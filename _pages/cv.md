@@ -55,9 +55,12 @@ redirect_from:
    {% if post.venue contains 'Oral' %}
        {% assign oral = oral | plus:1 %}
    {% endif %}
+<<<<<<< HEAD
    {% if post.venue contains 'Spotlight' %}
        {% assign oral = oral | plus:1 %}
    {% endif %}
+=======
+>>>>>>> 01745aa3f9240e681eff87ee91223f89fa237384
    {% assign numfirst = numfirst | plus:1 %}
 {% endif %}
  {% endfor %}
