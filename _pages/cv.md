@@ -32,7 +32,8 @@ redirect_from:
 {% assign nips = 0  %}
 {% assign iclr = 0  %}
 {% assign icml = 0  %}
-
+{% assign notastar = 0  %}
+{% assign oral = 0  %}
 {% assign totalp = site.publications.size  %}
 {% for post in site.publications reversed %}
  {% if post.venue contains 'color:blue' %}
@@ -48,18 +49,25 @@ redirect_from:
    {% if post.venue contains 'ICML' %}
        {% assign icml = icml | plus:1 %}
    {% endif %}
+   {% if post.venue contains 'color:blue' %}
+       {% assign notastar = notastar | plus:1 %}
+   {% endif %}
+   {% if post.venue contains 'Oral' %}
+       {% assign oral = oral | plus:1 %}
+   {% endif %}
    {% assign numfirst = numfirst | plus:1 %}
 {% endif %}
  {% endfor %}
-{% assign other = numfirst | minus:nips | minus:iclr | minus:icml %}
+{% assign other = notastar | minus:nips | minus:iclr | minus:icml %}
 <ul>
   <li> Total number of A* papers: {{ numastar }} ({{ numastar | times:100 | divided_by:totalp }}%)</li>
-  <li> Number of first-author papers: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%)
+  <li> Number of first-author papers: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%):
 <ul>
     <li>NeurIPS: {{ nips }} ({{ nips | times:100 | divided_by:numfirst }}%)</li>
     <li>ICLR: {{ iclr }} ({{ iclr | times:100 | divided_by:numfirst }}%)</li>
     <li>ICML: {{ icml }} ({{ icml | times:100 | divided_by:numfirst }}%)</li>
     <li>Other A*: {{ other }} ({{ other | times:100 | divided_by:numfirst }}%) </li>
+    <li>Oral/Spotlight: {{ oral }} ({{ oral | times:100 | divided_by:numfirst }}%)</li>
   </ul>
 </li>
 
