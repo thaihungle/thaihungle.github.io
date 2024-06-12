@@ -6,7 +6,7 @@ permalink: /prof_services/
 author_profile: true
 ---
 ## Conference
-- Senior Program Committee AAAI23-24
+- Senior Program Committee AAAI23-25
 - Program Committee ICLR21-24, ICML21-24, NeurIPS20-24, ACML17-20, ECAI24
 
 ## Journal

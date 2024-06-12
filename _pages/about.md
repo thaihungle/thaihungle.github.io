@@ -21,8 +21,8 @@ My current research focus is machine learning, deep learning and artificial memo
 *Endow RL agents with memory to achieve sample-efficiency* 
 - <a href="/posts/2021-11-10-HAI">**Human-AI Symbiosis**</a> <br>
 *Build trustworthy AI agents that are aware of human's needs* 
-- <a href="/posts/2023-09-11-CFK">**Complex System Forcasting with Domain Knowledge**</a> <br>
-*Advance time-series prediction with expert knowledge* 
+- <a href="/posts/2023-09-11-CFK">**Complex System Forecasting with Domain Knowledge**</a> <br>
+*Advanced time-series prediction with expert knowledge* 
 ## News
 
 {%- capture rawContent -%}
