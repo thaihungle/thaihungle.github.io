@@ -1,5 +1,5 @@
 <b>2024 Blog:</b> I plan to transfer my blogs to <a href="https://hungleai.substack.com/" target="_blank">Substack</a> for ease of management<br>
-<b>07/2024:</b> 2 paper accepted at ECAI 2024 and another at ISSTA 2024 <br>
+<b>07/2024:</b> 2 papers accepted at ECAI 2024 and another at ISSTA 2024 <br>
 <b>06/2024:</b> I will serve as Senior Program Committee at AAAI 2025 <br>
 <b>05/2024:</b> 1 paper accepted at ECML-PKDD 2024<br>
 
