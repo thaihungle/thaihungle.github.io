@@ -6,7 +6,7 @@ permalink: /grants/
 author_profile: true
 ---
 ## Grants
-- *Elucidating Human Brain Connectivity Through Deep Learning and Network Analysis*, **Mini ARC Analog Programme (MAAP)**, *25K AUD* + 1 PhD scholarship. Role: (PI) Design deep learning models, 2021-2023
+- *Elucidating Human Brain Connectivity Through Deep Learning and Network Analysis*, **Mini ARC Analog Programme (MAAP)**, *25K AUD* + 1 PhD scholarship (tuition fee + stipend for 3 years), which is equivalent to $254,200 AUD. Role: (PI) Design deep learning models, 2021-2023
 
 ## Awards
 - <a href="https://www.youtube.com/watch?v=MUJkdXDR3x8" target="_blank">Best Paper of KDD'21 Workshop: Document Intelligence</a>, 2021

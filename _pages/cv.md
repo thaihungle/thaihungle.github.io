@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 {% include base_path %}
-<a href="../files/hungle_cv2023.pdf" itemprop="url">Full CV</a>
+<a href="../files/hungle_cv.pdf" itemprop="url">Full CV</a>
 ## Education
 
 * *Deakin University*, Australia. **PhD.** in Information Technology, 2017-2020
