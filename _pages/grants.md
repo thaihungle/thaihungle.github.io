@@ -1,5 +1,4 @@
 ---
-layout: archive
 title: "Grants and Awards"
 excerpt: "Grants"
 permalink: /grants/
@@ -14,4 +13,4 @@ author_profile: true
 - <a href="https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs" target="_blank">PhD Scholarship at Deakin University</a>, *28K AUD* + monthly stipends, 2017
 
 ## Patents
-- *Character recognition apparatus, character recognition method, and program*. **[JP-2021022291-A]**. Filing Date: 30-Jul-2019. 
+- *Character Recognition Apparatus, Character Recognition Method, and Program*. **[JP-2021022291-A]**. Filing Date: 30-Jul-2019. 

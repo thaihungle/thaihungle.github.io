@@ -1,5 +1,4 @@
 ---
-layout: archive
 title: "CURRICULUM VITAE"
 permalink: /cv/
 author_profile: true
@@ -10,7 +9,6 @@ redirect_from:
 {% include base_path %}
 <a href="../files/hungle_cv.pdf" itemprop="url">Full CV</a>
 ## Education
-
 * *Deakin University*, Australia. **PhD.** in Information Technology, 2017-2020
 * *Hanoi University of Science and Technology*, Vietnam. **Master** in Computer Science (drop out), 2016-2017
 * *Hanoi University of Science and Technology*, Vietnam. **Bachelor** in Information Technology-Center for the Gifted Student, 2010-2015
@@ -19,14 +17,12 @@ redirect_from:
 
 
 ## Work experience
-
 * *Deakin University*, Australia. **Research Lecturer**, 2022-now
 * *Deakin University*, Australia. **Associate Research Fellow**, 2019-2022
 * *Cinnamon AI*, Vietnam. **AI Researcher**, 2017
 * *Viettel R&D*, Vietnam. **ML Engineer**, 2015-2017
 
 ## Research Statistics
-
 {% assign numastar = 0  %}
 {% assign numfirst = 0  %}
 {% assign nips = 0  %}
@@ -83,13 +79,11 @@ redirect_from:
   {% endfor %}</ul>
   
 ## Talks ({{ site.talks.size }})
-
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
 ## Teaching ({{ site.teaching.size }})
-
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
