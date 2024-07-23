@@ -14,4 +14,4 @@ author_profile: true
 - <a href="https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs" target="_blank">PhD Scholarship at Deakin University</a>, *28K AUD* + monthly stipends, 2017
 
 ## Patents
-- *CHARACTER RECOGNITION APPARATUS, CHARACTER RECOGNITION METHOD AND PROGRAM: Long Text Line Recognition using Convolutional Associative Memory Network*, **Japan Patent**, Filed, 2019.
+- *Character recognition apparatus, character recognition method, and program*. **[JP-2021022291-A]**. Filing Date: 30-Jul-2019. 

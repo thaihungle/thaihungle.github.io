@@ -23,8 +23,8 @@ My current research focus is machine learning, deep learning and artificial memo
 *Build trustworthy AI agents that are aware of human's needs* 
 - <a href="/posts/2023-09-11-CFK">**Complex System Forecasting with Domain Knowledge**</a> <br>
 *Advanced time-series prediction with expert knowledge* 
-## News
 
+## News
 {%- capture rawContent -%}
   {%- include_relative news.md -%}
 {%- endcapture -%}
