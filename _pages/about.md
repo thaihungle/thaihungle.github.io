@@ -48,7 +48,7 @@ I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target=
 
 ## Past Research Projects
 - **Memory and Attention in Deep Learning** (my PhD at Deakin University, 2017-2020)
-<a href="files/thesis_main.pdf">**PhD. Thesis**</a>. My great supervisors: <a href="https://truyentran.github.io" target="_blank">A/Prof.  Truyen Tran</a> and <a href="https://svethav.github.io" target="_blank">Prof.  Svetha Venkatesh</a>
+<a href="files/thesis_main.pdf" target="_blank">**PhD. Thesis**</a>. My great supervisors: <a href="https://truyentran.github.io" target="_blank">A/Prof.  Truyen Tran</a> and <a href="https://svethav.github.io" target="_blank">Prof.  Svetha Venkatesh</a>
 - **Graphical & Topic Model** (when I did Master at HUST with A/Prof. Khoat Than, 2016-2017 dropout)
 - **Kalman Filter & Optimal Control** (when I worked at Viettel R&D, 2015-2017)
 - **Fuzzy Logics** (when I did Bachelor Honours at HUST with A/Prof. Khang Tran, 2015)
