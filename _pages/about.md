@@ -17,7 +17,7 @@ My current research focuses on pioneering advancements in deep learning, reinfor
 I have made significant contributions in the following areas:
 - **Deep Neural Network Models with Artificial Neural Memory:**
   - Created novel [architectures that incorporate artificial neural memory](/posts/2021-11-10-Arch), leading to breakthroughs in multi-modal and generative AI (e.g., [KDD18](https://dl.acm.org/doi/10.1145/3219819.3219981), [NeurIPS18](https://dl.acm.org/doi/10.5555/3326943.3327082), and [ICLR22](https://openreview.net/forum?id=Harn4_EZBw)).
-  - Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks (e.g., ICLR19, ICML20, and ICLR23).
+  - Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks (e.g., [ICLR19](https://openreview.net/forum?id=r1xlvi0qYm), [ICML20](https://dl.acm.org/doi/abs/10.5555/3524938.3525465), and [ICLR23](https://openreview.net/forum?id=0f-0I6RFAch)).
 - **General-Purpose Neural Computers:**
   - Investigated the design and implementation of neural computers akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning (e.g., [ICLR20](https://openreview.net/forum?id=rkxxA24FDr), [ICML22](https://proceedings.mlr.press/v162/le22b.html)). 
   - Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs (e.g., [Preprint24](https://arxiv.org/abs/2404.11870)).
