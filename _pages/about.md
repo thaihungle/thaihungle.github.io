@@ -15,17 +15,17 @@ I am Hưng, a research lecturer at <a href="http://a2i2.deakin.edu.au" target="_
 Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop *robust, generalizable and human-like AI solutions* for long-term sequence modeling and decision-making. 
 I have made significant contributions in the following areas:
-- **Deep Neural Network Models with Artificial Neural Memory:**
-  - Created novel [architectures that incorporate artificial neural memory](/posts/2021-11-10-Arch), leading to breakthroughs in multi-modal and generative AI (e.g., [KDD18](https://dl.acm.org/doi/10.1145/3219819.3219981), [NeurIPS18](https://dl.acm.org/doi/10.5555/3326943.3327082), and [ICLR22](https://openreview.net/forum?id=Harn4_EZBw)).
-  - Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks (e.g., [ICLR19](https://openreview.net/forum?id=r1xlvi0qYm), [ICML20](https://dl.acm.org/doi/abs/10.5555/3524938.3525465), and [ICLR23](https://openreview.net/forum?id=0f-0I6RFAch)).
-- **General-Purpose Neural Computers:**
-  - Investigated the design and implementation of neural computers akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning (e.g., [ICLR20](https://openreview.net/forum?id=rkxxA24FDr), [ICML22](https://proceedings.mlr.press/v162/le22b.html)). 
-  - Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs (e.g., [Preprint24](https://arxiv.org/abs/2404.11870)).
-- **Memory-Based Reinforcement Learning Agents:**
-  - Designed [agents that leverage memory](/posts/2021-11-10-MemRL) to improve decision-making in dynamic environments (e.g., [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580), [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453), and [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964)).
-  - Developed memory-based optimization approaches to improve online reinforcement learning (e.g., [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198))  
+**Deep Neural Network Models with Artificial Neural Memory:**
+  - Created novel [architectures that incorporate artificial neural memory](/posts/2021-11-10-Arch){:target="_blank"}, leading to breakthroughs in multi-modal and generative AI (👉 [KDD18](https://dl.acm.org/doi/10.1145/3219819.3219981){:target="_blank"}, [NeurIPS18](https://dl.acm.org/doi/10.5555/3326943.3327082){:target="_blank"}, and [ICLR22](https://openreview.net/forum?id=Harn4_EZBw){:target="_blank"}).
+  - Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks (👉 [ICLR19](https://openreview.net/forum?id=r1xlvi0qYm){:target="_blank"}, [ICML20](https://dl.acm.org/doi/abs/10.5555/3524938.3525465){:target="_blank"}, and [ICLR23](https://openreview.net/forum?id=0f-0I6RFAch){:target="_blank"}).
+**General-Purpose Neural Computers:**
+  - Investigated the design and implementation of [neural computers](/posts/2021-11-13-PM){:target="_blank"} akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning (👉 [ICLR20](https://openreview.net/forum?id=rkxxA24FDr){:target="_blank"}, [ICML22](https://proceedings.mlr.press/v162/le22b.html){:target="_blank"}). 
+  - Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs (👉 [Preprint24](https://arxiv.org/abs/2404.11870){:target="_blank"}).
+**Memory-Based Reinforcement Learning Agents:**
+  - Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making in dynamic environments (e.g., [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453){:target="_blank"}, and [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}).
+  - Developed memory-based optimization approaches to improve online reinforcement learning (👉 [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"})  
 
-I have applied these techniques to [time-series](/posts/2023-09-11-CFK), dialogue systems, healthcare, [human-ai symbiosis](/posts/2021-11-10-HAI), material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications.
+I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target="_blank"}, dialogue systems, healthcare, [human-ai symbiosis](/posts/2021-11-10-HAI){:target="_blank"}, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications.
 
 <!---
 ## Current Projects
