@@ -6,7 +6,7 @@ author_profile: true
 ---
 ## Conference
 - Senior Program Committee AAAI23-25
-- Program Committee ICLR21-24, ICML21-24, NeurIPS20-24, ACML17-20, ECAI24
+- Program Committee ICLR21-25, ICML21-24, NeurIPS20-24, ACML17-20, ECAI24
 
 ## Journal
 - Invited reviewer for ACL Rolling Review (ARR), 2023-2024
