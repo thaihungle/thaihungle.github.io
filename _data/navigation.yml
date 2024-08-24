@@ -18,8 +18,11 @@ main:
   - title: "Professional Services"
     url: /prof_services/  
   
-  - title: "Grants/Awards"
+  - title: "Grants"
     url: /grants/
+    
+  - title: "Awards"
+    url: /awards/
 
   - title: "Blog Posts"
     url: /year-archive/

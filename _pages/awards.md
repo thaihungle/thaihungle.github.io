@@ -1,7 +1,7 @@
 ---
-title: "Grants and Awards"
-excerpt: "Grants"
-permalink: /grants/
+title: "Awards"
+excerpt: "Awards"
+permalink: /awards/
 author_profile: true
 ---
 ## Grants
