@@ -6,20 +6,17 @@ main:
   - title: "Preprints"
     url: /preprints/
 
-  - title: "Lectures"
-    url: /lectures/  
-
   - title: "Talks"
     url: /talks/    
 
   - title: "Teaching"
     url: /teaching/  
+    
+  - title: "Grants"
+    url: /grants/
 
   - title: "Professional Services"
     url: /prof_services/  
-  
-  - title: "Grants"
-    url: /grants/
     
   - title: "Awards"
     url: /awards/
@@ -29,5 +26,8 @@ main:
     
   - title: "CV"
     url: /cv/
+  
+  - title: "Lectures"
+    url: /lectures/ 
     
 
