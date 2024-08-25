@@ -1,4 +1,4 @@
-<b>2025 PhD student Intake:</b> 2 PhD scholarships avaible for research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a><br>
+<b>2025 PhD Student Intake:</b> 2 PhD scholarships avaible for research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a><br>
 <b>08/2024:</b> 1 grant accepted at DECRA 2025 <br>
 <b>07/2024:</b> 2 papers accepted at ECAI 2024 and another at ISSTA 2024 <br>
 <b>06/2024:</b> I will serve as Senior Program Committee at AAAI 2025 <br>
