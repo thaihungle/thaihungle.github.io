@@ -73,7 +73,7 @@ redirect_from:
 </ul>
 
 ## Grants ({{ site.grants.size }})
-  <ul>{% for post in grants reversed %}
+  <ul>{% for post in site.grants reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
