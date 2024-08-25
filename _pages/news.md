@@ -1,13 +1,16 @@
-<b>2024 Blog:</b> I plan to transfer my blogs to <a href="https://hungleai.substack.com/" target="_blank">Substack</a> for ease of management<br>
+<b>2025 PhD student Intake:</b> 2 PhD scholarships avaible for research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a>
+<b>07/2024:</b> 1 grant accepted at DECRA 2025 <br>
 <b>07/2024:</b> 2 papers accepted at ECAI 2024 and another at ISSTA 2024 <br>
 <b>06/2024:</b> I will serve as Senior Program Committee at AAAI 2025 <br>
-<b>05/2024:</b> 1 paper accepted at ECML-PKDD 2024<br>
+
 
 
 
 
 <details> <summary>Older</summary>
 <p>
+ <b>05/2024:</b> 1 paper accepted at ECML-PKDD 2024<br>
+ <b>2024 Blog:</b> I plan to transfer my blogs to <a href="https://hungleai.substack.com/" target="_blank">Substack</a> for ease of management<br>
  <b>04/2024:</b> 1 paper accepted at IJCAI 2024<br>
  <b>02/2024:</b> I will deliver a <a href="https://rl-memory-exploration-tutorial.github.io/" target="_blank">tutorial</a> at <a href="https://www.aamas2024-conference.auckland.ac.nz/" target="_blank">AAMAS 2024</a>. 
  The tutorial will be about <a href="/publications/files/AAMAS2024_Tutorial.pdf" target="_blank">exploration in RL</a>. <br> 
