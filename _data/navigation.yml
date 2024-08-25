@@ -3,18 +3,15 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Preprints"
-    url: /preprints/
-
+  - title: "Grants"
+    url: /grants/
+    
   - title: "Talks"
     url: /talks/    
 
   - title: "Teaching"
     url: /teaching/  
     
-  - title: "Grants"
-    url: /grants/
-
   - title: "Professional Services"
     url: /prof_services/  
     
@@ -29,5 +26,8 @@ main:
   
   - title: "Lectures"
     url: /lectures/ 
+    
+  - title: "Preprints"
+    url: /preprints/
     
 
