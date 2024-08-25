@@ -2,13 +2,16 @@
 main:
   - title: "Publications"
     url: /publications/
-
-  - title: "Grants"
-    url: /grants/
+    
+  - title: "Blog Posts"
+    url: /year-archive/
     
   - title: "Talks"
-    url: /talks/    
-
+    url: /talks/  
+    
+  - title: "Grants"
+    url: /grants/
+  
   - title: "Teaching"
     url: /teaching/  
     
@@ -18,8 +21,7 @@ main:
   - title: "Awards"
     url: /awards/
 
-  - title: "Blog Posts"
-    url: /year-archive/
+
     
   - title: "CV"
     url: /cv/
