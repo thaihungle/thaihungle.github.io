@@ -18,10 +18,10 @@ I am Hưng, a research lecturer and <a href="https://www.arc.gov.au/funding-rese
 
 ## My Research
 
-<span style="background-color:LightGray">
+<div style="background-color:LightGray">
 Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop *robust, generalizable and human-like AI solutions* for long-term sequence modeling and decision-making. 
-</span>
+</div>
 
 I have made significant contributions in the following areas:
 
