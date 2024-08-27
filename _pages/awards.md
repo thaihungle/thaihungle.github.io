@@ -7,7 +7,7 @@ author_profile: true
 ## Awards
 - <a href="https://www.youtube.com/watch?v=MUJkdXDR3x8" target="_blank">Best Paper of KDD'21 Workshop: Document Intelligence</a>, 2021
 - <a href="https://www.deakin.edu.au/students/studying/awards-and-recognition/research-prizes-awards-and-medals/alfred-deakin-medals-for-doctoral-theses" target="_blank">Alfred Deakin Medals for Doctoral Theses</a>, *$2K AUD*, 2020
-- Annual PhD Research Grant, Applied AI Institute, $10K AUD, 2019
+- Annual PhD Research Grant, Applied AI Institute, *$10K AUD*, 2019
 - <a href="https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs" target="_blank">PhD Scholarship at Deakin University</a>, *$28K AUD* + monthly stipends, 2017
 
 ## Patents
