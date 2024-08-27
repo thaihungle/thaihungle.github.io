@@ -13,13 +13,15 @@ redirect_from:
 
 ## About
 
-I am Hưng, a research lecturer at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
-<a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>. 
+I am Hưng, a research lecturer and Australian Research Council DECRA Fellow at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
+<a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>.
 
 ## My Research
 
+<span style="color:LightGray">
 Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop *robust, generalizable and human-like AI solutions* for long-term sequence modeling and decision-making. 
+</span>
 I have made significant contributions in the following areas:
 
 **1. Deep Neural Network Models with Artificial Neural Memory:**   
