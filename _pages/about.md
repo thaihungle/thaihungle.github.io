@@ -21,8 +21,8 @@ I am Hưng, a research lecturer and <a href="https://www.arc.gov.au/funding-rese
 <div style="background-color:LightGray">
 Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. 
-I have made significant contributions in the following areas</div>
-
+I have made significant contributions in the following areas:</div>
+<br>
 **1. Deep Neural Network Models with Artificial Neural Memory:**   
 - Created novel [architectures that incorporate artificial neural memory](/posts/2021-11-10-Arch){:target="_blank"}, leading to breakthroughs in multi-modal and generative AI. ✏️ [KDD18](https://dl.acm.org/doi/10.1145/3219819.3219981){:target="_blank"}, [NeurIPS18](https://dl.acm.org/doi/10.5555/3326943.3327082){:target="_blank"}, [ICLR22](https://openreview.net/forum?id=Harn4_EZBw){:target="_blank"}
 - Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks. ✏️ [ICLR19](https://openreview.net/forum?id=r1xlvi0qYm){:target="_blank"}, [ICML20](https://dl.acm.org/doi/abs/10.5555/3524938.3525465){:target="_blank"}, [ICLR23](https://openreview.net/forum?id=0f-0I6RFAch){:target="_blank"}
