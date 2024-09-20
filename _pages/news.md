@@ -1,4 +1,5 @@
 <b>2025 PhD Student Intake:</b> 2 PhD scholarships available for relevant research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a><br>
+<b>09/2024:</b> 1 paper accepted at Transactions on Machine Learning Research journal<br>
 <b>09/2024:</b> I have been invited to deliver a tutorial at AJCAI 2024 <br>
 <b>08/2024:</b> 1 grant accepted at DECRA 2025 <br>
 <b>07/2024:</b> 2 papers accepted at ECAI 2024 (Oral) and another at ISSTA 2024 <br>
