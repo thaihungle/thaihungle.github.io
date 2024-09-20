@@ -29,7 +29,7 @@ I have made significant contributions in the following areas:</div>
 
 **2. General-Purpose Neural Computers:**    
 - Investigated the design and implementation of [neural computers](/posts/2021-11-13-PM){:target="_blank"} akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning. ✏️ [ICLR20](https://openreview.net/forum?id=rkxxA24FDr){:target="_blank"}, [ICML22](https://proceedings.mlr.press/v162/le22b.html){:target="_blank"}
-- Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs. ✏️ [Preprint24](https://arxiv.org/abs/2404.11870){:target="_blank"} 
+- Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs. ✏️ [TMLR24](https://openreview.net/forum?id=dyQ9vFbF6D){:target="_blank"} 
 
 **3. Memory-Based Reinforcement Learning Agents:**   
 - Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}
