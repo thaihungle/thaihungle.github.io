@@ -22,6 +22,7 @@ redirect_from:
 * *Cinnamon AI*, Vietnam. **AI Researcher**, 2017
 * *Viettel R&D*, Vietnam. **ML Engineer**, 2015-2017
 
+<div style="background-color:LightGray">
 ## Research Statistics
 {% assign numastar = 0  %}
 {% assign numfirst = 0  %}
@@ -71,7 +72,7 @@ redirect_from:
 </li>
 
 </ul>
-
+</div>
 ## Grants ({{ site.grants.size }})
   <ul>{% for post in site.grants reversed %}
     {% include archive-single-cv.html %}
