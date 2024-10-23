@@ -52,7 +52,7 @@ I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target=
 
 ## News
 
-<div style="background-color:LightOrange">
+<div style="background-color:Tomato">
 {%- capture rawContent -%}
   {%- include_relative news.md -%}
 {%- endcapture -%}
