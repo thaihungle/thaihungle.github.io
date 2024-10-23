@@ -1,9 +1,10 @@
 <b>2025 PhD Student Intake:</b> 2 PhD scholarships available for relevant research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a>.
 I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
+<b>10/2024:</b> My 2024 PhD scholarship was given to Manh Nguyen<br>
 <b>09/2024:</b> 1 paper accepted at Transactions on Machine Learning Research journal<br>
 <b>09/2024:</b> I have been invited to deliver a tutorial at AJCAI 2024 <br>
 <b>08/2024:</b> 1 grant accepted at Discovery Early Career Researcher Award (DECRA) 2025 <br>
-<b>07/2024:</b> 2 papers accepted at ECAI 2024 (Oral) and another at ISSTA 2024 <br>
+
 
 
 
@@ -11,6 +12,7 @@ I am not accepting master's students at this time. Due to the high volume of app
 
 <details> <summary>Older</summary>
 <p>
+ <b>07/2024:</b> 2 papers accepted at ECAI 2024 (Oral) and another at ISSTA 2024 <br>
  <b>06/2024:</b> I will serve as Senior Program Committee at AAAI 2025 <br>
  <b>05/2024:</b> 1 paper accepted at ECML-PKDD 2024<br>
  <b>2024 Blog:</b> I plan to transfer my blogs to <a href="https://hungleai.substack.com/" target="_blank">Substack</a> for ease of management<br>
