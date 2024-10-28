@@ -16,9 +16,20 @@ redirect_from:
 I am Hưng, a research lecturer and <a href="https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra" target="_blank">Australian Research Council DECRA Fellow </a> at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
 <a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>.
 
+## News
+
+<div style="background-color:AliceBlue">
+{%- capture rawContent -%}
+  {%- include_relative news.md -%}
+{%- endcapture -%}
+<br>
+{{rawContent}}
+</div>
+
+
 ## My Research
 
-<div style="background-color:LightGray">
+<div style="background-color:LightPink">
 Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. 
 I have made significant contributions in the following areas:
@@ -50,15 +61,6 @@ I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target=
 *Advanced time-series prediction with expert knowledge* 
 -->
 
-## News
-
-<div style="background-color:LightGray">
-{%- capture rawContent -%}
-  {%- include_relative news.md -%}
-{%- endcapture -%}
-<br>
-{{rawContent}}
-</div>
 
 ## Past Research Projects
 
