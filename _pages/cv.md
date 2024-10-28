@@ -61,8 +61,8 @@ redirect_from:
  {% endfor %}
 {% assign other = notastar | minus:nips | minus:iclr | minus:icml %}
 <ul>
-  <li> Total number of A* papers: {{ numastar }} ({{ numastar | times:100 | divided_by:totalp }}%)</li>
-  <li> Number of first-author papers: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%):
+  <li> Total number of <b>A* papers</b>: {{ numastar }} ({{ numastar | times:100 | divided_by:totalp }}%)</li>
+  <li> Number of <b>first-author papers</b>: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%):
 <ul>
     <li>NeurIPS: {{ nips }} ({{ nips | times:100 | divided_by:numfirst }}%)</li>
     <li>ICLR: {{ iclr }} ({{ iclr | times:100 | divided_by:numfirst }}%)</li>
