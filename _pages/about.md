@@ -18,13 +18,13 @@ I am Hưng, a research lecturer and <a href="https://www.arc.gov.au/funding-rese
 
 ## News
 
-<div style="background-color:AliceBlue">
+
 {%- capture rawContent -%}
   {%- include_relative news.md -%}
 {%- endcapture -%}
 <br>
 {{rawContent}}
-</div>
+
 
 
 ## My Research
