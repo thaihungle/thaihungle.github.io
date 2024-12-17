@@ -1,5 +1,4 @@
 ---
-
 permalink: /
 title: "Homepage of Dr. Hung Le"
 excerpt: "About me"
@@ -18,19 +17,16 @@ I am Hưng, a research lecturer and <a href="https://www.arc.gov.au/funding-rese
 
 ## News
 
-
 {%- capture rawContent -%}
   {%- include_relative news.md -%}
 {%- endcapture -%}
 <br>
 {{rawContent}}
 
-
-
 ## My Research
 
 <div style="background-color:LightPink">
-Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
+**Foundations:** Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. 
 I have made significant contributions in the following areas:
 </div>
@@ -39,16 +35,21 @@ I have made significant contributions in the following areas:
 - Created novel [architectures that incorporate artificial neural memory](/posts/2021-11-10-Arch){:target="_blank"}, leading to breakthroughs in multi-modal and generative AI. ✏️ [KDD18](https://dl.acm.org/doi/10.1145/3219819.3219981){:target="_blank"}, [NeurIPS18](https://dl.acm.org/doi/10.5555/3326943.3327082){:target="_blank"}, [ICLR22](https://openreview.net/forum?id=Harn4_EZBw){:target="_blank"}
 - Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks. ✏️ [ICLR19](https://openreview.net/forum?id=r1xlvi0qYm){:target="_blank"}, [ICML20](https://dl.acm.org/doi/abs/10.5555/3524938.3525465){:target="_blank"}, [ICLR23](https://openreview.net/forum?id=0f-0I6RFAch){:target="_blank"}
 
-**2. General-Purpose Neural Computers:**    
+**2. General-Purpose and Human-Aligned Neural Architectures:**    
+
 - Investigated the design and implementation of [neural computers](/posts/2021-11-13-PM){:target="_blank"} akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning. ✏️ [ICLR20](https://openreview.net/forum?id=rkxxA24FDr){:target="_blank"}, [ICML22](https://proceedings.mlr.press/v162/le22b.html){:target="_blank"}
 - Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs. ✏️ [TMLR24](https://openreview.net/forum?id=dyQ9vFbF6D){:target="_blank"} 
+- Developed alignment strategies for LLMs, leveraging collective models or program memories to enhance model generalization and safety. ✏️ [AAAI25](files/thesis_main.pdf){:target="_blank"}
 
 **3. Memory-Based Reinforcement Learning Agents:**   
+
 - Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}
 - Developed memory-based optimization approaches to improve reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}
 
-I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target="_blank"}, dialogue systems, healthcare, [human-ai symbiosis](/posts/2021-11-10-HAI){:target="_blank"}, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications.
 
+<div style="background-color:LightPink">
+**Applications:** I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target="_blank"}, dialogue systems, healthcare, [human-ai symbiosis](/posts/2021-11-10-HAI){:target="_blank"}, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications.
+</div>
 <!---
 ## Current Projects
 - <a href="/posts/2021-11-10-Arch">**Neural Memory Architecture**</a> <br>
@@ -60,7 +61,6 @@ I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target=
 - <a href="/posts/2023-09-11-CFK">**Complex System Forecasting with Domain Knowledge**</a> <br>
 *Advanced time-series prediction with expert knowledge* 
 -->
-
 
 ## Past Research Projects
 
