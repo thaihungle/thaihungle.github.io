@@ -26,7 +26,7 @@ I am Hưng, a research lecturer and <a href="https://www.arc.gov.au/funding-rese
 ## My Research
 
 <div style="background-color:LightPink">
-**Foundations:** Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
+<b>Foundations:</b> Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. 
 I have made significant contributions in the following areas:
 </div>
@@ -39,7 +39,7 @@ I have made significant contributions in the following areas:
 
 - Investigated the design and implementation of [neural computers](/posts/2021-11-13-PM){:target="_blank"} akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning. ✏️ [ICLR20](https://openreview.net/forum?id=rkxxA24FDr){:target="_blank"}, [ICML22](https://proceedings.mlr.press/v162/le22b.html){:target="_blank"}
 - Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs. ✏️ [TMLR24](https://openreview.net/forum?id=dyQ9vFbF6D){:target="_blank"} 
-- Developed alignment strategies for LLMs, leveraging collective models or program memories to enhance model generalization and safety. ✏️ [AAAI25](files/thesis_main.pdf){:target="_blank"}
+- Developed alignment strategies for LLMs, leveraging collective models or program memories to enhance model generalization and safety. ✏️ [AAAI25](files/mrpo.pdf){:target="_blank"}
 
 **3. Memory-Based Reinforcement Learning Agents:**   
 
@@ -48,7 +48,7 @@ I have made significant contributions in the following areas:
 
 
 <div style="background-color:LightPink">
-**Applications:** I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target="_blank"}, dialogue systems, healthcare, [human-ai symbiosis](/posts/2021-11-10-HAI){:target="_blank"}, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications.
+<b>Applications:</b> I have applied these techniques to [time-series](/posts/2023-09-11-CFK){:target="_blank"}, dialogue systems, healthcare, [human-ai symbiosis](/posts/2021-11-10-HAI){:target="_blank"}, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications.
 </div>
 <!---
 ## Current Projects
