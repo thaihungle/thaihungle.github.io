@@ -43,8 +43,8 @@ I have made significant contributions in the following areas:
 
 **3. Memory-Based Reinforcement Learning Agents:**   
 
-- Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}
-- Developed memory-based optimization approaches to improve reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}
+- Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}
+- Developed memory-based optimization approaches to improve reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}[AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453){:target="_blank"}
 
 
 <div style="background-color:CornflowerBlue">
@@ -53,7 +53,7 @@ I have made significant contributions in the following areas:
 <br>
 **1. Complex Time-series System Forecasting Reinforced by Expert Knowledge**
 
-This project leverages LLMs and memory techniques with reinforcement learning to integrate expert knowledge for [time-series forecasting](/posts/2023-09-11-CFK){:target="_blank"}. It aims to enhance predictive accuracy in critical areas like healthcare and material science, driving informed decision-making and fostering advancements in forecasting models.This project has been awarded a [DECRA25 grant](/grants/2024-08-25-DECRA){:target="_blank"} of $428,330 AUD.
+This project leverages LLMs and memory techniques with reinforcement learning to integrate expert knowledge for [time-series forecasting](/posts/2023-09-11-CFK){:target="_blank"}. It aims to enhance predictive accuracy in critical areas like healthcare and material science, driving informed decision-making and fostering advancements in forecasting models.This project has been awarded a [DECRA25 grant](/grants/2024-08-25-DECRA){:target="_blank"} of $428,331 AUD.
 
 **2. Obedient Large Language Models (LLMs)**
 
