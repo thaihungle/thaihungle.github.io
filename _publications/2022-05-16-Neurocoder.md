@@ -10,3 +10,16 @@ Artificial Neural Networks are functionally equivalent to special-purpose comput
 
 <a href="https://github.com/thaihungle/Neurocoder">Code</a>&bull;<a href="files/Neurocoder.pdf">PDF</a>&bull;<a href="https://proceedings.mlr.press/v162/le22b.html">Link</a>&bull;<a href="https://icml.cc/media/icml-2022/Slides/17708.pdf">Slides</a>         
 
+![ncoder](/publications/files/ncoder.PNG)<br>
+<center><i>: Neurocoder (a) The Main Network uses a working program to compute the output for the
+input. Here only the final layer of the Main Network is adaptively loaded with the working program
+(1). Other layers use traditional Neural Programs as connection weights (fixed-after-training). (b) The
+Program Controller’s composition network controls access to the Program Memory, emitting queries and
+interpolating gate control signals in response to the input (2). It then performs recurrent multi-head
+program attention to the Program Status (3), triggering attention weights to the Singular Programs
+(4). The attended Singular Programs form an active program using low-rank approximation (5). This
+active program is then used to derive the working program from a residual program produced by the
+Program Controller’s integration network ( 6). (c) The Program Memory stores the representations
+(singular programs) required to reconstruct the active program to be used by the Program Controller.
+Access is controlled through the Program Status including keys (k), and slot usage (m) that are updated
+during the training and computation (7).</i></center><br>
