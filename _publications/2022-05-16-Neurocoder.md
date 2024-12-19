@@ -10,7 +10,10 @@ Artificial Neural Networks are functionally equivalent to special-purpose comput
 
 <a href="https://github.com/thaihungle/Neurocoder">Code</a>&bull;<a href="files/Neurocoder.pdf">PDF</a>&bull;<a href="https://proceedings.mlr.press/v162/le22b.html">Link</a>&bull;<a href="https://icml.cc/media/icml-2022/Slides/17708.pdf">Slides</a>         
 
-![ncoder](/publications/files/ncoder.PNG)<br>
+<p align="center">
+  <img src="/publications/files/ncoder.PNG" alt="ncoder"/>
+</p>
+<br>
 <center><i>: Neurocoder (a) The Main Network uses a working program to compute the output for the
 input. Here only the final layer of the Main Network is adaptively loaded with the working program
 (1). Other layers use traditional Neural Programs as connection weights (fixed-after-training). (b) The
