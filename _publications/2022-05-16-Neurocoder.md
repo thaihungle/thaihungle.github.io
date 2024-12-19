@@ -14,7 +14,7 @@ Artificial Neural Networks are functionally equivalent to special-purpose comput
   <img src="/publications/files/ncoder.PNG" alt="ncoder"/>
 </p>
 <br>
-<center><i>: Neurocoder (a) The Main Network uses a working program to compute the output for the
+<center><i>Neurocoder (a) The Main Network uses a working program to compute the output for the
 input. Here only the final layer of the Main Network is adaptively loaded with the working program
 (1). Other layers use traditional Neural Programs as connection weights (fixed-after-training). (b) The
 Program Controller’s composition network controls access to the Program Memory, emitting queries and
