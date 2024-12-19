@@ -44,10 +44,10 @@ I have made significant contributions in the following areas:
 **3. Memory-Based Reinforcement Learning Agents:**   
 
 - Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}
-- Developed memory-based optimization approaches to improve reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}[AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453){:target="_blank"}
+- Developed memory-based optimization approaches to improve reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/20453){:target="_blank"}
 
 
-<div style="background-color:CornflowerBlue">
+<div style="background-color:Azure">
 <b>Applications:</b> I have applied these techniques to time-series, dialogue systems, healthcare, human-ai symbiosis, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications. The following are some key ongoing projects:
 </div>
 <br>
