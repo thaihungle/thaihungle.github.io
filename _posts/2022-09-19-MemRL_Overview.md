@@ -27,8 +27,8 @@ Since the forms of these memories are different, they are used for different pur
 
 ## Some of our works on this topic
 
-- [*Model-Based Episodic Memory Induces Dynamic Hybrid Controls*](/publication/2021-11-08-MBEC)  
+- [*Model-Based Episodic Memory Induces Dynamic Hybrid Controls*](/publications/2021-11-08-MBEC)  
 
-- [*Episodic Policy Gradient Training*](/publication/2021-12-02-EPGT)  
+- [*Episodic Policy Gradient Training*](/publications/2021-12-02-EPGT)  
 
-- [*Learning to Constrain Policy Optimization with Virtual Trust Region*](/publication/2022-09-15-MCPO)
+- [*Learning to Constrain Policy Optimization with Virtual Trust Region*](/publications/2022-09-15-MCPO)
