@@ -1,14 +1,8 @@
 ---
-
 title: 'Multi-Agent Collaborative Language Model Alignment'
 collection: grants
 permalink: /grants/2024-12-21-COHERE_API
-excerpt: 'Cohere For AI Research Grant Program' 
-
-Amount: $10,000 USD
-
-Duration: '2025-2026'
-
+excerpt: 'Cohere For AI Research Grant <br> Program Amount: $10,000 USD <br>Duration: 2025-2026'
 ---
 
 - **Funding:** $10,000 USD in API Credit. 
