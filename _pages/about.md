@@ -57,7 +57,7 @@ This project leverages LLMs and memory techniques with reinforcement learning to
 
 **2. Obedient Large Language Models (LLMs)**
 
-As LLMs rapidly advances, the need for obedient LLMs is urgent—without it, these models can generate outputs that ignore user needs, values, or ethics. LLMs must be designed to listen and follow orders precisely. By incorporating techniques like [uncertainty estimation](/posts/2024-07-23-UNCERTAIN_LLM){:target="_blank"} and [alignment strategies](/posts/2024-02-19-HALLM){:target="_blank"}, LLMs can be trained to reliably follow human instructions, ensuring their outputs align with societal expectations and ethical standards, while reducing risks and ensuring more controlled, effective [human-ai symbiosis](/posts/2021-11-10-HAI){:target="_blank"}.
+As LLMs rapidly advance, the need for obedient LLMs is urgent—without it, these models can generate outputs that ignore user needs, values, or ethics. LLMs must be designed to listen and follow orders precisely. By incorporating techniques like [uncertainty estimation](/posts/2024-07-23-UNCERTAIN_LLM){:target="_blank"} and [alignment strategies](/posts/2024-02-19-HALLM){:target="_blank"}, LLMs can be trained to reliably follow human instructions, ensuring their outputs align with societal expectations and ethical standards, while reducing risks and ensuring more controlled, effective [human-ai symbiosis](/posts/2021-11-10-HAI){:target="_blank"}.
 This project has secured a valuable seed investment of $10,000 USD through [Cohere For AI Research Grant](/grants/2024-12-21-COHERE_API){:target="_blank"}.
 
 <!---
