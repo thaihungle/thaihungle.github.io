@@ -1,10 +1,10 @@
 <div style="background-color:AliceBlue">
 <b>2025 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a>.
 I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
+<b>01/2025:</b> <a href="/publications/ target="_blank">2 papers</a> have been accepted at ICLR 2025 <br>
 <b>12/2024:</b> Funding Success: <a href="/grants/2024-12-21-COHERE_API" target="_blank">Cohere For AI Research Grant</a><br>
 <b>12/2024:</b> 1 paper has been accepted at AAAI 2025 and another at AAMAS 2025<br>
 <b>12/2024:</b> My <a href="https://thaihungle.github.io/publications/2024-09-20-PANM" target="_blank">TMLR paper</a> has been invited to present at ICLR 2025<br>
-<b>11/2024:</b> I delivered a tutorial on  <a href="https://thaihungle.github.io/talks/2024-11-25-AJCAI" target="_blank">LLM hallucinations</a> at AJCAI 2024 <br>
 
 </div>
 
@@ -15,6 +15,7 @@ I am not accepting master's students at this time. Due to the high volume of app
 
 <details> <summary><b>Older</b> </summary>
 <p>
+ <b>11/2024:</b> I delivered a tutorial on  <a href="https://thaihungle.github.io/talks/2024-11-25-AJCAI" target="_blank">LLM hallucinations</a> at AJCAI 2024 <br>
  <b>10/2024:</b> 1 paper accepted at WACV<br>
  <b>10/2024:</b> My 2024 PhD scholarship was given to Manh Nguyen<br>
  <b>09/2024:</b> 1 paper accepted at Transactions on Machine Learning Research journal<br>
