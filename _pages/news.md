@@ -1,6 +1,7 @@
 <div style="background-color:AliceBlue">
 <b>2025 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a>.
 I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
+<b>02/2025:</b> 🎉 1 paper has been accepted at NAACL 2025(Industry Track) and another at PAKDD 2025 <br>
 <b>01/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">ICLR 2025</a> and another at <a href="/publications" target="_blank">NAACL 2025</a> <br>
 <b>12/2024:</b> 💲 Funding Success: <a href="/grants/2024-12-21-COHERE_API" target="_blank">Cohere For AI Research Grant</a><br>
 <b>12/2024:</b> 🎉 1 paper has been accepted at <a href="/publications" target="_blank">AAAI 2025</a> and another at AAMAS 2025<br>
