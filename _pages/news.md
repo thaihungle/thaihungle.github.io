@@ -1,7 +1,7 @@
 <div style="background-color:AliceBlue">
-<b>2025 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a>.
+<b>🔍2025 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://thaihungle.github.io/grants/2024-08-25-DECRA" target="_blank">my DECRA grant</a>.
 I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
-<b>Hiring 1 Postdoc (Level A, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
+<b>🔍Hiring 1 Postdoc (Level A, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
 If you love diving deep into cutting-edge research and can understand and implement ideas from  
 <a href="https://arxiv.org/abs/2501.12948" target="_blank">this recent work</a> and  
 <a href="https://arxiv.org/abs/2502.05171" target="_blank">this one</a>, contact me!<br>  
