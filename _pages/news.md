@@ -4,12 +4,14 @@ I am not accepting master's students at this time. Due to the high volume of app
 <b>🔍Hiring 1 Postdoc (Level A, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
 If you love diving deep into cutting-edge research and can understand and implement ideas from  
 <a href="https://arxiv.org/abs/2501.12948" target="_blank">this recent work</a> and  
-<a href="https://arxiv.org/abs/2502.05171" target="_blank">this one</a>, contact me!<br>  
+<a href="https://arxiv.org/abs/2502.05171" target="_blank">this one</a>, contact me!<br> 
+----- <br>
+<b>02/2025:</b> 👏 I will serve as Area Chair at ACL 2025
 <b>02/2025:</b> 🎉 1 paper has been accepted at NAACL 2025 (Industry Track) and another at PAKDD 2025 <br>
 <b>01/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">ICLR 2025</a> and another at <a href="/publications" target="_blank">NAACL 2025</a> <br>
 <b>12/2024:</b> 💲 Funding Success: <a href="/grants/2024-12-21-COHERE_API" target="_blank">Cohere For AI Research Grant</a><br>
 <b>12/2024:</b> 🎉 1 paper has been accepted at <a href="/publications" target="_blank">AAAI 2025</a> and another at AAMAS 2025<br>
-<b>12/2024:</b> 👏 My <a href="https://thaihungle.github.io/publications/2024-09-20-PANM" target="_blank">TMLR paper</a> has been invited to present at ICLR 2025<br>
+
 
 </div>
 
@@ -20,6 +22,7 @@ If you love diving deep into cutting-edge research and can understand and implem
 
 <details> <summary><b>Older</b> </summary>
 <p>
+ <b>12/2024:</b> My <a href="https://thaihungle.github.io/publications/2024-09-20-PANM" target="_blank">TMLR paper</a> has been invited to present at ICLR 2025<br>
  <b>11/2024:</b> I delivered a tutorial on  <a href="https://thaihungle.github.io/talks/2024-11-25-AJCAI" target="_blank">LLM hallucinations</a> at AJCAI 2024 <br>
  <b>10/2024:</b> 1 paper accepted at WACV<br>
  <b>10/2024:</b> My 2024 PhD scholarship was given to Manh Nguyen<br>
