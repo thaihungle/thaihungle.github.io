@@ -6,7 +6,7 @@ If you love diving deep into cutting-edge research and can understand and implem
 <a href="https://arxiv.org/abs/2501.12948" target="_blank">this recent work</a> and  
 <a href="https://arxiv.org/abs/2502.05171" target="_blank">this one</a>, contact me!<br> 
 ----- <br>
-<b>02/2025:</b> 👏 I will serve as Area Chair at ACL 2025
+<b>02/2025:</b> 👏 I will serve as Area Chair at ACL 2025<br>
 <b>02/2025:</b> 🎉 1 paper has been accepted at NAACL 2025 (Industry Track) and another at PAKDD 2025 <br>
 <b>01/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">ICLR 2025</a> and another at <a href="/publications" target="_blank">NAACL 2025</a> <br>
 <b>12/2024:</b> 💲 Funding Success: <a href="/grants/2024-12-21-COHERE_API" target="_blank">Cohere For AI Research Grant</a><br>
