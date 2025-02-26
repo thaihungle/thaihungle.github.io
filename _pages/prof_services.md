@@ -5,6 +5,7 @@ permalink: /prof_services/
 author_profile: true
 ---
 ## Conference
+- Area Chair ACL25
 - Senior Program Committee AAAI23-25
 - Program Committee ICLR21-25, ICML21-25, NeurIPS20-24, ACML17-20, ECAI24
 
