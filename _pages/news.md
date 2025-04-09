@@ -7,7 +7,7 @@ If you love diving deep into cutting-edge research and can understand and implem
 <a href="https://arxiv.org/abs/2502.05171" target="_blank">this one</a>, contact me!<br> 
 ----- <br>
 <b>03/2025:</b> 🎉 1 paper has been accepted at Transactions on Machine Learning Research and another at Knowledge-Based Systems journals<br>
-<b>02/2025:</b> 👏 1 of my 2025 PhD scholarship was given to Hiep Nguyen<br>
+<b>02/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Hiep Nguyen<br>
 <b>02/2025:</b> 🎉 1 paper has been accepted at journal Neural Computing and Applications<br>
 <b>02/2025:</b> 👏 I will serve as Area Chair at ACL 2025<br>
 <b>02/2025:</b> 🎉 1 paper has been accepted at NAACL 2025 (Industry Track) and another at PAKDD 2025 <br>
