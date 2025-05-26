@@ -4,12 +4,13 @@ If you love diving deep into cutting-edge research and can understand and implem
 <a href="https://arxiv.org/abs/2501.12948" target="_blank">this recent work</a> and  
 <a href="https://arxiv.org/abs/2502.05171" target="_blank">this one</a>, contact me!<br> 
 ----- <br>
-<b>04/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-16-05-DSEM" target="_blank">ACL 2025 (Findings)</a> <br>
+<b>05/2025:</b> 🎉 1 paper has been accepted at journal <a href="https://thaihungle.github.io/publications/2025-27-05-BRAINRL" target="_blank">Scientific Reports</a><br>
+<b>05/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-16-05-DSEM" target="_blank">ACL 2025 (Findings)</a> <br>
 <b>04/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">IJCAI 2025</a> <br>
 <b>04/2025:</b> 🎉 1 paper has been accepted at International Journal of Impact Engineering journal<br>
 <b>03/2025:</b> 🎉 1 paper has been accepted at Transactions on Machine Learning Research and another at Knowledge-Based Systems journals<br>
 <b>02/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Hiep Nguyen<br>
-<b>02/2025:</b> 🎉 1 paper has been accepted at journal Neural Computing and Applications<br>
+
 
 
 
@@ -22,6 +23,7 @@ If you love diving deep into cutting-edge research and can understand and implem
 
 <details> <summary><b>Older</b> </summary>
 <p>
+ <b>02/2025:</b> 🎉 1 paper has been accepted at journal Neural Computing and Applications<br>
  <b>02/2025:</b> 👏 I will serve as Area Chair at ACL 2025<br>
  <b>02/2025:</b> 🎉 1 paper has been accepted at NAACL 2025 (Industry Track) and another at PAKDD 2025 <br>
  <b>01/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">ICLR 2025</a> and another at <a href="/publications" target="_blank">NAACL 2025</a> <br>
