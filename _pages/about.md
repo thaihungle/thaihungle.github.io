@@ -73,7 +73,8 @@ This project has secured a valuable seed investment of $10,000 USD through [Cohe
 -->
 
 ## Past Research Projects
-
+- **Elucidating Human Brain Connectivity Through Deep Learning and Network Analysis** (my collobrative project with Deakin's School of IT, 2021-2023)
+<a href="https://thaihungle.github.io/grants/2021-01-08-MAAP" target="_blank">Project Details</a>
 - **Memory and Attention in Deep Learning** (my PhD at Deakin University, 2017-2020)
   <a href="files/thesis_main.pdf" target="_blank">**PhD. Thesis**</a>. My great supervisors: <a href="https://truyentran.github.io" target="_blank">A/Prof.  Truyen Tran</a> and <a href="https://svethav.github.io" target="_blank">Prof.  Svetha Venkatesh</a>
 - **Graphical & Topic Model** (when I did Master at HUST with A/Prof. Khoat Than, 2016-2017 dropout)
