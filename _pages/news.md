@@ -1,11 +1,11 @@
 <div style="background-color:AliceBlue">
-
+<b>07/2025:</b> 🎉 1 paper has been accepted at ECAI<br>
 <b>06/2025:</b> 👏 I have been invited to give a talk at the RemembeRL workshop at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
 <b>06/2025:</b> 👏 I have served as Emergency Area Chair for EMNLP 2025<br>
 <b>05/2025:</b> 🎉 1 paper has been accepted at ECML<br>
 <b>05/2025:</b> 🎉 1 paper has been accepted at journal <a href="https://thaihungle.github.io/publications/2025-27-05-BRAINRL" target="_blank">Scientific Reports</a><br>
 <b>05/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-16-05-DSEM" target="_blank">ACL 2025 (Findings)</a> <br>
-<b>04/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">IJCAI 2025</a> <br>
+
 
 </div>
 
@@ -13,7 +13,7 @@
 
 
 
-
+<b>04/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">IJCAI 2025</a> <br>
 <details> <summary><b>Older</b> </summary>
 <p>
 <b>04/2025:</b> 🎉 1 paper has been accepted at International Journal of Impact Engineering journal<br>
