@@ -13,9 +13,10 @@
 
 
 
-<b>04/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">IJCAI 2025</a> <br>
+
 <details> <summary><b>Older</b> </summary>
 <p>
+<b>04/2025:</b> 🎉 2 papers have been accepted at <a href="/publications" target="_blank">IJCAI 2025</a> <br>
 <b>04/2025:</b> 🎉 1 paper has been accepted at International Journal of Impact Engineering journal<br>
 <b>03/2025:</b> 🎉 1 paper has been accepted at Transactions on Machine Learning Research and another at Knowledge-Based Systems journals<br>
 <b>🔍Hiring 1 Postdoc (Level A, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
