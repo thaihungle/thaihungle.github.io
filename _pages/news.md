@@ -1,4 +1,6 @@
 <div style="background-color:AliceBlue">
+<b>🔍 Hiring 1 Intern (Final-Year Undergraduate) – LLM Research:<b>
+We’re seeking a capable student with strong coding skills and interest in large language models. If you’re comfortable implementing and running experiments with <a href=" https://arxiv.org/pdf/2504.02273">models like these</a>, feel free to reach out. <br>
 <b>07/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-29-07-VQMOE" target="_blank">TMLR journal</a><br>
 <b>07/2025:</b> 🎉 1 paper has been accepted at ECAI 2025<br>
 <b>06/2025:</b> 👏 I have been invited to give a talk at <a href="https://workshop-corl-2025.pages.dev/" target="_blank">RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
