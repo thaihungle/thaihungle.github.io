@@ -6,10 +6,11 @@ author_profile: true
 ---
 ## Conference
 - Area Chair ACL25, EMNLP 2025
-- Senior Program Committee AAAI23-25
+- Senior Program Committee AAAI23-26
 - Program Committee ICLR21-25, ICML21-25, NeurIPS20-25, ACML17-20, ECAI24
 
 ## Journal
+- Invited reviewer for IEEE Transactions on Audio, Speech and Language Processing, 2025
 - Invited reviewer for ACL Rolling Review (ARR), 2023-2025
 - Invited reviewer for Scientific Reports, Journal of Machine Learning, 2021
 - Invited reviewer for IEEE Transactions on Knowledge and Data Engineering (TKDE), Knowledge and Information Systems (KAIS), Journal of Machine Learning, 2020
