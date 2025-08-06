@@ -1,5 +1,5 @@
 <div style="background-color:AliceBlue">
-<b>🔍 Intern Opportunity (Final-Year Undergraduate) – <a href="https://a2i2.deakin.edu.au/internships/"target="_blank"> LLM Research:</a></b>
+<b>🔍 Intern Opportunity (Final-Year Undergraduate) – <a href="https://a2i2.deakin.edu.au/internships/" target="_blank"> LLM Research:</a></b>
 We’re seeking a capable student with strong coding skills and interest in large language models. If you’re comfortable implementing and running experiments with <a href=" https://arxiv.org/pdf/2504.02273">models like these</a>, feel free to reach out. <br>
 <b>07/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-29-07-VQMOE" target="_blank">TMLR journal</a><br>
 <b>07/2025:</b> 🎉 1 paper has been accepted at ECAI 2025<br>
