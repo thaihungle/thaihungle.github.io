@@ -1,6 +1,7 @@
 <div style="background-color:AliceBlue">
 <b>🔍 Intern Opportunity (Final-Year Undergraduate) – <a href="https://a2i2.deakin.edu.au/internships/" target="_blank"> LLM Research:</a></b>
 We’re seeking a capable student with strong coding skills and interest in large language models. If you’re comfortable implementing and running experiments with <a href=" https://arxiv.org/pdf/2504.02273">models like these</a>, feel free to reach out. <br>
+<b>08/2025:</b> 🎉 2 papers have been accepted at <a href="https://thaihungle.github.io/publications/2025-28-08-TIMEMD" target="_blank">ICDM 2025</a> <br>
 <b>08/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-21-08-ALEC" target="_blank">EMNLP 2025 (Findings)</a> <br>
 <b>08/2025:</b> 👏 I will give a talk at <a href="https://www.eventbrite.com.au/e/seminar-series-by-sydney-ai-meetup-tickets-1584700735559" target="_blank">Sydney AI Meetup</a><br>
 <b>07/2025:</b> 🎉 1 paper has been accepted at ECAI 2025 and another at <a href="https://thaihungle.github.io/publications/2025-29-07-VQMOE" target="_blank">TMLR journal</a><br>
