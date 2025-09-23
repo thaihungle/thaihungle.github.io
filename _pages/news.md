@@ -6,7 +6,7 @@
 <b>08/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-21-08-ALEC" target="_blank">EMNLP 2025 (Findings)</a> <br>
 <b>08/2025:</b> 👏 I will give a talk at <a href="https://thaihungle.github.io/talks/2025-08-29-SydneyAI" target="_blank">Sydney AI Meetup</a><br>
 <b>07/2025:</b> 🎉 1 paper has been accepted at ECAI 2025 and another at <a href="https://thaihungle.github.io/publications/2025-29-07-VQMOE" target="_blank">TMLR journal</a><br>
-<b>06/2025:</b> 👏 I have been invited to give a talk at <a href="https://workshop-corl-2025.pages.dev/" target="_blank">RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
+<b>06/2025:</b> 👏 I have been invited to give a talk at <a href="https://rememberl-corl25.github.io/" target="_blank">RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
 
 
 
