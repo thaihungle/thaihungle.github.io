@@ -1,7 +1,6 @@
 <div style="background-color:AliceBlue">
 
-<b>09/2025:</b> 👏 I have been invited for an interview by Australian Academy at <a href="https://www.atse.org.au/events/ai-horizons-conversations-with-australias-leading-and-emerging-researchers/" target="_blank">AI Horizons</a> event<br>
-<b>08/2025:</b> 👏 I will give a talk at <a href="https://thaihungle.github.io/talks/2025-08-29-SydneyAI" target="_blank">Sydney AI Meetup</a><br>
+<b>09/2025:</b> 👏 I have been invited for an interview by Australian Academy at <a href="/talks/2025-09-22-AIH" target="_blank">AI Horizons</a> event<br>
 <b>08/2025:</b> 🎉 2 papers have been accepted at <a href="https://thaihungle.github.io/publications/2025-28-08-TIMEMD" target="_blank">ICDM 2025</a> <br>
 <b>08/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-21-08-ALEC" target="_blank">EMNLP 2025 (Findings)</a> <br>
 <b>08/2025:</b> 👏 I will give a talk at <a href="https://thaihungle.github.io/talks/2025-08-29-SydneyAI" target="_blank">Sydney AI Meetup</a><br>
