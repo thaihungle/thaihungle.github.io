@@ -1,10 +1,11 @@
 <div style="background-color:AliceBlue">
-<b>09/2025:</b> 👏 I have given <a href="/talks/2025-09-27-CORL" target="_blank">a talk at RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
+<b>10/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Yafeng Wu<br>
+<b>09/2025:</b> 👏 I gave <a href="/talks/2025-09-27-CORL" target="_blank">a talk at RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
 <b>09/2025:</b> 👏 I have been invited for an interview by Australian Academy at <a href="/talks/2025-09-22-AIH" target="_blank">AI Horizons</a> event<br>
 <b>08/2025:</b> 🎉 2 papers have been accepted at <a href="https://thaihungle.github.io/publications/2025-28-08-TIMEMD" target="_blank">ICDM 2025</a> <br>
 <b>08/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-21-08-ALEC" target="_blank">EMNLP 2025 (Findings)</a> <br>
 <b>08/2025:</b> 👏 I will give a talk at <a href="https://thaihungle.github.io/talks/2025-08-29-SydneyAI" target="_blank">Sydney AI Meetup</a><br>
-<b>07/2025:</b> 🎉 1 paper has been accepted at ECAI 2025 and another at <a href="https://thaihungle.github.io/publications/2025-29-07-VQMOE" target="_blank">TMLR journal</a><br>
+
 
 
 
@@ -21,6 +22,7 @@
 
 <details> <summary><b>Older</b> </summary>
 <p>
+<b>07/2025:</b> 🎉 1 paper has been accepted at ECAI 2025 and another at <a href="https://thaihungle.github.io/publications/2025-29-07-VQMOE" target="_blank">TMLR journal</a><br>
 <b>06/2025:</b> 👏 I have served as Emergency Area Chair for EMNLP 2025<br>
 <b>🔍 Intern Opportunity (Final-Year Undergraduate) – <a href="https://a2i2.deakin.edu.au/internships/" target="_blank"> LLM Research:</a></b>
 We’re seeking a capable student with strong coding skills and interest in large language models. If you’re comfortable implementing and running experiments with <a href=" https://arxiv.org/pdf/2504.02273">models like these</a>, feel free to reach out. <br>
