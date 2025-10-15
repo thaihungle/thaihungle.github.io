@@ -1,5 +1,5 @@
 <div style="background-color:AliceBlue">
-<b>10/2025:</b> 🎉 1 paper has been accepted at Transactions on Machine Learning Research<br>
+<b>10/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-06-10-MemoryR" target="_blank">Transactions on Machine Learning Research</a><br>
 <b>10/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Yafeng Wu<br>
 <b>09/2025:</b> 👏 I gave <a href="/talks/2025-09-27-CORL" target="_blank">a talk at RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
 <b>09/2025:</b> 👏 I have been invited for an interview by Australian Academy at <a href="/talks/2025-09-22-AIH" target="_blank">AI Horizons</a> event<br>

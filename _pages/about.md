@@ -38,7 +38,7 @@ I have made significant contributions in the following areas:
 **2. General-Purpose and Human-Aligned Neural Architectures:**    
 
 - Investigated the design and implementation of [neural computers](/posts/2021-11-13-PM){:target="_blank"} akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning. ✏️ [ICLR20](https://openreview.net/forum?id=rkxxA24FDr){:target="_blank"}, [ICML22](https://proceedings.mlr.press/v162/le22b.html){:target="_blank"}
-- Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs. ✏️ [TMLR24](https://openreview.net/forum?id=dyQ9vFbF6D){:target="_blank"} 
+- Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs. ✏️ [TMLR24](https://openreview.net/forum?id=dyQ9vFbF6D){:target="_blank"}✏️ [TMLR25](https://openreview.net/forum?id=tmdwuU2uKs){:target="_blank"}
 - Developed alignment strategies for LLMs, leveraging collective models or program memories to enhance model generalization and safety. ✏️ [AAAI25](files/mrpo.pdf){:target="_blank"}
 
 **3. Memory-Based Reinforcement Learning Agents:**   
