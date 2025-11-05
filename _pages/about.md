@@ -12,7 +12,7 @@ redirect_from:
 
 ## About
 
-I am Hưng, a research lecturer and <a href="https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra" target="_blank">Australian Research Council DECRA Fellow </a> at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
+I am Hưng, a senior research lecturer and <a href="https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra" target="_blank">Australian Research Council DECRA Fellow </a> at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
 <a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>.
 
 ## News
