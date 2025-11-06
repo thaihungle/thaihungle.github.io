@@ -1,5 +1,5 @@
 <div style="background-color:AliceBlue">
-<b>11/2025:</b> 👏 I has been promoted to Senior Research Lecturer position (~ Assoc. Professor in the US)<br>
+<b>11/2025:</b> 👏 I have been promoted to Senior Research Lecturer position (~ Assoc. Professor in the US)<br>
 <b>10/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-06-10-MemoryR" target="_blank">Transactions on Machine Learning Research</a> (J2C certificate)<br>
 <b>10/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Yafeng Wu<br>
 <b>09/2025:</b> 👏 I gave <a href="/talks/2025-09-27-CORL" target="_blank">a talk at RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
