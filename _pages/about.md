@@ -27,7 +27,7 @@ I am Hưng, a senior research lecturer and <a href="https://www.arc.gov.au/fundi
 
 <div style="background-color:LightPink">
 <b>Foundations:</b> Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
-My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. 
+My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. These technologies support diverse applications.
 My students and I have made significant contributions in the following areas:
 </div>
 <br>
@@ -41,12 +41,16 @@ My students and I have made significant contributions in the following areas:
 
 - Developed alignment strategies for LLMs, leveraging collective models or external memories to enhance model generalization and safety. ✏️ [AAAI25](files/mrpo.pdf){:target="_blank"}, [ACL25†](https://openreview.net/forum?id=XJIYS7s6Il){:target="_blank"}, [EMNLP25†](https://openreview.net/forum?id=VpRQTsfcdG){:target="_blank"}
 - Causality-aware models for interpretable decision-making and integrating structural reasoning into deep models [IJCAI25†](https://openreview.net/forum?id=emns7tgDOq){:target="_blank"}, [TMLR25†](https://openreview.net/forum?id=sNzBi8rZTy){:target="_blank"}
-- [Hallucination and uncertainty mitigation](/posts/2024-07-23-UNCERTAIN_LLM){:target="_blank"} for modern AI models such as LLMs. ✏️ [AAAI26†](https://openreview.net/forum?id=7inKMt7s2X){:target="_blank"}
+- [Hallucination and uncertainty estimation](/posts/2024-07-23-UNCERTAIN_LLM){:target="_blank"} for modern AI models such as LLMs. ✏️ [AAAI26†](https://openreview.net/forum?id=7inKMt7s2X){:target="_blank"}
 
 **3. Sustainable Autonomous Agents:**   
 
 - Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making while using less computation. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}, [ICLR2025](https://openreview.net/forum?id=We5z3UEnUY){:target="_blank"}
 - Developed memory-based optimization approaches to improve sample-efficiency in reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/){:target="_blank"}
+
+**4. Specialized Data Modeling for Science and Industry**
+- Pioneered advanced time-series forecasting techniques that support a broad range of scientific and engineering applications. ✏️ [ICDM25](https://arxiv.org/abs/2510.01206){:target="_blank"}
+- Advanced OCR and document intelligence using machine learning techniques for robust text extraction, layout understanding, and automated information processing. ✏️ [TMLR23†](https://openreview.net/forum?id=wzRE5kTnl3){:target="_blank"}
 
 Note: † means student works.
 
