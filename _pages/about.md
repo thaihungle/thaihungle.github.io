@@ -12,7 +12,7 @@ redirect_from:
 
 ## About
 
-I am Hưng, a senior research lecturer and <a href="https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra" target="_blank">Australian Research Council DECRA Fellow </a> at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Institute (A2I2)</a>, 
+I am Hưng, a senior research lecturer and <a href="https://www.arc.gov.au/funding-research/funding-schemes/discovery-program/discovery-early-career-researcher-award-decra" target="_blank">Australian Research Council DECRA Fellow </a> at <a href="http://a2i2.deakin.edu.au" target="_blank">Applied Artificial Intelligence Initiative (A2I2)</a>, 
 <a href="https://www.deakin.edu.au" target="_blank">Deakin University</a>.
 
 ## News
@@ -28,24 +28,28 @@ I am Hưng, a senior research lecturer and <a href="https://www.arc.gov.au/fundi
 <div style="background-color:LightPink">
 <b>Foundations:</b> Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. 
-I have made significant contributions in the following areas:
+My students and I have made significant contributions in the following areas:
 </div>
 <br>
-**1. Deep Neural Network Models with Artificial Neural Memory:**   
+
+**1. Robust Neural Networks with Artificial Neural Memory:**   
 - Created novel [architectures that incorporate artificial neural memory](/posts/2021-11-10-Arch){:target="_blank"}, leading to breakthroughs in multi-modal and generative AI. ✏️ [KDD18](https://dl.acm.org/doi/10.1145/3219819.3219981){:target="_blank"}, [NeurIPS18](https://dl.acm.org/doi/10.5555/3326943.3327082){:target="_blank"}, [ICLR22](https://openreview.net/forum?id=Harn4_EZBw){:target="_blank"}
-- Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks. ✏️ [ICLR19](https://openreview.net/forum?id=r1xlvi0qYm){:target="_blank"}, [ICML20](https://dl.acm.org/doi/abs/10.5555/3524938.3525465){:target="_blank"}, [ICLR23](https://openreview.net/forum?id=0f-0I6RFAch){:target="_blank"}
-
-**2. General-Purpose and Human-Aligned Neural Architectures:**    
-
+- Developed foundational theories for memory operations, enabling more effective learning and reasoning in neural networks. ✏️ [ICLR19](https://openreview.net/forum?id=r1xlvi0qYm){:target="_blank"}, [ICML20](https://dl.acm.org/doi/abs/10.5555/3524938.3525465){:target="_blank"}, [ICLR23†](https://openreview.net/forum?id=0f-0I6RFAch){:target="_blank"}
 - Investigated the design and implementation of [neural computers](/posts/2021-11-13-PM){:target="_blank"} akin to Universal Turing Machines, capable of handling diverse tasks such as continual learning, machine reasoning and reinforcement learning. ✏️ [ICLR20](https://openreview.net/forum?id=rkxxA24FDr){:target="_blank"}, [ICML22](https://proceedings.mlr.press/v162/le22b.html){:target="_blank"}
 - Devised a general memory module that enhances the generalization and reasoning capabilities of various deep learning models from small RNNs to giant LLMs. ✏️ [TMLR24](https://openreview.net/forum?id=dyQ9vFbF6D){:target="_blank"}, [TMLR25](https://openreview.net/forum?id=tmdwuU2uKs){:target="_blank"}
-- Developed alignment strategies for LLMs, leveraging collective models or program memories to enhance model generalization and safety. ✏️ [AAAI25](files/mrpo.pdf){:target="_blank"}
 
-**3. Memory-Based Reinforcement Learning Agents:**   
+**2. Human-Aligned Artificial Intelligence:**    
+
+- Developed alignment strategies for LLMs, leveraging collective models or external memories to enhance model generalization and safety. ✏️ [AAAI25](files/mrpo.pdf){:target="_blank"}, [ACL25†](https://openreview.net/forum?id=XJIYS7s6Il){:target="_blank"}, [EMNLP25†](https://openreview.net/forum?id=VpRQTsfcdG){:target="_blank"}
+- Causality-aware models for interpretable decision-making and integrating structural reasoning into deep models [IJCAI25†](https://openreview.net/forum?id=emns7tgDOq){:target="_blank"}, [TMLR25†](https://openreview.net/forum?id=sNzBi8rZTy){:target="_blank"}
+- Hallucination and uncertainty mitigation for modern AI models such as LLMs. ✏️ [AAAI26†](https://openreview.net/forum?id=7inKMt7s2X){:target="_blank"}
+
+**3. Sample-efficient Memory-Based Autonomous Agents:**   
 
 - Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}, [ICLR2025](https://openreview.net/forum?id=We5z3UEnUY){:target="_blank"}
 - Developed memory-based optimization approaches to improve reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/){:target="_blank"}
 
+Note: † means student works.
 
 <div style="background-color:Azure">
 <b>Applications:</b> I have applied these techniques to time-series, dialogue systems, healthcare, human-ai symbiosis, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications. The following are some key ongoing projects:
