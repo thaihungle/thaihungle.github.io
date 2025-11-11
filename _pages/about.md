@@ -23,10 +23,10 @@ I am Hưng, a senior research lecturer and <a href="https://www.arc.gov.au/fundi
 <br>
 {{rawContent}}
 
-## My Research
+## Research Focus
 
 <div style="background-color:LightPink">
-<b>Foundations:</b> Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
+Inspired by biological systems and traditional computer architectures, I am deeply passionate about advancing the capacity of neural networks for representational (the what) and functional (the how) learning in computer science. 
 My current research focuses on pioneering advancements in deep learning, reinforcement learning, and artificial memory to develop <i>robust, generalizable and human-like AI solutions</i> for long-term sequence modeling and decision-making. These technologies support diverse applications.
 My students and I have made significant contributions in the following areas:
 </div>
@@ -54,8 +54,10 @@ My students and I have made significant contributions in the following areas:
 
 Note: † means student works.
 
+## Applications
+
 <div style="background-color:Azure">
-<b>Applications:</b> I have applied these techniques to time-series, dialogue systems, healthcare, human-ai symbiosis, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications. The following are some key ongoing projects:
+I have applied these techniques to time-series, dialogue systems, healthcare, human-ai symbiosis, material science, robotics and gaming applications, demonstrating a commitment to advancing AI capabilities across various domains through innovative research and practical applications. The following are some key ongoing projects:
 </div>
 <br>
 **1. Complex Time-series System Forecasting Reinforced by Expert Knowledge**
