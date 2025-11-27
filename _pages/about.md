@@ -40,7 +40,7 @@ My students and I have made significant contributions in the following areas:
 **2. Human-Aligned Artificial Intelligence:**    
 
 - Developed alignment strategies for LLMs, leveraging collective models or external memories to enhance model generalization and safety. ✏️ [AAAI25](files/mrpo.pdf){:target="_blank"}, [ACL25†](https://openreview.net/forum?id=XJIYS7s6Il){:target="_blank"}, [EMNLP25†](https://openreview.net/forum?id=VpRQTsfcdG){:target="_blank"}
-- Causality-aware models for interpretable decision-making and integrating structural reasoning into deep models [IJCAI25†](https://openreview.net/forum?id=emns7tgDOq){:target="_blank"}, [TMLR25†](https://openreview.net/forum?id=sNzBi8rZTy){:target="_blank"}
+- Causality-aware models for interpretable decision-making and integrating structural reasoning into deep models. ✏️ [IJCAI25†](https://openreview.net/forum?id=emns7tgDOq){:target="_blank"}, [TMLR25†](https://openreview.net/forum?id=sNzBi8rZTy){:target="_blank"}
 - [Hallucination and uncertainty estimation](/posts/2024-07-23-UNCERTAIN_LLM){:target="_blank"} for modern AI models such as LLMs. ✏️ [AAAI26†](https://openreview.net/forum?id=7inKMt7s2X){:target="_blank"}
 
 **3. Sustainable Autonomous Agents:**   
