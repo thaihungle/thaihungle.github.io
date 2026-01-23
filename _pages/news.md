@@ -1,7 +1,7 @@
 <div style="background-color:AliceBlue">
 <b>🔍Hiring 1 Postdoc (Level A, PhD, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
 If you love Mixture of Experts and can implement ideas from  <a href="https://aclanthology.org/2025.findings-naacl.107.pdf" target="_blank">our works</a>, contact me!<br> 
-<b>11/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2026-23-01-SPECTF" target="_blank">AISTATS 2026</a><br>
+<b>01/2026:</b> 🎉 1 paper has been accepted at <a href="/publications/2026-23-01-SPECTF" target="_blank">AISTATS 2026</a><br>
 <b>11/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-10-11-PRO" target="_blank">AAAI 2026</a><br>
 <b>11/2025:</b> 👏 I have been promoted to Senior Research Lecturer position (~ Assoc. Professor in the US)<br>
 <b>10/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-06-10-MemoryR" target="_blank">Transactions on Machine Learning Research</a> (J2C certificate)<br>
