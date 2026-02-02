@@ -5,9 +5,9 @@ permalink: /prof_services/
 author_profile: true
 ---
 ## Conference
-- Area Chair ACL25-26, EMNLP 2025
+- Area Chair ACL25-26, EMNLP25
 - Senior Program Committee AAAI23-26
-- Program Committee ICLR21-26, ICML21-26, NeurIPS20-25, ACML17-20, ECAI24, AISTATS26
+- Program Committee ICLR21-26, ICML21-26, NeurIPS20-25, ACML17-20, ECAI24, AISTATS26, IJCAI26
 
 ## Journal
 - Invited reviewer for IEEE Transactions on Audio, Speech and Language Processing, 2025
