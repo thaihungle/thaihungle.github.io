@@ -1,12 +1,12 @@
 <div style="background-color:AliceBlue">
-<b>🔍Hiring 1 Postdoc (Level A, PhD, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
-If you love Mixture of Experts and can implement ideas from  <a href="https://aclanthology.org/2025.findings-naacl.107.pdf" target="_blank">our works</a>, contact me!<br> 
+<b>02/2026:</b> 🎉 Our <a href="https://arxiv.org/html/2511.09864v1" target="_blank">LLM work</a> has been selected for Oral Presentation at Deakin Defence Conference 2026<br>
+<b>02/2026:</b> 🎉 My <a href="/publications/2025-23-01-SHM" target="_blank">ICLR25 paper</a> has been selected for Oral Presentation at Kingston AI Symposium 2026<br>
 <b>01/2026:</b> 🎉 1 paper has been accepted at <a href="/publications/2026-23-01-SPECTF" target="_blank">AISTATS 2026</a><br>
 <b>11/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-10-11-PRO" target="_blank">AAAI 2026</a><br>
 <b>11/2025:</b> 👏 I have been promoted to Senior Lecturer position (~ Assoc. Professor in the US)<br>
 <b>10/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-06-10-MemoryR" target="_blank">Transactions on Machine Learning Research</a> (J2C certificate)<br>
-<b>10/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Yafeng Wu<br>
-<b>09/2025:</b> 👏 I gave <a href="/talks/2025-09-27-CORL" target="_blank">a talk at RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
+
+
 
 
 
@@ -28,6 +28,10 @@ If you love Mixture of Experts and can implement ideas from  <a href="https://ac
 
 <details> <summary><b>Older</b> </summary>
 <p>
+<b>10/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Yafeng Wu<br>
+<b>09/2025:</b> 👏 I gave <a href="/talks/2025-09-27-CORL" target="_blank">a talk at RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
+<b>🔍Hiring 1 Postdoc (Level A, PhD, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
+If you love Mixture of Experts and can implement ideas from  <a href="https://aclanthology.org/2025.findings-naacl.107.pdf" target="_blank">our works</a>, contact me!<br> 
 <b>09/2025:</b> 👏 I have been invited for an interview by Australian Academy at <a href="/talks/2025-09-22-AIH" target="_blank">AI Horizons</a> event<br>
 <b>08/2025:</b> 🎉 2 papers have been accepted at <a href="https://thaihungle.github.io/publications/2025-28-08-TIMEMD" target="_blank">ICDM 2025</a> <br>
 <b>08/2025:</b> 🎉 1 paper has been accepted at <a href="https://thaihungle.github.io/publications/2025-21-08-ALEC" target="_blank">EMNLP 2025 (Findings)</a> <br>
