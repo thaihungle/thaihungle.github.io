@@ -17,7 +17,7 @@ redirect_from:
 
 
 ## Work experience
-* *Deakin University*, Australia. **Senior Research Lecturer**, 2026-now
+* *Deakin University*, Australia. **Senior Lecturer**, 2026-now
 * *Deakin University*, Australia. **Research Lecturer**, 2022-2025
 * *Deakin University*, Australia. **Associate Research Fellow**, 2019-2022
 * *Cinnamon AI*, Vietnam. **AI Researcher**, 2017

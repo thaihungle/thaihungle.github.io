@@ -1,10 +1,12 @@
 <div style="background-color:AliceBlue">
+<b>🔍2026 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://arxiv.org/pdf/2603.20640" target="_blank">our paper on agentic LLMs</a>.
+  I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
 <b>02/2026:</b> 🎉 Our <a href="https://arxiv.org/html/2511.09864v1" target="_blank">LLM work</a> has been selected for Oral Presentation at Deakin Defence Conference 2026<br>
 <b>02/2026:</b> 🎉 My <a href="/publications/2025-23-01-SHM" target="_blank">ICLR25 paper</a> has been selected for Oral Presentation at Kingston AI Symposium 2026<br>
 <b>01/2026:</b> 🎉 1 paper has been accepted at <a href="/publications/2026-23-01-SPECTF" target="_blank">AISTATS 2026</a><br>
 <b>11/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-10-11-PRO" target="_blank">AAAI 2026</a><br>
 <b>11/2025:</b> 👏 I have been promoted to Senior Lecturer position (~ Assoc. Professor in the US)<br>
-<b>10/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-06-10-MemoryR" target="_blank">Transactions on Machine Learning Research</a> (J2C certificate)<br>
+
 
 
 
@@ -28,6 +30,7 @@
 
 <details> <summary><b>Older</b> </summary>
 <p>
+<b>10/2025:</b> 🎉 1 paper has been accepted at <a href="/publications/2025-06-10-MemoryR" target="_blank">Transactions on Machine Learning Research</a> (J2C certificate)<br>
 <b>10/2025:</b> 👏 1 of my 2025 PhD scholarships was given to Yafeng Wu<br>
 <b>09/2025:</b> 👏 I gave <a href="/talks/2025-09-27-CORL" target="_blank">a talk at RemembeRL workshop</a> at <a href="https://www.corl.org/" target="_blank">CoRL 2025</a><br>
 <b>🔍Hiring 1 Postdoc (Level A, PhD, Junior) – LLM Research:</b> We’re looking for a postdoc to work on large language models (LLMs). 
