@@ -1,7 +1,7 @@
 <div style="background-color:AliceBlue">
 <b>🔍2026 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://arxiv.org/pdf/2603.20640" target="_blank">our paper on agentic LLMs</a>.
   I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
-<b>03/2026:</b> 👏 Welcome Tien-Anh Nguyen and Khanh-Binh Nguyen to the team as Research Fellows! Great things ahead!<br>
+<b>03/2026:</b> 👏 Welcome Tien-Anh Nguyen and Khanh-Binh Nguyen to the team! Great things ahead!<br>
 <b>02/2026:</b> 🎉 Our <a href="https://arxiv.org/html/2511.09864v1" target="_blank">LLM work</a> has been selected for Oral Presentation at Deakin Defence Conference 2026<br>
 <b>02/2026:</b> 🎉 My <a href="/publications/2025-23-01-SHM" target="_blank">ICLR25 paper</a> has been selected for Oral Presentation at Kingston AI Symposium 2026<br>
 <b>01/2026:</b> 🎉 1 paper has been accepted at <a href="/publications/2026-23-01-SPECTF" target="_blank">AISTATS 2026</a><br>
