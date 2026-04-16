@@ -1,7 +1,7 @@
 <div style="background-color:AliceBlue">
 <b>🔍2026 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://arxiv.org/pdf/2603.20640" target="_blank">our paper on agentic LLMs</a>.
   I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
-<b>04/2026:</b> 👏 Working on LLM reasoning or multi-agent debate (MAD)? We just shipped a 100x faster <a href="https://github.com/DA2I2-SLM/DAR" target="_blank">open-source MAD</a> library!
+<b>04/2026:</b> 👏 We just shipped a 100x faster <a href="https://github.com/DA2I2-SLM/DAR" target="_blank">open-source Multi-agent Debate</a> library!<br>
 <b>04/2026:</b> 👏 I will serve as Area Chair for NeurIPS 2026<br>
 <b>04/2026:</b> 🎉 2 papers have been accepted at  <a href="/publications/" target="_blank">ACL 2026 (Findings)</a><br>
 <b>03/2026:</b> 👏 Welcome Tien-Anh Nguyen and Khanh-Binh Nguyen to the team! Great things ahead!<br>
