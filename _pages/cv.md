@@ -38,7 +38,7 @@ redirect_from:
  {% if post.venue contains 'color:blue' %}
    {% assign numastar = numastar | plus:1 %}
 {% endif %}
- {% if post.excerpt contains 'Authors: **Hung Le**' or post.excerpt contains 'Authors: **Hung Le†**' %}
+ {% if post.excerpt contains 'Authors: **Hung Le**' or post.excerpt contains '**Hung Le†**' %}
    {% if post.venue contains 'NeurIPS' %}
        {% assign nips = nips | plus:1 %}
    {% endif %}
