@@ -38,7 +38,7 @@ redirect_from:
  {% if post.venue contains 'color:blue' %}
    {% assign numastar = numastar | plus:1 %}
 {% endif %}
- {% if post.excerpt contains 'Authors: **Hung Le**' %}
+ {% if post.excerpt contains 'Authors: **Hung Le**' or post.excerpt contains 'Authors: **Hung Le†**' %}
    {% if post.venue contains 'NeurIPS' %}
        {% assign nips = nips | plus:1 %}
    {% endif %}
@@ -63,7 +63,7 @@ redirect_from:
 {% assign other = notastar | minus:nips | minus:iclr | minus:icml %}
 <ul>
   <li> Total number of <b>A* papers</b>: {{ numastar }} ({{ numastar | times:100 | divided_by:totalp }}%)</li>
-  <li> Number of <b>first-author papers</b>: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%):
+  <li> Number of <b>first-author (or equal) papers</b>: {{ numfirst }} ({{ numfirst | times:100 | divided_by:totalp }}%):
 <ul>
     <li>NeurIPS: {{ nips }} ({{ nips | times:100 | divided_by:numfirst }}%)</li>
     <li>ICLR: {{ iclr }} ({{ iclr | times:100 | divided_by:numfirst }}%)</li>
