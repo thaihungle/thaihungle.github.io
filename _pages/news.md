@@ -2,7 +2,7 @@
 <b>🔍2026 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://arxiv.org/pdf/2603.20640" target="_blank">our paper on agentic LLMs</a>.
   I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
 <b>06/2026:</b> 👏 Gave a <a href="/talks/2026-06-11-UNCERTAIN" target="_blank">talk</a> at the StatML Seminar Series, CSIRO.<br>
-<b>06/2026:</b> 🎉 2 papers have been accepted at  ECML 2026<br>
+<b>06/2026:</b> 🎉 2 papers have been accepted at  ECML 2026.<br>
 <b>05/2026:</b> 👏 Silver Reviewer Award, ICML 2026.<br>
 <b>05/2026:</b> 🎉 3 papers have been accepted at  <a href="/publications/" target="_blank">ICML 2026</a><br>
 <b>04/2026:</b> 👏 We just shipped a 100x faster <a href="https://github.com/DA2I2-SLM/DAR" target="_blank">open-source Multi-agent Debate</a> library!<br>
