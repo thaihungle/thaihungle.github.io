@@ -1,6 +1,5 @@
 <div style="background-color:AliceBlue">
-<b>🔍2026 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://arxiv.org/pdf/2603.20640" target="_blank">our paper on agentic LLMs</a>.
-  I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
+
 <b>06/2026:</b> 👏 Gave a <a href="/talks/2026-06-11-UNCERTAIN" target="_blank">talk</a> at the StatML Seminar Series, CSIRO.<br>
 <b>06/2026:</b> 🎉 2 papers have been accepted at  ECML 2026.<br>
 <b>05/2026:</b> 👏 Silver Reviewer Award, ICML 2026.<br>
@@ -38,6 +37,8 @@
 
 <details> <summary><b>Older</b> </summary>
 <p>
+<b>🔍2026 PhD Student Intake:</b> 1 PhD scholarship available for relevant research topics aligned with <a href="https://arxiv.org/pdf/2603.20640" target="_blank">our paper on agentic LLMs</a>.
+  I am not accepting master's students at this time. Due to the high volume of applications, only shortlisted candidates will receive a response. <br>
 <b>04/2026:</b> 🎉 2 papers have been accepted at  <a href="/publications/" target="_blank">ACL 2026 (Findings)</a><br>
 <b>03/2026:</b> 👏 Welcome Tien-Anh Nguyen and Khanh-Binh Nguyen to the team! Great things ahead!<br>
 <b>02/2026:</b> 🎉 Our <a href="https://arxiv.org/html/2511.09864v1" target="_blank">LLM work</a> has been selected for Oral Presentation at Deakin Defence Conference 2026<br>
