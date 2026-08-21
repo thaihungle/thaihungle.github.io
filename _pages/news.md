@@ -1,6 +1,6 @@
 <div style="background-color:AliceBlue">
 
-<b>08/2026:</b> 🎉 1 paper had been accepted at  ICDM 2026.<br>
+<b>08/2026:</b> 🎉 3 papers have been accepted at EMNLP 2026, and another at ICDM 2026.<br>
 <b>08/2026:</b> 🎉 Our ACML 2026 workshop proposal has been accepted! Stay tuned for the <a href="https://acml2026-oeagent.github.io" target="_blank">call for papers</a>.<br>
 <b>06/2026:</b> 👏 Gave a <a href="/talks/2026-06-11-UNCERTAIN" target="_blank">talk</a> at the StatML Seminar Series, CSIRO.<br>
 <b>06/2026:</b> 🎉 2 papers have been accepted at  ECML 2026.<br>
