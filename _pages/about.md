@@ -48,9 +48,9 @@ My students and I have made significant contributions in the following areas:
 - Designed [agents that leverage memory](/posts/2021-11-10-MemRL){:target="_blank"} to improve decision-making while using less computation. ✏️ [NeurIPS21](https://dl.acm.org/doi/10.5555/3540261.3542580){:target="_blank"}, [AAMAS24](https://dl.acm.org/doi/10.5555/3635637.3662964){:target="_blank"}, [ICLR2025](https://openreview.net/forum?id=We5z3UEnUY){:target="_blank"}
 - Developed memory-based optimization approaches to improve sample-efficiency in reinforcement learning. ✏️ [NeurIPS22](https://dl.acm.org/doi/abs/10.5555/3600270.3601198){:target="_blank"}, [AAAI22](https://ojs.aaai.org/index.php/AAAI/article/view/20694/){:target="_blank"}
 
-**4. Specialized Data Modeling for Science and Industry**
-- Pioneered advanced time-series forecasting techniques that support a broad range of scientific and engineering applications. ✏️ [ICDM26†](https://arxiv.org/abs/2606.18986){:target="_blank"}, [ICML26†](https://arxiv.org/abs/2605.21088){:target="_blank"}, [ICDM25](https://arxiv.org/abs/2510.01206){:target="_blank"}
-- Advanced OCR and document intelligence using machine learning techniques for robust text extraction, layout understanding, and automated information processing. ✏️ [TMLR23†](https://openreview.net/forum?id=wzRE5kTnl3){:target="_blank"}
+**4. Time-Series Modeling for Science and Industry**
+- Developed advanced time-series forecasting methods that improve accuracy and robustness in modeling complex temporal dynamics. ✏️ [NeurIPS26†](https://openreview.net/forum?id=DRNgEw9MBD){:target="_blank"}, [ICDM26†](https://arxiv.org/abs/2606.18986){:target="_blank"}, [ICML26†](https://arxiv.org/abs/2605.21088){:target="_blank"}
+- Applied time-series modeling to real-world scientific and engineering problems. ✏️ [ICDM25](https://arxiv.org/abs/2510.01206){:target="_blank"}
 
 Note: † means student works.
 
