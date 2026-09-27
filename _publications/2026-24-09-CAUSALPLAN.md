@@ -2,7 +2,7 @@
 title: 'CausalPlan: Empowering Efficient LLM Multi-Agent Coordination Through Causality-Driven Planning'
 collection: publications
 permalink: /publications/2026-24-09-CAUSALPLAN
-excerpt: 'Authors: Minh Hoang Nguyen, Van Dai Do, Dung Nguyen, Thin Nguyen, **Hung Le** <br><a href="https://openreview.net/forum?id=Zk87VXBW8A">Link</a>
+excerpt: 'Authors: Minh Hoang Nguyen, Van Dai Do, Dung Nguyen, Thin Nguyen, **Hung Le** <br><a href="https://openreview.net/forum?id=Zk87VXBW8A">Link</a>'
 date: 2026-09-24
 venue: '<span style="color:blue">TMLR</span>'
 ---

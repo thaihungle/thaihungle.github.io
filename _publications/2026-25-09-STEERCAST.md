@@ -2,7 +2,7 @@
 title: 'SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting'
 collection: publications
 permalink: /publications/2026-25-09-STEERCAST
-excerpt: 'Authors: Van Dai Do, Huu Hiep Nguyen, Minh Hoang Nguyen, **Hung Le** <br><a href="https://openreview.net/forum?id=DRNgEw9MBD">Link</a>
+excerpt: 'Authors: Van Dai Do, Huu Hiep Nguyen, Minh Hoang Nguyen, **Hung Le** <br><a href="https://openreview.net/forum?id=DRNgEw9MBD">Link</a>'
 date: 2026-09-25
 venue: '<span style="color:blue">NeurIPS</span>'
 ---
