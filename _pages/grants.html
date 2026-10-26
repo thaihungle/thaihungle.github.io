@@ -27,13 +27,34 @@ author_profile: true
 
 {% comment %} 1. Sort each grant into a group and add up the amounts {% endcomment %}
 {% for g in sorted_grants %}
+  {% comment %}
+    Amount: front-matter `amount`, else the text after "Amount:" (excerpt) or "Funding:" (body).
+    Handles "$413,712 AUD", "AUD 413,712", "$1.2M", "50K".
+  {% endcomment %}
+  {% assign raw = "" %}
   {% if g.amount %}
-    {% assign amt = g.amount | plus: 0 %}
-  {% elsif g.excerpt contains "Amount: $" %}
-    {% assign amt = g.excerpt | strip_html | split: "Amount: $" | last | strip | split: " " | first | remove: "," | plus: 0 %}
+    {% assign raw = g.amount | append: "" %}
   {% else %}
-    {% assign amt = 0 %}
+    {% assign text = g.excerpt | append: nl | append: g.content | strip_html | remove: "*" %}
+    {% if text contains "Amount:" %}
+      {% assign found = text | split: "Amount:" %}
+      {% assign raw = found[1] %}
+    {% elsif text contains "Funding:" %}
+      {% assign found = text | split: "Funding:" %}
+      {% assign raw = found[1] %}
+    {% endif %}
   {% endif %}
+  {% assign token = raw | split: nl | first | replace: "AUD", " " | replace: "USD", " " | remove: "$" | remove: "," | strip | split: " " | first %}
+  {% assign unit = 1 %}
+  {% assign suffix = token | slice: -1, 1 | upcase %}
+  {% if suffix == "M" %}
+    {% assign unit = 1000000 %}
+    {% assign token = token | remove: "M" | remove: "m" %}
+  {% elsif suffix == "K" %}
+    {% assign unit = 1000 %}
+    {% assign token = token | remove: "K" | remove: "k" %}
+  {% endif %}
+  {% assign amt = token | times: unit %}
 
   {% assign is_lead = false %}
   {% if g.role %}
