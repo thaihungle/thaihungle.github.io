@@ -5,16 +5,134 @@ permalink: /publications/
 author_profile: true
 ---
 
-
 {% include base_path %}
- {% assign posts_per_year = site.publications | group_by_exp: "post", "post.date | date: '%Y'" %}
-  {% for post in site.publications reversed %}
-    {% assign year = post.date | date: "%Y" %}
-    {% for current_year in posts_per_year %}
-      {% if last_year != year and current_year.name == year %}
- 	<h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }} ({{ current_year.size }})</h2>
+
+{% comment %}
+  HOW THE SUMMARY WORKS
+  Ranks: each paper's `venue` is matched against the lists below (case-sensitive, in this order):
+    1. not_ranked: never counted (workshops, Findings, journals, look-alike venues such as ICMLA, PAKDD)
+    2. a_venues: CORE A
+    3. astar_venues: CORE A*
+  Check ranks at portal.core.edu.au/conf-ranks and add the venue names you use.
+  Authorship: first/last author is read from `authors` (if present), else `citation`, else `excerpt`,
+  by looking for any spelling in my_names. Sole-author papers count as first author only.
+  Per-paper overrides in front matter: `rank: A*` / `rank: A` / `rank: none`,
+  `first_author: true|false`, `last_author: true|false`.
+{% endcomment %}
+
+{% assign my_names = "Hung Le|Le, H.|H. Le" | split: "|" %}
+{% assign astar_venues = "NeurIPS|Neural Information Processing Systems|ICML|ICLR|Learning Representations|AAAI|IJCAI|KDD|CVPR|ICCV|ECCV|ACL|EMNLP|WWW|Web Conference|SIGIR|AAMAS|ICDM|WSDM|UAI|COLT" | split: "|" %}
+{% assign a_venues = "AISTATS|ECAI|NAACL|EACL|CIKM|ECML" | split: "|" %}
+{% assign not_ranked = "Workshop|workshop|Findings|Tiny Paper|arXiv|ICMLA|PAKDD|AACL|Journal|Transactions|TMLR|TACL" | split: "|" %}
+
+<style>
+  /* --accent follows your site's hyperlink colour (read by the script at the bottom of the page) */
+  .pub-stats, .pub-year { --accent: var(--page-link-color, var(--global-link-color, #c0392b)); }
+  .pub-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: .75em; margin: 1em 0 2.5em; }
+  .pub-stat { display: flex; flex-direction: column; gap: .35em; padding: 1em 1.1em; border-radius: 12px;
+    border: 1px solid rgba(127,127,127,.25); border-color: color-mix(in srgb, var(--accent) 25%, transparent);
+    background: rgba(127,127,127,.06); background: color-mix(in srgb, var(--accent) 5%, transparent); }
+  .pub-stat--highlight { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 11%, transparent); }
+  .pub-stat__value { font-size: 1.7em; font-weight: 700; line-height: 1.1; letter-spacing: -.01em; color: var(--accent); }
+  .pub-stat__label { font-size: .72em; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); opacity: .8; }
+  .pub-year { display: flex; align-items: center; gap: .5em; }
+  .pub-pill { padding: .15em .65em; border-radius: 999px; font-size: .8em; font-weight: 600; color: var(--accent);
+    background: rgba(127,127,127,.14); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+</style>
+
+{% comment %} 1. Count papers by rank and authorship {% endcomment %}
+{% assign n_astar = 0 %}
+{% assign n_a = 0 %}
+{% assign n_astar_first = 0 %}
+{% assign n_astar_last = 0 %}
+{% for p in site.publications %}
+
+  {% comment %} Rank {% endcomment %}
+  {% assign venue = p.venue | append: "" %}
+  {% assign kind = "none" %}
+  {% if p.rank %}
+    {% assign kind = p.rank | append: "" | downcase | strip %}
+  {% else %}
+    {% assign skip = false %}
+    {% for w in not_ranked %}{% if venue contains w %}{% assign skip = true %}{% endif %}{% endfor %}
+    {% unless skip %}
+      {% for w in a_venues %}{% if venue contains w %}{% assign kind = "a" %}{% endif %}{% endfor %}
+      {% if kind == "none" %}
+        {% for w in astar_venues %}{% if venue contains w %}{% assign kind = "a*" %}{% endif %}{% endfor %}
       {% endif %}
-    {% endfor %}
-    {% assign last_year = year %}
-  {% include archive-single.html %}
+    {% endunless %}
+  {% endif %}
+
+  {% comment %} Authorship {% endcomment %}
+  {% assign author_text = p.authors | join: ", " %}
+  {% if author_text == "" %}{% assign author_text = p.citation | default: p.excerpt %}{% endif %}
+  {% assign author_text = author_text | append: "" | strip_html | remove: "*" | strip %}
+  {% assign is_first = false %}
+  {% assign is_last = false %}
+  {% for name in my_names %}
+    {% assign start = author_text | slice: 0, name.size %}
+    {% if start == name %}{% assign is_first = true %}{% endif %}
+    {% if author_text contains name %}
+      {% assign after = author_text | split: name %}
+      {% assign rest = after[1] | append: "" | strip %}
+      {% assign c0 = rest | slice: 0, 1 %}
+      {% if c0 == "." %}{% assign rest = rest | slice: 1, 1000 | strip %}{% endif %}
+      {% assign c1 = rest | slice: 0, 1 %}
+      {% assign w4 = rest | slice: 0, 4 %}
+      {% unless c1 == "," or c1 == "&" or c1 == ";" or w4 == "and " %}{% assign is_last = true %}{% endunless %}
+    {% endif %}
+  {% endfor %}
+  {% if is_first %}{% assign is_last = false %}{% endif %}
+  {% if p.first_author != nil %}{% assign is_first = p.first_author %}{% endif %}
+  {% if p.last_author != nil %}{% assign is_last = p.last_author %}{% endif %}
+
+  {% case kind %}
+    {% when "a*" %}
+      {% assign n_astar = n_astar | plus: 1 %}
+      {% if is_first %}{% assign n_astar_first = n_astar_first | plus: 1 %}{% endif %}
+      {% if is_last %}{% assign n_astar_last = n_astar_last | plus: 1 %}{% endif %}
+    {% when "a" %}
+      {% assign n_a = n_a | plus: 1 %}
+  {% endcase %}
 {% endfor %}
+
+<div class="pub-stats">
+  <div class="pub-stat pub-stat--highlight">
+    <span class="pub-stat__value">{{ site.publications.size }}</span>
+    <span class="pub-stat__label">Publications</span>
+  </div>
+  <div class="pub-stat">
+    <span class="pub-stat__value">{{ n_astar }}</span>
+    <span class="pub-stat__label">CORE A* papers</span>
+  </div>
+  <div class="pub-stat">
+    <span class="pub-stat__value">{{ n_a }}</span>
+    <span class="pub-stat__label">CORE A papers</span>
+  </div>
+  <div class="pub-stat">
+    <span class="pub-stat__value">{{ n_astar_first }}</span>
+    <span class="pub-stat__label">A* as first author</span>
+  </div>
+  <div class="pub-stat">
+    <span class="pub-stat__value">{{ n_astar_last }}</span>
+    <span class="pub-stat__label">A* as last author</span>
+  </div>
+</div>
+
+{% comment %} 2. List papers by year, newest first {% endcomment %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign by_year = pubs | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% for group in by_year %}
+<h2 id="{{ group.name | slugify }}" class="archive__subtitle pub-year">{{ group.name }}<span class="pub-pill">{{ group.size }}</span></h2>
+  {% for post in group.items %}
+{% include archive-single.html %}
+  {% endfor %}
+{% endfor %}
+
+<script>
+  // Match the summary colour to the site's hyperlink colour
+  (function () {
+    var link = document.querySelector('.archive__item-title a') || document.querySelector('.page__content a');
+    if (link) document.documentElement.style.setProperty('--page-link-color', getComputedStyle(link).color);
+  })();
+</script>
