@@ -1,10 +1,11 @@
 <div style="background-color:AliceBlue">
+<b>10/2026:</b> 🎉 We have been awarded an <a href="https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/IC260100050">ARC Industrial Transformation Training Centre</a>. <br>
 <b>10/2026:</b> 👏 NeurIPS 2026 Top AC, including complimentary conference registration.<br>
 <b>09/2026:</b> 🎉 1 paper has been accepted at NeurIPS 2026, and another at journal TMLR.<br>
 <b>08/2026:</b> 🎉 3 papers have been accepted at EMNLP 2026, and another at ICDM 2026.<br>
 <b>08/2026:</b> 🎉 Our ACML 2026 workshop proposal has been accepted! Stay tuned for the <a href="https://acml2026-oeagent.github.io" target="_blank">call for papers</a>.<br>
 <b>06/2026:</b> 👏 Gave a <a href="/talks/2026-06-11-UNCERTAIN" target="_blank">talk</a> at the StatML Seminar Series, CSIRO.<br>
-<b>06/2026:</b> 🎉 2 papers have been accepted at  ECML 2026.<br>
+
 
 
 
@@ -40,6 +41,7 @@
 
 <details> <summary><b>Older</b> </summary>
 <p>
+<b>06/2026:</b> 🎉 2 papers have been accepted at  ECML 2026.<br>
 <b>05/2026:</b> 👏 Silver Reviewer Award, ICML 2026.<br>
 <b>05/2026:</b> 🎉 3 papers have been accepted at  <a href="/publications/" target="_blank">ICML 2026</a><br>
 <b>04/2026:</b> 👏 We just shipped a 100x faster <a href="https://github.com/DA2I2-SLM/DAR" target="_blank">open-source Multi-agent Debate</a> library!<br>
