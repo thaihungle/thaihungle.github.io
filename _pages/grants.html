@@ -8,14 +8,26 @@ author_profile: true
 {% include base_path %}
 
 {% comment %}
-  Lead grants are detected automatically: a grant counts as "lead" when the first name
-  on its "**Investigator:**" line is one of my_names below. To override for one grant,
-  add `role: lead` (or `role: co`) to its front matter.
-  Amounts are read from "Amount: $413,712 AUD" in the excerpt, or from an
-  `amount: 413712` front-matter field if present.
+  HOW THIS PAGE WORKS
+  - Lead vs co-investigator: a grant counts as "lead" when the first name on its
+    "**Investigator:**" line is one of my_names below. Override for one grant by adding
+    `role: lead` or `role: co` to its front matter.
+  - Amounts: front-matter `amount: 413712`, else the text after "Amount:" (excerpt) or
+    "Funding:" (body). Handles "$413,712 AUD", "AUD 413,712", "$1.2M", "50K".
 {% endcomment %}
 
 {% assign my_names = "Hung Le" | split: "|" %}
+
+<style>
+  .grant-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75em; margin: 1em 0 2.5em; }
+  .grant-stat { display: flex; flex-direction: column; gap: .35em; padding: 1em 1.1em; border: 1px solid rgba(127,127,127,.25); border-radius: 12px; background: rgba(127,127,127,.06); }
+  .grant-stat--highlight { border-color: var(--global-link-color, #2f7f93); background: rgba(82,173,200,.12); }
+  .grant-stat__value { font-size: 1.7em; font-weight: 700; line-height: 1.1; letter-spacing: -.01em; color: var(--global-link-color, #2f7f93); }
+  .grant-stat__label { font-size: .72em; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
+  .grant-section-title { display: flex; align-items: center; flex-wrap: wrap; gap: .5em; font-size: 1.15em; color: inherit; }
+  .grant-pill { padding: .2em .7em; border-radius: 999px; font-size: .62em; font-weight: 600; background: rgba(127,127,127,.14); white-space: nowrap; }
+  .grant-year { margin: 1.4em 0 .4em; font-size: .95em; font-weight: 600; letter-spacing: .04em; opacity: .6; }
+</style>
 
 {% capture nl %}
 {% endcapture %}
@@ -27,10 +39,6 @@ author_profile: true
 
 {% comment %} 1. Sort each grant into a group and add up the amounts {% endcomment %}
 {% for g in sorted_grants %}
-  {% comment %}
-    Amount: front-matter `amount`, else the text after "Amount:" (excerpt) or "Funding:" (body).
-    Handles "$413,712 AUD", "AUD 413,712", "$1.2M", "50K".
-  {% endcomment %}
   {% assign raw = "" %}
   {% if g.amount %}
     {% assign raw = g.amount | append: "" %}
@@ -46,11 +54,11 @@ author_profile: true
   {% endif %}
   {% assign token = raw | split: nl | first | replace: "AUD", " " | replace: "USD", " " | remove: "$" | remove: "," | strip | split: " " | first %}
   {% assign unit = 1 %}
-  {% assign suffix = token | slice: -1, 1 | upcase %}
-  {% if suffix == "M" %}
+  {% assign unit_char = token | slice: -1, 1 | upcase %}
+  {% if unit_char == "M" %}
     {% assign unit = 1000000 %}
     {% assign token = token | remove: "M" | remove: "m" %}
-  {% elsif suffix == "K" %}
+  {% elsif unit_char == "K" %}
     {% assign unit = 1000 %}
     {% assign token = token | remove: "K" | remove: "k" %}
   {% endif %}
@@ -78,37 +86,73 @@ author_profile: true
     {% assign other_total = other_total | plus: amt %}
   {% endif %}
 {% endfor %}
+{% assign grand_total = lead_total | plus: other_total %}
 
-{% comment %} 2. Print the overall total (i = 0), then each group (i = 1, 2) {% endcomment %}
+{% comment %} 2. Format the totals as A$414K, A$5M, A$1.1M {% endcomment %}
 {% for i in (0..2) %}
   {% case i %}
-    {% when 0 %}
-      {% assign value = lead_total | plus: other_total %}
-    {% when 1 %}
-      {% assign value = lead_total %}
-      {% assign grants = lead_grants %}
-      {% assign label = "As Lead Investigator" %}
-    {% when 2 %}
-      {% assign value = other_total %}
-      {% assign grants = other_grants %}
-      {% assign label = "As Co-Investigator" %}
+    {% when 0 %}{% assign v = grand_total %}
+    {% when 1 %}{% assign v = lead_total %}
+    {% when 2 %}{% assign v = other_total %}
   {% endcase %}
-
-  {% if value >= 1000000 %}
-    {% capture money %}{{ value | divided_by: 1000000.0 | round: 1 }}M AUD{% endcapture %}
+  {% if v >= 1000000 %}
+    {% assign n = v | divided_by: 1000000.0 | round: 1 %}
+    {% assign size_suffix = "M" %}
+  {% elsif v >= 1000 %}
+    {% assign n = v | divided_by: 1000.0 | round %}
+    {% assign size_suffix = "K" %}
   {% else %}
-    {% capture money %}{{ value | divided_by: 1000.0 | round }}K AUD{% endcapture %}
+    {% assign n = v %}
+    {% assign size_suffix = "" %}
+  {% endif %}
+  {% assign n_int = n | floor %}
+  {% if n == n_int %}{% assign n = n_int %}{% endif %}
+  {% capture money %}A${{ n }}{{ size_suffix }}{% endcapture %}
+  {% case i %}
+    {% when 0 %}{% assign total_money = money %}
+    {% when 1 %}{% assign lead_money = money %}
+    {% when 2 %}{% assign other_money = money %}
+  {% endcase %}
+{% endfor %}
+
+<div class="grant-stats">
+  <div class="grant-stat grant-stat--highlight">
+    <span class="grant-stat__value">{{ total_money }}</span>
+    <span class="grant-stat__label">Total grant value</span>
+  </div>
+  <div class="grant-stat">
+    <span class="grant-stat__value">{{ sorted_grants.size }}</span>
+    <span class="grant-stat__label">Grants</span>
+  </div>
+  <div class="grant-stat">
+    <span class="grant-stat__value">{{ lead_money }}</span>
+    <span class="grant-stat__label">As lead investigator</span>
+  </div>
+  <div class="grant-stat">
+    <span class="grant-stat__value">{{ other_money }}</span>
+    <span class="grant-stat__label">As co-investigator</span>
+  </div>
+</div>
+
+{% comment %} 3. List each group, newest first, with year headings {% endcomment %}
+{% for i in (1..2) %}
+  {% if i == 1 %}
+    {% assign grants = lead_grants %}
+    {% assign label = "As Lead Investigator" %}
+    {% assign money = lead_money %}
+  {% else %}
+    {% assign grants = other_grants %}
+    {% assign label = "As Co-Investigator" %}
+    {% assign money = other_money %}
   {% endif %}
 
-  {% if i == 0 %}
-<p><strong>Total funding:</strong> ~{{ money }}</p>
-  {% elsif grants.size > 0 %}
-<h2 class="archive__subtitle">{{ label }} ({{ grants.size }}, ~{{ money }})</h2>
+  {% if grants.size > 0 %}
+<h2 class="archive__subtitle grant-section-title">{{ label }}<span class="grant-pill">{{ grants.size }} {% if grants.size == 1 %}grant{% else %}grants{% endif %} · {{ money }}</span></h2>
     {% assign last_year = "" %}
     {% for post in grants %}
       {% assign year = post.date | date: "%Y" %}
       {% if year != last_year %}
-<h3 id="{{ label | slugify }}-{{ year }}">{{ year }}</h3>
+<h3 class="grant-year" id="{{ label | slugify }}-{{ year }}">{{ year }}</h3>
         {% assign last_year = year %}
       {% endif %}
 {% include archive-single.html %}
