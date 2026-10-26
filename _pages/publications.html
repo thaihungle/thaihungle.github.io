@@ -11,10 +11,16 @@ author_profile: true
   HOW THE SUMMARY WORKS
   - A* (or equivalent): the venue is coloured blue, e.g. venue: <span style="color:blue">ICML (Spotlight)</span>
   - Spotlight / Oral: the venue text contains "Spotlight" or "Oral"
-  - First / last author: read from the excerpt's "Authors: ... <br>" line
+  - Authors are read from the excerpt's "Authors: ... <br>" line.
+    First author = listed first, OR marked equal contribution (e.g. "Hung Le*") when the first
+    author carries the same mark (co-first authorship).
+    Last author = listed last (and not first).
+  - Set show_check to true to list the papers behind each count, then set it back to false.
 {% endcomment %}
 
 {% assign my_name = "Hung Le" %}
+{% assign equal_marks = "*|†|#" | split: "|" %}
+{% assign show_check = false %}
 
 <style>
   /* --accent follows your site's hyperlink colour (read by the script at the bottom of the page) */
@@ -36,28 +42,59 @@ author_profile: true
 {% assign n_spotlight_oral = 0 %}
 {% assign n_astar_first = 0 %}
 {% assign n_astar_last = 0 %}
+{% assign check_first = "" %}
+{% assign check_last = "" %}
 {% for p in site.publications %}
-  {% assign venue_html = p.venue | append: "" | downcase | remove: " " %}
-  {% assign venue_text = p.venue | append: "" | strip_html | downcase %}
 
+  {% comment %} A* = blue venue {% endcomment %}
+  {% assign venue_html = p.venue | append: "" | downcase | remove: " " | remove: '"' | remove: "'" %}
+  {% assign venue_text = p.venue | append: "" | strip_html | downcase %}
   {% assign is_astar = false %}
-  {% if venue_html contains "color:blue" %}{% assign is_astar = true %}{% endif %}
+  {% if venue_html contains "color:blue" or venue_html contains "color=blue" or venue_html contains "color:#0000ff" or venue_html contains "color:#00f;" %}
+    {% assign is_astar = true %}
+  {% endif %}
 
   {% if venue_text contains "spotlight" or venue_text contains "(oral" or venue_text contains " oral" %}
     {% assign n_spotlight_oral = n_spotlight_oral | plus: 1 %}
   {% endif %}
 
-  {% assign author_line = p.excerpt | split: "<br" | first | replace: "Authors:", "" | replace: "Author:", "" | strip_html | remove: "*" | remove: "†" | replace: " and ", ", " | replace: " & ", ", " | strip %}
+  {% comment %} Author list: drop "Authors:" and **bold** markers, keep equal-contribution marks {% endcomment %}
+  {% assign author_line = p.excerpt | split: "<br" | first | replace: "Authors:", "" | replace: "Author:", "" | replace: "**", "" | remove: "\" | strip_html | replace: " and ", ", " | replace: " & ", ", " | strip %}
   {% assign names = author_line | split: "," %}
-  {% assign first_name = names.first | strip %}
-  {% assign last_name = names.last | strip %}
+  {% assign last_index = names.size | minus: 1 %}
+
+  {% assign my_pos = -1 %}
+  {% assign my_marked = false %}
+  {% assign first_marked = false %}
+  {% for t in names %}
+    {% assign clean = t | remove: "*" | remove: "†" | remove: "#" | strip %}
+    {% assign t_marked = false %}
+    {% for m in equal_marks %}{% if t contains m %}{% assign t_marked = true %}{% endif %}{% endfor %}
+    {% if forloop.first %}{% assign first_marked = t_marked %}{% endif %}
+    {% if clean == my_name %}
+      {% assign my_pos = forloop.index0 %}
+      {% assign my_marked = t_marked %}
+    {% endif %}
+  {% endfor %}
+
+  {% assign is_first = false %}
+  {% assign is_last = false %}
+  {% if my_pos == 0 %}
+    {% assign is_first = true %}
+  {% elsif my_pos > 0 and my_marked and first_marked %}
+    {% assign is_first = true %}
+  {% elsif my_pos > 0 and my_pos == last_index %}
+    {% assign is_last = true %}
+  {% endif %}
 
   {% if is_astar %}
     {% assign n_astar = n_astar | plus: 1 %}
-    {% if first_name == my_name %}
+    {% if is_first %}
       {% assign n_astar_first = n_astar_first | plus: 1 %}
-    {% elsif last_name == my_name and names.size > 1 %}
+      {% capture check_first %}{{ check_first }}<li>{{ p.title }} — {{ author_line }}</li>{% endcapture %}
+    {% elsif is_last %}
       {% assign n_astar_last = n_astar_last | plus: 1 %}
+      {% capture check_last %}{{ check_last }}<li>{{ p.title }} — {{ author_line }}</li>{% endcapture %}
     {% endif %}
   {% endif %}
 {% endfor %}
@@ -84,6 +121,13 @@ author_profile: true
     <span class="pub-stat__label">A* last author</span>
   </div>
 </div>
+
+{% if show_check %}
+<h3>Check: A* first author ({{ n_astar_first }})</h3>
+<ol>{{ check_first }}</ol>
+<h3>Check: A* last author ({{ n_astar_last }})</h3>
+<ol>{{ check_last }}</ol>
+{% endif %}
 
 {% comment %} 2. List papers by year, newest first {% endcomment %}
 {% assign pubs = site.publications | sort: "date" | reverse %}
