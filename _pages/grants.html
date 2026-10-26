@@ -8,17 +8,25 @@ author_profile: true
 {% include base_path %}
 
 {% comment %}
-  Lead grants: add `role: lead` to the grant's front matter. Everything else is listed as Co-Investigator.
-  Amounts: read from "Amount: $413,712 AUD" in the excerpt, or from an `amount: 413712` front-matter field if present.
+  Lead grants are detected automatically: a grant counts as "lead" when the first name
+  on its "**Investigator:**" line is one of my_names below. To override for one grant,
+  add `role: lead` (or `role: co`) to its front matter.
+  Amounts are read from "Amount: $413,712 AUD" in the excerpt, or from an
+  `amount: 413712` front-matter field if present.
 {% endcomment %}
 
-{% assign lead_grants = site.grants | where: "role", "lead" | sort: "date" | reverse %}
-{% assign other_grants = site.grants | where_exp: "g", "g.role != 'lead'" | sort: "date" | reverse %}
+{% assign my_names = "Hung Le" | split: "|" %}
 
-{% comment %} 1. Add up the amounts for each group {% endcomment %}
+{% capture nl %}
+{% endcapture %}
+{% assign lead_grants = "" | split: "" %}
+{% assign other_grants = "" | split: "" %}
 {% assign lead_total = 0 %}
 {% assign other_total = 0 %}
-{% for g in site.grants %}
+{% assign sorted_grants = site.grants | sort: "date" | reverse %}
+
+{% comment %} 1. Sort each grant into a group and add up the amounts {% endcomment %}
+{% for g in sorted_grants %}
   {% if g.amount %}
     {% assign amt = g.amount | plus: 0 %}
   {% elsif g.excerpt contains "Amount: $" %}
@@ -26,9 +34,26 @@ author_profile: true
   {% else %}
     {% assign amt = 0 %}
   {% endif %}
-  {% if g.role == "lead" %}
+
+  {% assign is_lead = false %}
+  {% if g.role %}
+    {% if g.role == "lead" %}{% assign is_lead = true %}{% endif %}
+  {% else %}
+    {% assign parts = g.content | strip_html | remove: "*" | replace: "Investigators:", "Investigator:" | split: "Investigator:" %}
+    {% if parts.size > 1 %}
+      {% assign first_investigator = parts[1] | split: nl | first | strip %}
+      {% for name in my_names %}
+        {% assign start = first_investigator | slice: 0, name.size %}
+        {% if start == name %}{% assign is_lead = true %}{% endif %}
+      {% endfor %}
+    {% endif %}
+  {% endif %}
+
+  {% if is_lead %}
+    {% assign lead_grants = lead_grants | push: g %}
     {% assign lead_total = lead_total | plus: amt %}
   {% else %}
+    {% assign other_grants = other_grants | push: g %}
     {% assign other_total = other_total | plus: amt %}
   {% endif %}
 {% endfor %}
