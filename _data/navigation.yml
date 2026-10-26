@@ -2,34 +2,24 @@
 main:
   - title: "Publications"
     url: /publications/
-    
-  - title: "Blog Posts"
-    url: /year-archive/
-    
-  - title: "Talks"
-    url: /talks/  
-    
+
   - title: "Grants"
     url: /grants/
-  
+
+  - title: "Blog Posts"
+    url: /year-archive/
+
+  - title: "Talks"
+    url: /talks/
+
   - title: "Teaching"
-    url: /teaching/  
-    
+    url: /teaching/
+
   - title: "Professional Services"
-    url: /prof_services/  
-    
+    url: /prof_services/
+
   - title: "Awards"
     url: /awards/
 
-
-    
   - title: "CV"
     url: /cv/
-  
-  - title: "Lectures"
-    url: /lectures/ 
-    
-  - title: "Preprints"
-    url: /preprints/
-    
-
