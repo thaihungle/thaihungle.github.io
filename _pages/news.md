@@ -1,5 +1,5 @@
 <div style="background-color:AliceBlue">
-<b>10/2026:</b> 🎉 We have been awarded an <a href="https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/IC260100050">ARC Industrial Transformation Training Centre</a>. grant<br>
+<b>10/2026:</b> 🎉 We have been awarded an <a href="https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/IC260100050">ARC Industrial Transformation Training Centre</a> grant!<br>
 <b>10/2026:</b> 👏 NeurIPS 2026 Top AC, including complimentary conference registration.<br>
 <b>09/2026:</b> 🎉 1 paper has been accepted at NeurIPS 2026, and another at journal TMLR.<br>
 <b>08/2026:</b> 🎉 3 papers have been accepted at EMNLP 2026, and another at ICDM 2026.<br>
