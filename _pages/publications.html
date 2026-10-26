@@ -9,21 +9,12 @@ author_profile: true
 
 {% comment %}
   HOW THE SUMMARY WORKS
-  Ranks: each paper's `venue` is matched against the lists below (case-sensitive, in this order):
-    1. not_ranked: never counted (workshops, Findings, journals, look-alike venues such as ICMLA, PAKDD)
-    2. a_venues: CORE A
-    3. astar_venues: CORE A*
-  Check ranks at portal.core.edu.au/conf-ranks and add the venue names you use.
-  Authorship: first/last author is read from `authors` (if present), else `citation`, else `excerpt`,
-  by looking for any spelling in my_names. Sole-author papers count as first author only.
-  Per-paper overrides in front matter: `rank: A*` / `rank: A` / `rank: none`,
-  `first_author: true|false`, `last_author: true|false`.
+  - A* (or equivalent): the venue is coloured blue, e.g. venue: <span style="color:blue">ICML (Spotlight)</span>
+  - Spotlight / Oral: the venue text contains "Spotlight" or "Oral"
+  - First / last author: read from the excerpt's "Authors: ... <br>" line
 {% endcomment %}
 
-{% assign my_names = "Hung Le|Le, H.|H. Le" | split: "|" %}
-{% assign astar_venues = "NeurIPS|Neural Information Processing Systems|ICML|ICLR|Learning Representations|AAAI|IJCAI|KDD|CVPR|ICCV|ECCV|ACL|EMNLP|WWW|Web Conference|SIGIR|AAMAS|ICDM|WSDM|UAI|COLT" | split: "|" %}
-{% assign a_venues = "AISTATS|ECAI|NAACL|EACL|CIKM|ECML" | split: "|" %}
-{% assign not_ranked = "Workshop|workshop|Findings|Tiny Paper|arXiv|ICMLA|PAKDD|AACL|Journal|Transactions|TMLR|TACL" | split: "|" %}
+{% assign my_name = "Hung Le" %}
 
 <style>
   /* --accent follows your site's hyperlink colour (read by the script at the bottom of the page) */
@@ -40,60 +31,35 @@ author_profile: true
     background: rgba(127,127,127,.14); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 </style>
 
-{% comment %} 1. Count papers by rank and authorship {% endcomment %}
+{% comment %} 1. Count papers {% endcomment %}
 {% assign n_astar = 0 %}
-{% assign n_a = 0 %}
+{% assign n_spotlight_oral = 0 %}
 {% assign n_astar_first = 0 %}
 {% assign n_astar_last = 0 %}
 {% for p in site.publications %}
+  {% assign venue_html = p.venue | append: "" | downcase | remove: " " %}
+  {% assign venue_text = p.venue | append: "" | strip_html | downcase %}
 
-  {% comment %} Rank {% endcomment %}
-  {% assign venue = p.venue | append: "" %}
-  {% assign kind = "none" %}
-  {% if p.rank %}
-    {% assign kind = p.rank | append: "" | downcase | strip %}
-  {% else %}
-    {% assign skip = false %}
-    {% for w in not_ranked %}{% if venue contains w %}{% assign skip = true %}{% endif %}{% endfor %}
-    {% unless skip %}
-      {% for w in a_venues %}{% if venue contains w %}{% assign kind = "a" %}{% endif %}{% endfor %}
-      {% if kind == "none" %}
-        {% for w in astar_venues %}{% if venue contains w %}{% assign kind = "a*" %}{% endif %}{% endfor %}
-      {% endif %}
-    {% endunless %}
+  {% assign is_astar = false %}
+  {% if venue_html contains "color:blue" %}{% assign is_astar = true %}{% endif %}
+
+  {% if venue_text contains "spotlight" or venue_text contains "(oral" or venue_text contains " oral" %}
+    {% assign n_spotlight_oral = n_spotlight_oral | plus: 1 %}
   {% endif %}
 
-  {% comment %} Authorship {% endcomment %}
-  {% assign author_text = p.authors | join: ", " %}
-  {% if author_text == "" %}{% assign author_text = p.citation | default: p.excerpt %}{% endif %}
-  {% assign author_text = author_text | append: "" | strip_html | remove: "*" | strip %}
-  {% assign is_first = false %}
-  {% assign is_last = false %}
-  {% for name in my_names %}
-    {% assign start = author_text | slice: 0, name.size %}
-    {% if start == name %}{% assign is_first = true %}{% endif %}
-    {% if author_text contains name %}
-      {% assign after = author_text | split: name %}
-      {% assign rest = after[1] | append: "" | strip %}
-      {% assign c0 = rest | slice: 0, 1 %}
-      {% if c0 == "." %}{% assign rest = rest | slice: 1, 1000 | strip %}{% endif %}
-      {% assign c1 = rest | slice: 0, 1 %}
-      {% assign w4 = rest | slice: 0, 4 %}
-      {% unless c1 == "," or c1 == "&" or c1 == ";" or w4 == "and " %}{% assign is_last = true %}{% endunless %}
-    {% endif %}
-  {% endfor %}
-  {% if is_first %}{% assign is_last = false %}{% endif %}
-  {% if p.first_author != nil %}{% assign is_first = p.first_author %}{% endif %}
-  {% if p.last_author != nil %}{% assign is_last = p.last_author %}{% endif %}
+  {% assign author_line = p.excerpt | split: "<br" | first | replace: "Authors:", "" | replace: "Author:", "" | strip_html | remove: "*" | remove: "†" | replace: " and ", ", " | replace: " & ", ", " | strip %}
+  {% assign names = author_line | split: "," %}
+  {% assign first_name = names.first | strip %}
+  {% assign last_name = names.last | strip %}
 
-  {% case kind %}
-    {% when "a*" %}
-      {% assign n_astar = n_astar | plus: 1 %}
-      {% if is_first %}{% assign n_astar_first = n_astar_first | plus: 1 %}{% endif %}
-      {% if is_last %}{% assign n_astar_last = n_astar_last | plus: 1 %}{% endif %}
-    {% when "a" %}
-      {% assign n_a = n_a | plus: 1 %}
-  {% endcase %}
+  {% if is_astar %}
+    {% assign n_astar = n_astar | plus: 1 %}
+    {% if first_name == my_name %}
+      {% assign n_astar_first = n_astar_first | plus: 1 %}
+    {% elsif last_name == my_name and names.size > 1 %}
+      {% assign n_astar_last = n_astar_last | plus: 1 %}
+    {% endif %}
+  {% endif %}
 {% endfor %}
 
 <div class="pub-stats">
@@ -103,19 +69,19 @@ author_profile: true
   </div>
   <div class="pub-stat">
     <span class="pub-stat__value">{{ n_astar }}</span>
-    <span class="pub-stat__label">CORE A* papers</span>
+    <span class="pub-stat__label">A* papers</span>
   </div>
   <div class="pub-stat">
-    <span class="pub-stat__value">{{ n_a }}</span>
-    <span class="pub-stat__label">CORE A papers</span>
+    <span class="pub-stat__value">{{ n_spotlight_oral }}</span>
+    <span class="pub-stat__label">Spotlight / Oral</span>
   </div>
   <div class="pub-stat">
     <span class="pub-stat__value">{{ n_astar_first }}</span>
-    <span class="pub-stat__label">A* as first author</span>
+    <span class="pub-stat__label">A* first author</span>
   </div>
   <div class="pub-stat">
     <span class="pub-stat__value">{{ n_astar_last }}</span>
-    <span class="pub-stat__label">A* as last author</span>
+    <span class="pub-stat__label">A* last author</span>
   </div>
 </div>
 
