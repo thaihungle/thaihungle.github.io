@@ -35,8 +35,11 @@ author_profile: true
   .pub-year { display: flex; align-items: center; gap: .5em; }
   .pub-pill { padding: .15em .65em; border-radius: 999px; font-size: .8em; font-weight: 600; color: var(--accent);
     background: rgba(127,127,127,.14); background: color-mix(in srgb, var(--accent) 12%, transparent); }
-  /* paper titles: smaller than the theme's h2 so they sit below the year headings */
-  .page__content .archive__item-title { font-size: 1.05em; margin-top: .8em; }
+  /* compact paper entries: title, authors, venue + links */
+  .pub-item { margin: 0 0 1.1em; }
+  .page__content .pub-item .archive__item-title { font-size: 1em; line-height: 1.3; margin: 0 0 .2em; padding: 0; border: none; }
+  .page__content .pub-item p { margin: 0; font-size: .82em; line-height: 1.45; }
+  .archive__subtitle.pub-year + .pub-item { margin-top: .9em; }
 </style>
 
 {% comment %} 1. Count papers {% endcomment %}
@@ -137,7 +140,14 @@ author_profile: true
 {% for group in by_year %}
 <h2 id="{{ group.name | slugify }}" class="archive__subtitle pub-year">{{ group.name }}<span class="pub-pill">{{ group.size }}</span></h2>
   {% for post in group.items %}
-{% include archive-single.html %}
+    {% assign parts = post.excerpt | split: "<br>" %}
+    {% assign authors = parts | first | replace: "Authors:", "" | replace: "Author:", "" | strip | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+    {% assign links = parts | last | strip %}
+<div class="pub-item">
+  <h3 class="archive__item-title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a></h3>
+  <p>{{ authors }}</p>
+  <p><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}{% if parts.size > 1 %} &middot; {{ links }}{% endif %}</p>
+</div>
   {% endfor %}
 {% endfor %}
 
