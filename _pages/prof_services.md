@@ -5,7 +5,7 @@ permalink: /prof_services/
 author_profile: true
 ---
 ## Conference 
-- Area Chair ICLR 2027, NeurIPS26, ACL25-26, EMNLP25
+- Area Chair ICML27, ICLR27, NeurIPS26, ACL25-26, EMNLP25
 - Senior Program Committee AAAI23-27
 - Program Committee AAMAS 2027, ICLR21-26, ICML21-26, NeurIPS20-26, ACML17-20, ECAI24, AISTATS26, IJCAI26, KDD26-27, COLM26
 
