@@ -2,18 +2,9 @@
 
 Builds the data for the page `/first-author-ranking/` (`_pages/first-author-ranking.md`).
 
-## Yearly update
+## Update
 
-The workflow `.github/workflows/first-author-ranking.yml` runs on 15 January every year. It downloads the latest
-[Paper Copilot](https://github.com/papercopilot/paperlists) lists, rebuilds the data and opens a pull request.
-The pull request text lists the new top 20 and any new Australian papers. Merge it to publish.
-
-To run it at another time: GitHub → Actions → *Update first-author ranking* → *Run workflow*.
-
-GitHub must be allowed to open pull requests: Settings → Actions → General → Workflow permissions →
-tick *Allow GitHub Actions to create and approve pull requests*.
-
-## Run it on your computer
+Once a year (after NeurIPS lists are out), rebuild and commit the data:
 
 ```
 python3 scripts/first-author-ranking/build.py --download

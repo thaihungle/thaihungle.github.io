@@ -258,7 +258,7 @@ def write(P, people, new_au, missing, maybe_au):
                      dist=[[k, dist[k]] for k in sorted(dist)]))
     json.dump(summary, open(os.path.join(SITE, '_data', 'first_author_ranking.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
-    # report (used as the pull-request text by the yearly workflow)
+    # report (new top 20, new Australian papers to check)
     L = [f'Researchers: {len(people):,}. Papers: {len(P):,} ({y0}–{y1}). Countries: {len(countries)}.', '', '**Top 20**', '']
     for name, flag, ps in ranked[:20]: L.append(f'- {name}: {len(ps)}')
     recent = [p for p in new_au if p['y'] >= y1 - 1]
