@@ -313,7 +313,7 @@ ICLR, ICML and NeurIPS are the three main machine learning conferences. This pag
     if (q) list = shown.slice(0, 500);
     else if (!st.top) list = shown.slice(0, 1000 + extra);
     else {
-      var cut = ranked.length >= st.top ? ranked[st.top - 1].ps.length : 0;   // Top N keeps ties at the boundary
+      var cut = ranked.length >= st.top ? ranked[st.top - 1].ps.length : 0;   /* Top N keeps ties at the boundary */
       list = shown.filter(function (x) { return x.rank ? x.rank <= st.top : x.ps.length >= cut; });
     }
     $('f-list').innerHTML = list.map(function (x) {
