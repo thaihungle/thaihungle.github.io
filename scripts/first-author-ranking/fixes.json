@@ -1,0 +1,157 @@
+{
+ "_about": "Hand-made fixes for build.py. Keep them when the data is updated. not_australian: titles of papers that were found automatically as Australian but are not (add them after reviewing the yearly pull request).",
+ "checked_until": "29 Dec 2026",
+ "checked_with_affiliations": [
+  "ICLR 2021",
+  "ICLR 2022",
+  "ICLR 2023",
+  "ICLR 2024",
+  "ICML 2013",
+  "ICML 2014",
+  "ICML 2015",
+  "ICML 2016",
+  "ICML 2017",
+  "ICML 2018",
+  "ICML 2019",
+  "ICML 2020",
+  "ICML 2021",
+  "ICML 2022",
+  "ICML 2023",
+  "ICML 2024",
+  "ICML 2025",
+  "NeurIPS 1987",
+  "NeurIPS 1988",
+  "NeurIPS 1989",
+  "NeurIPS 1990",
+  "NeurIPS 1991",
+  "NeurIPS 1992",
+  "NeurIPS 1993",
+  "NeurIPS 1994",
+  "NeurIPS 1995",
+  "NeurIPS 1996",
+  "NeurIPS 1997",
+  "NeurIPS 1998",
+  "NeurIPS 1999",
+  "NeurIPS 2000",
+  "NeurIPS 2001",
+  "NeurIPS 2002",
+  "NeurIPS 2003",
+  "NeurIPS 2004",
+  "NeurIPS 2005",
+  "NeurIPS 2006",
+  "NeurIPS 2007",
+  "NeurIPS 2008",
+  "NeurIPS 2009",
+  "NeurIPS 2010",
+  "NeurIPS 2011",
+  "NeurIPS 2012",
+  "NeurIPS 2013",
+  "NeurIPS 2014",
+  "NeurIPS 2015",
+  "NeurIPS 2016",
+  "NeurIPS 2017",
+  "NeurIPS 2018",
+  "NeurIPS 2019",
+  "NeurIPS 2020",
+  "NeurIPS 2021",
+  "NeurIPS 2022",
+  "NeurIPS 2023",
+  "NeurIPS 2024",
+  "NeurIPS 2025",
+  "ICML 1988-2012 (OpenAlex)"
+ ],
+ "alias": {
+  "quoc viet le": "quoc v le",
+  "julian john mcauley": "julian j mcauley",
+  "s v n vishwanathan": "s v n vishwanathan",
+  "svn vishwanathan": "s v n vishwanathan",
+  "alexander j smola": "alex j smola",
+  "alex smola": "alex j smola",
+  "nicol n schraudolph": "nicol n schraudolph",
+  "peter l bartlett": "peter l bartlett",
+  "peter bartlett": "peter l bartlett",
+  "yasin abbasi yadkori": "yasin abbasi yadkori",
+  "edwin v bonilla": "edwin v bonilla",
+  "edwin bonilla": "edwin v bonilla",
+  "tiberio s caetano": "tiberio s caetano",
+  "choon hui teo": "choon hui teo",
+  "nguy n xuan vinh": "nguyen xuan vinh",
+  "nguyen xuan vinh": "nguyen xuan vinh",
+  "nina balcan": "maria florina balcan"
+ },
+ "same_person_profiles": {
+  "~Nina_Balcan1": "maria florina balcan",
+  "~Maria_Florina_Balcan1": "maria florina balcan",
+  "~Florian_Tramer1": "florian tramer",
+  "~Florian_Tramèr1": "florian tramer"
+ },
+ "neurips_first_author": {
+  "Fast Kernels for String and Tree Matching": {
+   "author": "S.V.N. Vishwanathan",
+   "affiliation": "Indian Institute of Science, India",
+   "country": "India",
+   "institution": "Indian Institute of Science"
+  },
+  "Laplace Propagation": {
+   "author": "Alex J. Smola",
+   "affiliation": "ANU and National ICT Australia, Canberra",
+   "country": "Australia",
+   "institution": "ANU and National ICT Australia, Canberra"
+  },
+  "Binet-Cauchy Kernels": {
+   "author": "S.V.N. Vishwanathan",
+   "affiliation": "National ICT Australia, Canberra",
+   "country": "Australia",
+   "institution": "National ICT Australia, Canberra"
+  },
+  "Fast Online Policy Gradient Learning with SMD Gain Vector Adaptation": {
+   "author": "Nicol N. Schraudolph",
+   "affiliation": "National ICT Australia, Canberra",
+   "country": "Australia",
+   "institution": "National ICT Australia, Canberra"
+  },
+  "Fast Computation of Graph Kernels": {
+   "author": "S.V.N. Vishwanathan",
+   "affiliation": "National ICT Australia, Canberra",
+   "country": "Australia",
+   "institution": "National ICT Australia, Canberra"
+  },
+  "Bundle Methods for Machine Learning": {
+   "author": "Alex J. Smola",
+   "affiliation": "NICTA and Australian National University",
+   "country": "Australia",
+   "institution": "NICTA and Australian National University"
+  },
+  "Robust Near-Isometric Matching via Structured Learning of Graphical Models": {
+   "author": "Julian J. McAuley",
+   "affiliation": "NICTA/ANU",
+   "country": "Australia",
+   "institution": "NICTA/ANU"
+  },
+  "Tighter Bounds for Structured Estimation": {
+   "author": "Chuong B. Do",
+   "affiliation": "Stanford University",
+   "country": "United States",
+   "institution": "Stanford University"
+  },
+  "Slow Learners are Fast": {
+   "author": "John Langford",
+   "affiliation": "Yahoo! Labs",
+   "country": "United States",
+   "institution": "Yahoo! Labs"
+  },
+  "Gaussian Process Preference Elicitation": {
+   "author": "Edwin V. Bonilla",
+   "affiliation": "NICTA & ANU, Canberra",
+   "country": "Australia",
+   "institution": "NICTA & ANU, Canberra"
+  },
+  "Putting Bayes to sleep": {
+   "author": "Wouter M. Koolen",
+   "affiliation": "Royal Holloway, University of London",
+   "country": "United Kingdom",
+   "institution": "Royal Holloway, University of London"
+  }
+ },
+ "not_australian": []
+}

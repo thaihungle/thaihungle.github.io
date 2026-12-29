@@ -1,0 +1,8193 @@
+[
+{
+"conf": "NeurIPS",
+"year": 1990,
+"title": "Comparison of three classification techniques: CART, C4.5 and Multi-Layer Perceptrons",
+"person": "a c tsoi",
+"author": "A. C. Tsoi",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2012,
+"title": "A Convex Formulation for Learning Scale-Free Networks via Submodular Relaxation",
+"person": "aaron defazio",
+"author": "Aaron Defazio",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Finito: A faster, permutable incremental gradient method for big data problems",
+"person": "aaron defazio",
+"author": "Aaron Defazio",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives",
+"person": "aaron defazio",
+"author": "Aaron Defazio",
+"aid": "",
+"institutions": [
+"Australian National University",
+"Ambiata"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2016,
+"title": "A Simple Practical Accelerated Method for Finite Sums",
+"person": "aaron defazio",
+"author": "Aaron Defazio",
+"aid": "",
+"institutions": [
+"Ambiata"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1992,
+"title": "Some Estimates of Necessary Number of Connections and Hidden Units for Feed-Forward Networks",
+"person": "adam kowalczyk",
+"author": "Adam Kowalczyk",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1993,
+"title": "Counting function theorem for multi-layer networks",
+"person": "adam kowalczyk",
+"author": "Adam Kowalczyk",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1994,
+"title": "Generalisation in Feedforward Networks",
+"person": "adam kowalczyk",
+"author": "Adam Kowalczyk",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1995,
+"title": "Examples of learning curves from a modified VC-formalism",
+"person": "adam kowalczyk",
+"author": "Adam Kowalczyk",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1996,
+"title": "MLP Can Provably Generalize Much Better than VC-bounds Indicate",
+"person": "adam kowalczyk",
+"author": "Adam Kowalczyk",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2000,
+"title": "Sparsity of Data Representation of Optimal Kernel Machine and Leave-one-out Estimator",
+"person": "adam kowalczyk",
+"author": "Adam Kowalczyk",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2001,
+"title": "Kernel Machines and Boolean Functions",
+"person": "adam kowalczyk",
+"author": "Adam Kowalczyk",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "ICML",
+"year": 2015,
+"title": "Learning from Corrupted Binary Labels via Class-Probability Estimation",
+"person": "aditya menon",
+"author": "Aditya Menon",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2016,
+"title": "Linking losses for density ratio and class-probability estimation",
+"person": "aditya menon",
+"author": "Aditya Menon",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1991,
+"title": "Application of Neural Network Methodology to the Modelling of the Yield Strength in a Steel Rolling Plate Mill",
+"person": "ah chung tsoi",
+"author": "Ah Chung Tsoi",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "MiniCache: KV Cache Compression in Depth Dimension for Large Language Models",
+"person": "akide liu",
+"author": "Akide Liu",
+"aid": "~Akide_Liu1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "FPSAttention: Training-Aware FP8 and Sparsity Co-Design for Fast Video Diffusion",
+"person": "akide liu",
+"author": "Akide Liu",
+"aid": "~Akide_Liu1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2004,
+"title": "Optimising area under the ROC curve using gradient descent",
+"person": "alan herschtal",
+"author": "Alan Herschtal",
+"aid": "",
+"institutions": [
+"Telstra Research Laboratories"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Linear Programming for Large-Scale Markov Decision Problems",
+"person": "alan malek",
+"author": "Alan Malek",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Factorized Fourier Neural Operators",
+"person": "alasdair tran",
+"author": "Alasdair Tran",
+"aid": "~Alasdair_Tran1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1999,
+"title": "The Entropy Regularization Information Criterion",
+"person": "alex j smola",
+"author": "Alex J. Smola",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2000,
+"title": "Regularization with Dot-Product Kernels",
+"person": "alex j smola",
+"author": "Alex J. Smola",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2000,
+"title": "Sparse Greedy Gaussian Process Regression",
+"person": "alex j smola",
+"author": "Alex J. Smola",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2003,
+"title": "Laplace Propagation",
+"person": "alex j smola",
+"author": "Alex J. Smola",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2007,
+"title": "Bundle Methods for Machine Learning",
+"person": "alex j smola",
+"author": "Alex J. Smola",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "On the Variance of the Fisher Information for Deep Learning",
+"person": "alexander soen",
+"author": "Alexander Soen",
+"aid": "~Alexander_Soen1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Fair Wrapping for Black-box Predictions",
+"person": "alexander soen",
+"author": "Alexander Soen",
+"aid": "~Alexander_Soen1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Rejection via Learning Density Ratios",
+"person": "alexander soen",
+"author": "Alexander Soen",
+"aid": "~Alexander_Soen1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Trade-Offs of Diagonal Fisher Information Matrix Estimators",
+"person": "alexander soen",
+"author": "Alexander Soen",
+"aid": "~Alexander_Soen1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "On Relating Explanations and Adversarial Examples",
+"person": "alexey ignatiev",
+"author": "Alexey Ignatiev",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Gradient Descent in Neural Networks as Sequential Learning in Reproducing Kernel Banach Space",
+"person": "alistair shilton",
+"author": "Alistair Shilton",
+"aid": "~Alistair_Shilton1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Reproducing Kernel Banach Space Models for Neural Networks with Application to Rademacher Complexity Analysis",
+"person": "alistair shilton",
+"author": "Alistair Shilton",
+"aid": "~Alistair_Shilton1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "CoLLAT: On Adding Fine-grained Audio Understanding to Language Models using Token-Level Locked-Language Tuning",
+"person": "amila silva",
+"author": "Amila Silva",
+"aid": "~Amila_Silva1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Counterfactual Vision-and-Language Navigation: Unravelling the Unseen",
+"person": "amin parvaneh",
+"author": "Amin Parvaneh",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2015,
+"title": "Scalable Inference for Gaussian Process Models with Black-Box Likelihoods",
+"person": "amir dezfouli",
+"author": "Amir Dezfouli",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2018,
+"title": "Variational Network Inference: Strong and Stable with Concrete Support",
+"person": "amir dezfouli",
+"author": "Amir Dezfouli",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Integrated accounts of behavioral and neuroimaging data using flexible recurrent neural network models",
+"person": "amir dezfouli",
+"author": "Amir Dezfouli",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Disentangled behavioural representations",
+"person": "amir dezfouli",
+"author": "Amir Dezfouli",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Intra Order-preserving Functions for Calibration of Multi-Class Neural Networks",
+"person": "amir rahimi",
+"author": "Amir Rahimi",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "On Riemannian Optimization over Positive Definite Matrices with the Bures-Wasserstein Geometry",
+"person": "andi han",
+"author": "Andi Han",
+"aid": "~Andi_Han1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Efficient Optimization with Orthogonality Constraint: a Randomized Riemannian Submanifold Method",
+"person": "andi han",
+"author": "Andi Han",
+"aid": "~Andi_Han1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "On the Role of Label Noise in the Feature Learning Process",
+"person": "andi han",
+"author": "Andi Han",
+"aid": "~Andi_Han1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2005,
+"title": "An aVLSI Cricket Ear Model",
+"person": "andre v schaik",
+"author": "Andre V. Schaik",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1999,
+"title": "An Analog VLSI Model of Periodicity Extraction",
+"person": "andre van schaik",
+"author": "André van Schaik",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Double Bubble, Toil and Trouble: Enhancing Certified Robustness through Transitivity",
+"person": "andrew craig cullen",
+"author": "Andrew Craig Cullen",
+"aid": "~Andrew_Craig_Cullen1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Et Tu Certifications: Robustness Certificates Yield Better Adversarial Examples",
+"person": "andrew craig cullen",
+"author": "Andrew Craig Cullen",
+"aid": "~Andrew_Craig_Cullen1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1994,
+"title": "A Comparison of Discrete-Time Operator Models for Nonlinear System Identification",
+"person": "andrew d back",
+"author": "Andrew D. Back",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2003,
+"title": "Goal-directed learning to fly",
+"person": "andrew isaac",
+"author": "Andrew Isaac",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Tensor Belief Propagation",
+"person": "andrew wrigley",
+"author": "Andrew Wrigley",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "PixelAsParam: A Gradient View on Diffusion Sampling with Guidance",
+"person": "anh dung dinh",
+"author": "Anh-Dung Dinh",
+"aid": "~Anh-Dung_Dinh2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Rethinking Conditional Diffusion Sampling with Progressive Guidance",
+"person": "anh dung dinh",
+"author": "Anh-Dung Dinh",
+"aid": "~Anh-Dung_Dinh2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "A Unified Wasserstein Distributional Robustness Framework for Adversarial Training",
+"person": "anh tuan bui",
+"author": "Anh Tuan Bui",
+"aid": "~Anh_Tuan_Bui2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Erasing Undesirable Concepts in Diffusion Models with Adversarial Preservation",
+"person": "anh tuan bui",
+"author": "Anh Tuan Bui",
+"aid": "~Anh_Tuan_Bui2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Rigorous Runtime Analysis of MOEA/D for Solving Multi-Objective Minimum Weight Base Problems",
+"person": "anh viet do",
+"author": "Anh Viet Do",
+"aid": "~Anh_Viet_Do1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Counterfactual Fairness with Partially Known Causal Graph",
+"person": "aoqi zuo",
+"author": "Aoqi Zuo",
+"aid": "~Aoqi_Zuo1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Interventional Fairness on Partially Known Causal Graphs: A Constrained Optimization Approach",
+"person": "aoqi zuo",
+"author": "Aoqi Zuo",
+"aid": "~Aoqi_Zuo1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Certified Adversarial Robustness via Randomized $\\alpha$-Smoothing for Regression Models",
+"person": "aref miri rekavandi",
+"author": "Aref Miri Rekavandi",
+"aid": "~Aref_Miri_Rekavandi1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Kernel Functional Optimisation",
+"person": "arun kumar anjanapura venkatesh",
+"author": "Arun Kumar Anjanapura Venkatesh",
+"aid": "~Arun_Kumar_Anjanapura_Venkatesh1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Human-AI Collaborative Bayesian Optimisation",
+"person": "arun kumar anjanapura venkatesh",
+"author": "Arun Kumar Anjanapura Venkatesh",
+"aid": "~Arun_Kumar_Anjanapura_Venkatesh1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "A New Perspective on \"How Graph Neural Networks Go Beyond Weisfeiler-Lehman?\"",
+"person": "asiri wijesinghe",
+"author": "Asiri Wijesinghe",
+"aid": "~Asiri_Wijesinghe1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Bayesian Learning with Information Gain Provably Bounds Risk for a Robust Adversarial Defense",
+"person": "bao gia doan",
+"author": "Bao Gia Doan",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1992,
+"title": "Summed Weight Neuron Perturbation: An O(N) Improvement Over Weight Perturbation",
+"person": "barry flower",
+"author": "Barry Flower",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2016,
+"title": "Learning End-to-end Video Classification with Rank-Pooling",
+"person": "basura fernando",
+"author": "Basura Fernando",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Pain-Free Random Differential Privacy with Sensitivity Sampling",
+"person": "benjamin i p rubinstein",
+"author": "Benjamin I. P. Rubinstein",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Graph Edit Networks",
+"person": "benjamin paassen",
+"author": "Benjamin Paassen",
+"aid": "~Benjamin_Paassen1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Auto Learning Attention",
+"person": "benteng ma",
+"author": "Benteng Ma",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2002,
+"title": "Discovering Hierarchy in Reinforcement Learning with HEXQ",
+"person": "bernhard hengst",
+"author": "Bernhard Hengst",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Fully Distributed, Flexible Compositional Visual Representations via Soft Tensor Products",
+"person": "bethia sun",
+"author": "Bethia Sun",
+"aid": "~Bethia_Sun1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Co-teaching: Robust training of deep neural networks with extremely noisy labels",
+"person": "bo han",
+"author": "Bo Han",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Referring Human Pose and Mask Estimation In the Wild",
+"person": "bo miao",
+"author": "Bo Miao",
+"aid": "~Bo_Miao1",
+"institutions": [
+"University of Western Australia"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "ConjNorm: Tractable Density Estimation for Out-of-Distribution Detection",
+"person": "bo peng",
+"author": "Bo Peng",
+"aid": "~Bo_Peng24",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Knowledge Distillation with Auxiliary Variable",
+"person": "bo peng",
+"author": "Bo Peng",
+"aid": "~Bo_Peng24",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "ShapeX: Shapelet-Driven Post Hoc Explanations for Time Series Classification Models",
+"person": "bosong huang",
+"author": "Bosong Huang",
+"aid": "~Bosong_Huang1",
+"institutions": [
+"Griffith University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Color-Oriented Redundancy Reduction in Dataset Distillation",
+"person": "bowen yuan",
+"author": "Bowen Yuan",
+"aid": "~Bowen_Yuan3",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Dynamic Neural Representational Decoders for High-Resolution Semantic Segmentation",
+"person": "bowen zhang",
+"author": "Bowen Zhang",
+"aid": "~Bowen_Zhang3",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "SegViT: Semantic Segmentation with Plain Vision Transformers",
+"person": "bowen zhang",
+"author": "Bowen Zhang",
+"aid": "~Bowen_Zhang3",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1999,
+"title": "Evolving Learnable Languages",
+"person": "bradley tonkes",
+"author": "Bradley Tonkes",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2015,
+"title": "Learning with Symmetric Label Noise: The Importance of Being Unhinged",
+"person": "brendan van rooyen",
+"author": "Brendan van Rooyen",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Personalized Federated Learning with Moreau Envelopes",
+"person": "canh t dinh",
+"author": "Canh T. Dinh",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1993,
+"title": "Tonal Music as a Componential Code: Learning Temporal Relationships Between and Within Pitch and Timing Components",
+"person": "catherine stevens",
+"author": "Catherine Stevens",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Large-margin Weakly Supervised Dimensionality Reduction",
+"person": "chang xu",
+"author": "Chang Xu",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2013,
+"title": "Dependent Normalized Random Measures",
+"person": "changyou chen",
+"author": "Changyou Chen",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Understanding Robust Overfitting of Adversarial Training and Beyond",
+"person": "chaojian yu",
+"author": "Chaojian Yu",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Replay-and-Forget-Free Graph Class-Incremental Learning: A Task Profiling and Prompting Approach",
+"person": "chaoxi niu",
+"author": "Chaoxi Niu",
+"aid": "~Chaoxi_Niu1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Compute Optimal Inference and Provable Amortisation Gap in Sparse Autoencoders",
+"person": "charles o neill",
+"author": "Charles O'Neill",
+"aid": "~Charles_O'Neill2",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2007,
+"title": "Tracking value function dynamics to improve reinforcement learning with piecewise linear function approximation",
+"person": "chee wee phua",
+"author": "Chee Wee Phua",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "SRSR: Enhancing Semantic Accuracy in Real-World Image Super-Resolution with Spatially Re-Focused Text-Conditioning",
+"person": "chen chen",
+"author": "Chen Chen",
+"aid": "~Chen_Chen39",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Wisdom is Knowing What not to Say: Hallucination-Free LLMs Unlearning via Attention Shifting",
+"person": "chenchen tan",
+"author": "Chenchen Tan",
+"aid": "~Chenchen_Tan1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2002,
+"title": "Hyperkernels",
+"person": "cheng s ong",
+"author": "Cheng S. Ong",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2004,
+"title": "Learning with non-positive kernels",
+"person": "cheng soon ong",
+"author": "Cheng Soon Ong",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Stable Diffusion is Unstable",
+"person": "chengbin du",
+"author": "Chengbin Du",
+"aid": "~Chengbin_Du1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Sample-specific Masks for Visual Reprogramming-based Prompting",
+"person": "chengyi cai",
+"author": "Chengyi Cai",
+"aid": "~Chengyi_Cai2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Bayesian-guided Label Mapping for Visual Reprogramming",
+"person": "chengyi cai",
+"author": "Chengyi Cai",
+"aid": "~Chengyi_Cai2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Understanding Model Reprogramming for CLIP via Decoupling Visual Prompts",
+"person": "chengyi cai",
+"author": "Chengyi Cai",
+"aid": "~Chengyi_Cai2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Likelihood-Free Overcomplete ICA and Applications In Causal Discovery",
+"person": "chenwei ding",
+"author": "Chenwei DING",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "A Scalable Frank-Wolfe-Based Algorithm for the Max-Cut SDP",
+"person": "chi bach pham",
+"author": "Chi Bach Pham",
+"aid": "~Chi_Bach_Pham1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2007,
+"title": "Convex Learning with Invariances",
+"person": "choon h teo",
+"author": "Choon H. Teo",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2006,
+"title": "Fast and space efficient string kernels using suffix arrays",
+"person": "choon hui teo",
+"author": "Choon Hui Teo",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Fast Bayesian Intensity Estimation for the Permanental Process",
+"person": "christian j walder",
+"author": "Christian J. Walder",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2018,
+"title": "Neural Dynamic Programming for Musical Self Similarity",
+"person": "christian walder",
+"author": "Christian Walder",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "All your loss are belong to Bayes",
+"person": "christian walder",
+"author": "Christian Walder",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "MoVQ: Modulating Quantized Vectors for High-Fidelity Image Generation",
+"person": "chuanxia zheng",
+"author": "Chuanxia Zheng",
+"aid": "~Chuanxia_Zheng1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2008,
+"title": "PSDBoost: Matrix-Generation Linear Programming for Positive Semidefinite Matrices Learning",
+"person": "chunhua shen",
+"author": "Chunhua Shen",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Nearly-Tight Bounds for Testing Histogram Distributions",
+"person": "clement louis canonne",
+"author": "Clement Louis Canonne",
+"aid": "~Clement_Louis_Canonne1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Entropy testing and its application to testing Bayesian networks",
+"person": "clement louis canonne",
+"author": "Clement Louis Canonne",
+"aid": "~Clement_Louis_Canonne1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Neural Auto-designer for Enhanced Quantum Kernels",
+"person": "cong lei",
+"author": "Cong Lei",
+"aid": "~Cong_Lei2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "GMM-based VAE model with Normalising Flow for effective stochastic segmentation",
+"person": "conghui li",
+"author": "Conghui Li",
+"aid": "~Conghui_Li2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1999,
+"title": "Neural System Model of Human Sound Localization",
+"person": "craig t jin",
+"author": "Craig T. Jin",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Model and Feature Diversity for Bayesian Neural Networks in Mutual Learning",
+"person": "cuong pham",
+"author": "Cuong Pham",
+"aid": "~Cuong_Pham3",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "On the Value of Out-of-Distribution Testing: An Example of Goodhart's Law",
+"person": "damien teney",
+"author": "Damien Teney",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2010,
+"title": "Learning the context of a category",
+"person": "dan navarro",
+"author": "Dan Navarro",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2006,
+"title": "A Nonparametric Bayesian Method for Inferring Features From Similarity Judgments",
+"person": "daniel j navarro",
+"author": "Daniel J. Navarro",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "Extended and Unscented Gaussian Processes",
+"person": "daniel m steinberg",
+"author": "Daniel M. Steinberg",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Amortized Active Generation of Pareto Sets",
+"person": "daniel m steinberg",
+"author": "Daniel M. Steinberg",
+"aid": "~Daniel_M._Steinberg1",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Risk Bounds for Transferring Representations With and Without Fine-Tuning",
+"person": "daniel mcnamara",
+"author": "Daniel McNamara",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1999,
+"title": "A Geometric Interpretation of v-SVM Classifiers",
+"person": "david j crisp",
+"author": "David J. Crisp",
+"aid": "",
+"institutions": [
+"University of Adelaide",
+"University of South Australia"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Never mind the metrics---what about the uncertainty? Visualising binary confusion matrix metric distributions to put performance in perspective",
+"person": "david lovell",
+"author": "David Lovell",
+"aid": "~David_Lovell1",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Modeling Adversarial Noise for Adversarial Training",
+"person": "dawei zhou",
+"author": "Dawei Zhou",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Conditional Instrumental Variable Regression with Representation Learning for Causal Inference",
+"person": "debo cheng",
+"author": "Debo Cheng",
+"aid": "~Debo_Cheng1",
+"institutions": [
+"University of South Australia"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "FedInverse: Evaluating Privacy Leakage in Federated Learning",
+"person": "di wu",
+"author": "Di Wu",
+"aid": "~Di_Wu39",
+"institutions": [
+"University of Southern Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2018,
+"title": "Self-Bounded Prediction Suffix Tree via Approximate String Matching",
+"person": "dongwoo kim",
+"author": "Dongwoo Kim",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "TSPNet: Hierarchical Feature Learning via Temporal Semantic Pyramid for Sign Language Translation",
+"person": "dongxu li",
+"author": "DONGXU LI",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2005,
+"title": "Policy-Gradient Methods for Planning",
+"person": "douglas aberdeen",
+"author": "Douglas Aberdeen",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2004,
+"title": "Incremental learning of linear model trees",
+"person": "duncan potts",
+"author": "Duncan Potts",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "UPAM: Unified Prompt Attack in Text-to-Image Generation Models Against Both Textual Filters and Visual Checkers",
+"person": "duo peng",
+"author": "Duo Peng",
+"aid": "~Duo_Peng1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2009,
+"title": "Dynamic analysis of multiagent Q -learning with ε-greedy exploration",
+"person": "eduardo rodrigues gomes",
+"author": "Eduardo Rodrigues Gomes",
+"aid": "",
+"institutions": [
+"Swinburne University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Reference-Based POMDPs",
+"person": "edward kim",
+"author": "Edward Kim",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2010,
+"title": "Gaussian Process Preference Elicitation",
+"person": "edwin v bonilla",
+"author": "Edwin V. Bonilla",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2016,
+"title": "Extended and Unscented Kitchen Sinks",
+"person": "edwin v bonilla",
+"author": "Edwin Bonilla",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Learning Robust Spectral Dynamics for Temporal Domain Generalization",
+"person": "en yu",
+"author": "En Yu",
+"aid": "~En_Yu3",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Sparse Hypergraph Community Detection Thresholds in Stochastic Block Model",
+"person": "erchuan zhang",
+"author": "Erchuan Zhang",
+"aid": "~Erchuan_Zhang1",
+"institutions": [
+"Edith Cowan University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "MissDAG: Causal Discovery in the Presence of Missing Data with Continuous Additive Noise Models",
+"person": "erdun gao",
+"author": "Erdun Gao",
+"aid": "~Erdun_Gao1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "A Variational Framework for Estimating Continuous Treatment Effects with Measurement Error",
+"person": "erdun gao",
+"author": "Erdun Gao",
+"aid": "~Erdun_Gao1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1996,
+"title": "Interpolating Earth-science Data using RBF Networks and Mixtures of Experts",
+"person": "ernest wan",
+"author": "Ernest Wan",
+"aid": "",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Manifold Integrated Gradients: Riemannian Geometry for Feature Attribution",
+"person": "eslam zaher",
+"author": "Eslam Zaher",
+"aid": "~Eslam_Zaher1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2001,
+"title": "Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+"person": "evan greensmith",
+"author": "Evan Greensmith",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Guiding Neural Collapse: Optimising Towards the Nearest Simplex Equiangular Tight Frame",
+"person": "evan markou",
+"author": "Evan Markou",
+"aid": "~Evan_Markou1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Sharper Convergence Rates for Nonconvex Optimisation via Reduction Mappings",
+"person": "evan markou",
+"author": "Evan Markou",
+"aid": "~Evan_Markou1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2006,
+"title": "Efficient lazy elimination for averaged one-dependence estimators",
+"person": "fei zheng",
+"author": "Fei Zheng",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "UniViT: Unifying Image and Video Understanding in One Vision Encoder",
+"person": "feilong tang",
+"author": "Feilong Tang",
+"aid": "~Feilong_Tang2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Multi-Objective Meta Learning",
+"person": "feiyang ye",
+"author": "Feiyang Ye",
+"aid": "~Feiyang_Ye4",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Adaptive Stochastic Gradient Algorithm for Black-box Multi-Objective Learning",
+"person": "feiyang ye",
+"author": "Feiyang Ye",
+"aid": "~Feiyang_Ye4",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Learning Deep Kernels for Non-Parametric Two-Sample Tests",
+"person": "feng liu",
+"author": "Feng Liu",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Meta Two-Sample Testing: Learning Kernels for Testing with Limited Data",
+"person": "feng liu",
+"author": "Feng Liu",
+"aid": "~Feng_Liu2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Control Batch Size and Learning Rate to Generalize Well: Theoretical and Empirical Evidence",
+"person": "fengxiang he",
+"author": "Fengxiang He",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2016,
+"title": "Causal Bandits: Learning Good Interventions via Causal Inference",
+"person": "finnian lattimore",
+"author": "Finnian Lattimore",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "The Earth Mover’s Pinball Loss: Quantiles for Histogram-Valued Regression",
+"person": "florian list",
+"author": "Florian List",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Knowledge Composition using Task Vectors with Learned Anisotropic Scaling",
+"person": "frederic z zhang",
+"author": "Frederic Z. Zhang",
+"aid": "~Frederic_Z._Zhang1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Dual-discriminative Graph Neural Network for Imbalanced Graph-level Anomaly Detection",
+"person": "ge zhang",
+"author": "Ge Zhang",
+"aid": "~Ge_Zhang2",
+"institutions": [
+"Macquarie University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Few-Shot Segmentation via Cycle-Consistent Transformer",
+"person": "gengwei zhang",
+"author": "Gengwei Zhang",
+"aid": "~Gengwei_Zhang1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "(Almost) No Label No Cry",
+"person": "giorgio patrini",
+"author": "Giorgio Patrini",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2016,
+"title": "Loss factorization, weakly supervised learning and label noise robustness",
+"person": "giorgio patrini",
+"author": "Giorgio Patrini",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Decompose to Generalize: Species-Generalized Animal Pose Estimation",
+"person": "guangrui li",
+"author": "Guangrui Li",
+"aid": "~Guangrui_Li1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Concentration of Data Encoding in Parameterized Quantum Circuits",
+"person": "guangxi li",
+"author": "Guangxi Li",
+"aid": "~Guangxi_Li1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Learning Imbalanced Data with Beneficial Label Noise",
+"person": "guangzheng hu",
+"author": "Guangzheng Hu",
+"aid": "~Guangzheng_Hu2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2001,
+"title": "On the Convergence of Leveraging",
+"person": "gunnar ratsch",
+"author": "Gunnar Rätsch",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2002,
+"title": "Adapting Codes and Embeddings for Polychotomies",
+"person": "gunnar ratsch",
+"author": "Gunnar Rätsch",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "A Novel General Framework for Sharp Lower Bounds in Succinct Stochastic Bandits",
+"person": "guo zeng",
+"author": "Guo Zeng",
+"aid": "~Guo_Zeng1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "AdvFlow: Inconspicuous Black-box Adversarial Attacks using Normalizing Flows",
+"person": "hadi mohaghegh dolatabadi",
+"author": "Hadi Mohaghegh Dolatabadi",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2015,
+"title": "Reflection, Refraction, and Hamiltonian Monte Carlo",
+"person": "hadi mohasel afshar",
+"author": "Hadi Mohasel Afshar",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Fixed-Distance Hamiltonian Monte Carlo",
+"person": "hadi mohasel afshar",
+"author": "Hadi Mohasel Afshar",
+"aid": "~Hadi_Mohasel_Afshar1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Semi-supervised Semantic Segmentation with Prototype-based Consistency Regularization",
+"person": "haiming xu",
+"author": "Haiming Xu",
+"aid": "~Haiming_Xu1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Online Learning in Betting Markets: Profit versus Prediction",
+"person": "haiqing zhu",
+"author": "Haiqing Zhu",
+"aid": "~Haiqing_Zhu1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Look-Ahead Reasoning on Learning Platforms",
+"person": "haiqing zhu",
+"author": "Haiqing Zhu",
+"aid": "~Haiqing_Zhu1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Hierarchical Relational Learning for Few-Shot Knowledge Graph Completion",
+"person": "han wu",
+"author": "Han Wu",
+"aid": "~Han_Wu4",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "MoEMeta: Mixture-of-Experts Meta Learning for Few-Shot Relational Learning",
+"person": "han wu",
+"author": "Han Wu",
+"aid": "~Han_Wu4",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Cooperative Heterogeneous Deep Reinforcement Learning",
+"person": "han zheng",
+"author": "Han Zheng",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Graph Coloring via Neural Networks for Haplotype Assembly and Viral Quasispecies Reconstruction",
+"person": "hansheng xue",
+"author": "Hansheng Xue",
+"aid": "~Hansheng_Xue2",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Unlearnable Examples: Making Personal Data Unexploitable",
+"person": "hanxun huang",
+"author": "Hanxun Huang",
+"aid": "~Hanxun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Exploring Architectural Ingredients of Adversarially Robust Deep Neural Networks",
+"person": "hanxun huang",
+"author": "Hanxun Huang",
+"aid": "~Hanxun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Distilling Cognitive Backdoor Patterns within an Image",
+"person": "hanxun huang",
+"author": "Hanxun Huang",
+"aid": "~Hanxun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "LDReg: Local Dimensionality Regularized Self-Supervised Learning",
+"person": "hanxun huang",
+"author": "Hanxun Huang",
+"aid": "~Hanxun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2025,
+"title": "Detecting Backdoor Samples in Contrastive Language Image Pretraining",
+"person": "hanxun huang",
+"author": "Hanxun Huang",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "X-Transfer Attacks: Towards Super Transferable Adversarial Attacks on CLIP",
+"person": "hanxun huang",
+"author": "Hanxun Huang",
+"aid": "~Hanxun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2026,
+"title": "AudioMosaic: Contrastive Masked Audio Representation Learning",
+"person": "hanxun huang",
+"author": "Hanxun Huang",
+"aid": "~Hanxun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Tight Data Access Bounds for Private Top-$k$ Selection",
+"person": "hao wu",
+"author": "Hao WU",
+"aid": "~Hao_WU21",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "MobTCast: Leveraging Auxiliary Trajectory Forecasting for Human Mobility Prediction",
+"person": "hao xue",
+"author": "Hao Xue",
+"aid": "~Hao_Xue1",
+"institutions": [
+"RMIT University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Contrastive Laplacian Eigenmaps",
+"person": "hao zhu",
+"author": "Hao Zhu",
+"aid": "~Hao_Zhu2",
+"institutions": [
+"CSIRO (Data61)",
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Generalized Laplacian Eigenmaps",
+"person": "hao zhu",
+"author": "Hao Zhu",
+"aid": "~Hao_Zhu2",
+"institutions": [
+"CSIRO (Data61)",
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Explicit Eigenvalue Regularization Improves Sharpness-Aware Minimization",
+"person": "haocheng luo",
+"author": "Haocheng Luo",
+"aid": "~Haocheng_Luo1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Unveiling m-Sharpness Through the Structure of Stochastic Gradient Noise",
+"person": "haocheng luo",
+"author": "Haocheng Luo",
+"aid": "~Haocheng_Luo1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Learning with Mixture of Prototypes for Out-of-Distribution Detection",
+"person": "haodong lu",
+"author": "Haodong Lu",
+"aid": "~Haodong_Lu2",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Random Rank: The One and Only Strategyproof and Proportionally Fair Randomized Facility Location Mechanism",
+"person": "haris aziz",
+"author": "Haris Aziz",
+"aid": "~Haris_Aziz1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Group Fairness in Peer Review",
+"person": "haris aziz",
+"author": "Haris Aziz",
+"aid": "~Haris_Aziz1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Learning-Augmented Facility Location Mechanisms for the Envy Ratio Objective",
+"person": "haris aziz",
+"author": "Haris Aziz",
+"aid": "~Haris_Aziz1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Demystifying Uneven Vulnerability of Link Stealing Attacks against Graph Neural Networks",
+"person": "he zhang",
+"author": "He Zhang",
+"aid": "~He_Zhang8",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Leveraging Node Attributes for Incomplete Relational Data",
+"person": "he zhao",
+"author": "He Zhao",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2018,
+"title": "Inter and Intra Topic Structure Learning with Word Embeddings",
+"person": "he zhao",
+"author": "He Zhao",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Neural Topic Model via Optimal Transport",
+"person": "he zhao",
+"author": "He Zhao",
+"aid": "~He_Zhao1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Transformed Distribution Matching for Missing Value Imputation",
+"person": "he zhao",
+"author": "He Zhao",
+"aid": "~He_Zhao1",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Enhancing Treatment Effect Estimation via Active Learning: A Counterfactual Covering Perspective",
+"person": "hechuan wen",
+"author": "Hechuan Wen",
+"aid": "~Hechuan_Wen1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Spectral Conditioning of Attention Improves Transformer Performance",
+"person": "hemanth saratchandran",
+"author": "Hemanth Saratchandran",
+"aid": "~Hemanth_Saratchandran1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "VTNet: Visual Transformer Network for Object Goal Navigation",
+"person": "heming du",
+"author": "Heming Du",
+"aid": "~Heming_Du2",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "A Primal-Dual link between GANs and Autoencoders",
+"person": "hisham husain",
+"author": "Hisham Husain",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Distributional Robustness with IPMs and links to Regularization and GANs",
+"person": "hisham husain",
+"author": "Hisham Husain",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Sharpness-Aware Data Generation for Zero-shot Quantization",
+"person": "hoang anh dung",
+"author": "Hoang Anh Dung",
+"aid": "~Hoang_Anh_Dung1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "IBGS: Image-Based Gaussian Splatting",
+"person": "hoang chuong nguyen",
+"author": "Hoang Chuong Nguyen",
+"aid": "~Hoang_Chuong_Nguyen1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction",
+"person": "hongtao huang",
+"author": "Hongtao Huang",
+"aid": "~Hongtao_Huang1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Latent Refinement via Flow Matching for Training-free Linear Inverse Problem Solving",
+"person": "hossein askari",
+"author": "Hossein Askari",
+"aid": "~Hossein_Askari1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "CircNet: Meshing 3D Point Clouds with Circumcenter Detection",
+"person": "huan lei",
+"author": "Huan Lei",
+"aid": "~Huan_Lei2",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "CodeMerge: Codebook-Guided Model Merging for Robust Test-Time Adaptation in Autonomous Driving",
+"person": "huitong yang",
+"author": "Huitong Yang",
+"aid": "~Huitong_Yang1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Variational Memory Encoder-Decoder",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2019,
+"title": "Learning to Remember More with Less Memorization",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2020,
+"title": "Neural Stored-program Memory",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Self-Attentive Associative Memory",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Model-Based Episodic Memory Induces Dynamic Hybrid Controls",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "~Hung_Le1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Neurocoder: General-Purpose Computation Using Stored Neural Programs",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Learning to Constrain Policy Optimization with Virtual Trust Region",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "~Hung_Le1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2025,
+"title": "Stable Hadamard Memory: Revitalizing Memory-Augmented Agents for Reinforcement Learning",
+"person": "hung le",
+"author": "Hung Le",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Sub-linear Regret Bounds for Bayesian Optimisation in Unknown Search Spaces",
+"person": "hung tran the",
+"author": "Hung Tran-The",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Bayesian Optimistic Optimisation with Exponentially Decaying Regret",
+"person": "hung tran the",
+"author": "Hung Tran-The",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Expected Improvement for Contextual Bandits",
+"person": "hung tran the",
+"author": "Hung Tran-The",
+"aid": "~Hung_Tran-The1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Bayesian Optimization with Unknown Search Space",
+"person": "huong ha",
+"author": "Huong Ha",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Mysteries of the Deep: Role of Intermediate Representations in Out of Distribution Detection",
+"person": "imezadelajara",
+"author": "Imezadelajara",
+"aid": "~Imezadelajara1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Unlabelled Sample Compression Schemes for Intersection-Closed Classes and Extremal Classes",
+"person": "j hyam rubinstein",
+"author": "J. Hyam Rubinstein",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Hierarchical classification at multiple operating points",
+"person": "jack valmadre",
+"author": "Jack Valmadre",
+"aid": "~Jack_Valmadre1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "On the Asymptotic Distribution of the Minimum Empirical Risk",
+"person": "jacob westerhout",
+"author": "Jacob Westerhout",
+"aid": "~Jacob_Westerhout1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2010,
+"title": "Reverse Multi-Label Learning",
+"person": "james petterson",
+"author": "James Petterson",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2011,
+"title": "Submodular Multi-Label Learning",
+"person": "james petterson",
+"author": "James Petterson",
+"aid": "",
+"institutions": [
+"NICTA",
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1990,
+"title": "Direct memory access using two cues: Finding the intersection of sets in a connectionist model",
+"person": "janet wiles",
+"author": "Janet Wiles",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1991,
+"title": "Operators and curried functions: Training and analysis of simple recurrent networks",
+"person": "janet wiles",
+"author": "Janet Wiles",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1992,
+"title": "Intersecting regions: The Key to combinatorial structure in hidden unit space",
+"person": "janet wiles",
+"author": "Janet Wiles",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "DiPEx: Dispersing Prompt Expansion for Class-Agnostic Object Detection",
+"person": "jia syuen lim",
+"author": "Jia Syuen Lim",
+"aid": "~Jia_Syuen_Lim1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "$\\alpha$-IoU: A Family of Power Intersection over Union Losses for Bounding Box Regression",
+"person": "jiabo he",
+"author": "Jiabo He",
+"aid": "~Jiabo_He2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Learning with Bounded Instance and Label-dependent Label Noise",
+"person": "jiacheng cheng",
+"author": "Jiacheng Cheng",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Improving Accuracy-robustness Trade-off via Pixel Reweighted Adversarial Training",
+"person": "jiacheng zhang",
+"author": "Jiacheng Zhang",
+"aid": "~Jiacheng_Zhang7",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "One Stone, Two Birds: Enhancing Adversarial Defense Through the Lens of Distributional Discrepancy",
+"person": "jiacheng zhang",
+"author": "Jiacheng Zhang",
+"aid": "~Jiacheng_Zhang7",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Puzzles: Unbounded Video-Depth Augmentation for Scalable End-to-End 3D Reconstruction",
+"person": "jiahao ma",
+"author": "Jiahao Ma",
+"aid": "~Jiahao_Ma2",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "E-BATS: Efficient Backpropagation-Free Test-Time Adaptation for Speech Foundation Models",
+"person": "jiaheng dong",
+"author": "Jiaheng Dong",
+"aid": "~Jiaheng_Dong1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Structured Initialization for Vision Transformers",
+"person": "jianqiao zheng",
+"author": "Jianqiao Zheng",
+"aid": "~Jianqiao_Zheng1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Displacement-Invariant Matching Cost Learning for Accurate Optical Flow Estimation",
+"person": "jianyuan wang",
+"author": "Jianyuan Wang",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "LTF: A Label Transformation Framework for Correcting Label Shift",
+"person": "jiaxian guo",
+"author": "Jiaxian Guo",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "A Relational Intervention Approach for Unsupervised Dynamics Generalization in Model-Based Reinforcement Learning",
+"person": "jiaxian guo",
+"author": "Jiaxian Guo",
+"aid": "~Jiaxian_Guo2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Structured Federated Learning through Clustered Additive Modeling",
+"person": "jie ma",
+"author": "Jie Ma",
+"aid": "~Jie_Ma4",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Revealing Multimodal Causality with Large Language Models",
+"person": "jin li",
+"author": "Jin Li",
+"aid": "~Jin_Li5",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2008,
+"title": "A quasi-Newton approach to non-smooth convex optimization",
+"person": "jin yu",
+"author": "Jin Yu",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "EcoFormer: Energy-Saving Attention with Linear Complexity",
+"person": "jing liu",
+"author": "Jing Liu",
+"aid": "~Jing_Liu8",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "QLLM: Accurate and Efficient Low-Bitwidth Quantization for Large Language Models",
+"person": "jing liu",
+"author": "Jing Liu",
+"aid": "~Jing_Liu8",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Boosting Skeleton-based Zero-Shot Action Recognition with Training-Free Test-Time Adaptation",
+"person": "jingmin zhu",
+"author": "Jingmin Zhu",
+"aid": "~Jingmin_Zhu1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Visual-Text Cross Alignment: Refining the Similarity Score in Vision-Language Models",
+"person": "jinhao li",
+"author": "Jinhao Li",
+"aid": "~Jinhao_Li2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Networks are Slacking Off: Understanding Generalization Problem in Image Deraining",
+"person": "jinjin gu",
+"author": "Jinjin Gu",
+"aid": "~Jinjin_Gu1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Parsimony or Capability? Decomposition Delivers Both in Long-term Time Series Forecasting",
+"person": "jinliang deng",
+"author": "Jinliang Deng",
+"aid": "~Jinliang_Deng1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Enhancing Contrastive Learning for Ordinal Regression via Ordinal Content Preserved Data Augmentation",
+"person": "jiyang zheng",
+"author": "Jiyang Zheng",
+"aid": "~Jiyang_Zheng1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Aligning What Matters: Masked Latent Adaptation for Text-to-Audio-Video Generation",
+"person": "jiyang zheng",
+"author": "Jiyang Zheng",
+"aid": "~Jiyang_Zheng1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2006,
+"title": "Regression with the optimised combination technique",
+"person": "jochen garcke",
+"author": "Jochen Garcke",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2009,
+"title": "Bootstrapping from Game Tree Search",
+"person": "joel veness",
+"author": "Joel Veness",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1997,
+"title": "The Canonical Distortion Measure in Feature Space and 1-NN Classification",
+"person": "jonathan baxter",
+"author": "Jonathan Baxter",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Positive-Unlabeled Learning using Random Forests via Recursive Greedy Risk Minimization",
+"person": "jonathan wilton",
+"author": "Jonathan Wilton",
+"aid": "~Jonathan_Wilton1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2016,
+"title": "Learning the Number of Neurons in Deep Networks",
+"person": "jose m alvarez",
+"author": "Jose M Alvarez",
+"aid": "",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Uncertainty Quantification with the Empirical Neural Tangent Kernel",
+"person": "joseph wilson",
+"author": "Joseph Wilson",
+"aid": "~Joseph_Wilson5",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Navigating Conflicting Views: Harnessing Trust for Learning",
+"person": "jueqing lu",
+"author": "Jueqing Lu",
+"aid": "~Jueqing_Lu1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2006,
+"title": "Learning high-order MRF priors of color images",
+"person": "julian j mcauley",
+"author": "Julian John McAuley",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2008,
+"title": "Robust Near-Isometric Matching via Structured Learning of Graphical Models",
+"person": "julian j mcauley",
+"author": "Julian J. McAuley",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2010,
+"title": "Exploiting Data-Independence for Fast Belief-Propagation",
+"person": "julian j mcauley",
+"author": "Julian John McAuley",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "You Only Cut Once: Boosting Data Augmentation with a Single Cut",
+"person": "junlin han",
+"author": "Junlin Han",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)",
+"University of Adelaide"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Maximizing Spatio-Temporal Entropy of Deep 3D CNNs for Efficient Video Recognition",
+"person": "junyan wang",
+"author": "Junyan Wang",
+"aid": "~Junyan_Wang5",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2013,
+"title": "Projecting Ising Model Parameters for Fast Mixing",
+"person": "justin domke",
+"author": "Justin Domke",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2013,
+"title": "Structured Learning via Logistic Regression",
+"person": "justin domke",
+"author": "Justin Domke",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2015,
+"title": "Maximum Likelihood Learning With Arbitrary Treewidth via Fast-Mixing Parameter Sets",
+"person": "justin domke",
+"author": "Justin Domke",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Graph Denoising Diffusion for Inverse Protein Folding",
+"person": "kai yi",
+"author": "Kai Yi",
+"aid": "~Kai_Yi2",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Escaping from the Barren Plateau via Gaussian Initializations in Deep Variational Quantum Circuits",
+"person": "kaining zhang",
+"author": "Kaining Zhang",
+"aid": "~Kaining_Zhang1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Improving Out-of-Distribution Detection via Dynamic Covariance Calibration",
+"person": "kaiyu guo",
+"author": "Kaiyu Guo",
+"aid": "~Kaiyu_Guo2",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Volume Feature Rendering for Fast Neural Radiance Field Reconstruction",
+"person": "kang han",
+"author": "Kang Han",
+"aid": "~Kang_Han1",
+"institutions": [
+"James Cook University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Backdoor Mitigation via Invertible Pruning Masks",
+"person": "kealan dunnett",
+"author": "Kealan Dunnett",
+"aid": "~Kealan_Dunnett2",
+"institutions": [
+"CSIRO (Data61)",
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Bayesian Deconditional Kernel Mean Embeddings",
+"person": "kelvin hsu",
+"author": "Kelvin Hsu",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "LegendreTron: Uprising Proper Multiclass Loss Learning",
+"person": "kevin h lam",
+"author": "Kevin H Lam",
+"aid": "~Kevin_H_Lam1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Functional Indirection Neural Estimator for Better Out-of-distribution Generalization",
+"person": "kha pham",
+"author": "Kha Pham",
+"aid": "~Kha_Pham1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Improving Out-of-distribution Generalization with Indirection Representations",
+"person": "kha pham",
+"author": "Kha Pham",
+"aid": "~Kha_Pham1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Momentum Adversarial Distillation: Handling Large Distribution Shifts in Data-Free Knowledge Distillation",
+"person": "kien do",
+"author": "Kien Do",
+"aid": "~Kien_Do1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "On skip connections and normalisation layers in deep optimisation",
+"person": "lachlan ewen macdonald",
+"author": "Lachlan Ewen MacDonald",
+"aid": "~Lachlan_Ewen_MacDonald1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "MOBO-OSD: Batch Multi-Objective Bayesian Optimization via Orthogonal Search Directions",
+"person": "lam ngo",
+"author": "Lam Ngo",
+"aid": "~Lam_Ngo1",
+"institutions": [
+"RMIT University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Amortized Variational Transdimensional Inference",
+"person": "laurence davies",
+"author": "Laurence Davies",
+"aid": "~Laurence_Davies1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1993,
+"title": "Constructive Learning Using Internal Representation Conflicts",
+"person": "laurens r leerink",
+"author": "Laurens R. Leerink",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2005,
+"title": "Phase Synchrony Rate for the Recognition of Motor Imagery in Brain-Computer Interface",
+"person": "le song",
+"author": "Le Song",
+"aid": "",
+"institutions": [
+"NICTA",
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2006,
+"title": "Classifying EEG for brain-computer interfaces: learning optimal filters for dynamical system features",
+"person": "le song",
+"author": "Le Song",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2007,
+"title": "A dependence maximization view of clustering",
+"person": "le song",
+"author": "Le Song",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2007,
+"title": "Supervised feature selection via dependence estimation",
+"person": "le song",
+"author": "Le Song",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2007,
+"title": "Colored Maximum Variance Unfolding",
+"person": "le song",
+"author": "Le Song",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2008,
+"title": "Tailoring density estimation via reproducing kernel moment matching",
+"person": "le song",
+"author": "Le Song",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Adaptive Graph Convolutional Recurrent Network for Traffic Forecasting",
+"person": "lei bai",
+"author": "LEI BAI",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Taylor Videos for Action Recognition",
+"person": "lei wang",
+"author": "Lei Wang",
+"aid": "~Lei_Wang20",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1991,
+"title": "Benchmarking Feed-Forward Neural Networks: Models and Measures",
+"person": "leonard g c hamey",
+"author": "Leonard G. C. Hamey",
+"aid": "",
+"institutions": [
+"Macquarie University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "ACT as Human: Multimodal Large Language Model Data Annotation with Critical Thinking",
+"person": "lequan lin",
+"author": "Lequan Lin",
+"aid": "~Lequan_Lin1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2006,
+"title": "implicit Online Learning with Kernels",
+"person": "li cheng",
+"author": "Li Cheng",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2007,
+"title": "Learning to compress images and videos",
+"person": "li cheng",
+"author": "Li Cheng",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "CymbaDiff: Structured Spatial Diffusion for Sketch-based 3D Semantic Urban Scene Generation",
+"person": "li liang",
+"author": "Li Liang",
+"aid": "~Li_Liang3",
+"institutions": [
+"University of Western Australia"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Monotonicity and Double Descent in Uncertainty Estimation with Gaussian Processes",
+"person": "liam hodgkinson",
+"author": "Liam Hodgkinson",
+"aid": "~Liam_Hodgkinson1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Models of Heavy-Tailed Mechanistic Universality",
+"person": "liam hodgkinson",
+"author": "Liam Hodgkinson",
+"aid": "~Liam_Hodgkinson1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "OST: Improving Generalization of DeepFake Detection via One-Shot Test-Time Training",
+"person": "liang chen",
+"author": "Liang Chen",
+"aid": "~Liang_Chen6",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "LFME: A Simple Framework for Learning from Multiple Experts in Domain Generalization",
+"person": "liang chen",
+"author": "Liang Chen",
+"aid": "~Liang_Chen6",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Understanding and Improving Lexical Choice in Non-Autoregressive Translation",
+"person": "liang ding",
+"author": "Liang Ding",
+"aid": "~Liang_Ding3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "Encoding High Dimensional Local Features by Sparse Coding Based Fisher Vectors",
+"person": "lingqiao liu",
+"author": "Lingqiao Liu",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
+"person": "linhao luo",
+"author": "LINHAO LUO",
+"aid": "~LINHAO_LUO1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Dual Focal Loss for Calibration",
+"person": "linwei tao",
+"author": "Linwei Tao",
+"aid": "~Linwei_Tao2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "A Benchmark Study on Calibration",
+"person": "linwei tao",
+"author": "Linwei Tao",
+"aid": "~Linwei_Tao2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "On Integrated Clustering and Outlier Detection",
+"person": "lionel ott",
+"author": "Lionel Ott",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Neural-Logic Human-Object Interaction Detection",
+"person": "liulei li",
+"author": "Liulei Li",
+"aid": "~Liulei_Li1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Human-Object Interaction Detection Collaborated with Large Relation-driven Diffusion Models",
+"person": "liulei li",
+"author": "Liulei Li",
+"aid": "~Liulei_Li1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "All Points Matter: Entropy-Regularized Distribution Alignment for Weakly-supervised 3D Segmentation",
+"person": "liyao tang",
+"author": "Liyao Tang",
+"aid": "~Liyao_Tang1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "On Geometry-Enhanced Parameter-Efficient Fine-Tuning for 3D Scene Segmentation",
+"person": "liyao tang",
+"author": "Liyao Tang",
+"aid": "~Liyao_Tang1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1998,
+"title": "Direct Optimization of Margins Improves Generalization in Combined Classifiers",
+"person": "llew mason",
+"author": "Llew Mason",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1999,
+"title": "Boosting Algorithms as Gradient Descent",
+"person": "llew mason",
+"author": "Llew Mason",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Vector Quantized Wasserstein Auto-Encoder",
+"person": "long tung vuong",
+"author": "Long Tung Vuong",
+"aid": "~Long_Tung_Vuong1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "BORE: Bayesian Optimization by Density-Ratio Estimation",
+"person": "louis c tiao",
+"author": "Louis C Tiao",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Learning to Propagate for Graph Meta-Learning",
+"person": "lu liu",
+"author": "LU LIU",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2013,
+"title": "Non-Linear Stationary Subspace Analysis with Application to Video Classification",
+"person": "mahsa baktashmotlagh",
+"author": "Mahsa Baktashmotlagh",
+"aid": "",
+"institutions": [
+"NICTA",
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Multi-objective Bayesian optimisation with preferences over objectives",
+"person": "majid abdolshah",
+"author": "Majid Abdolshah",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "A New Representation of Successor Features for Transfer across Dissimilar Environments",
+"person": "majid abdolshah",
+"author": "Majid Abdolshah",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Revisiting Deep Audio-Text Retrieval Through the Lens of Transportation",
+"person": "manh luong",
+"author": "Manh Luong",
+"aid": "~Manh_Luong3",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Unbiased Sliced Wasserstein Kernels for High-Quality Audio Captioning",
+"person": "manh luong",
+"author": "Manh Luong",
+"aid": "~Manh_Luong3",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2010,
+"title": "Constructing States for Reinforcement Learning",
+"person": "maqsood mahmud",
+"author": "Maqsood Mahmud",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Secure Quantized Training for Deep Learning",
+"person": "marcel keller",
+"author": "Marcel Keller",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2007,
+"title": "Temporal Difference Updating without a Learning Rate",
+"person": "marcus hutter",
+"author": "Marcus Hutter",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2009,
+"title": "Discrete MDL Predicts in Total Variation",
+"person": "marcus hutter",
+"author": "Marcus Hutter",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2009,
+"title": "Surrogate regret bounds for proper losses",
+"person": "mark d reid",
+"author": "Mark D. Reid",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2010,
+"title": "Synergies in learning words and their referents",
+"person": "mark johnson",
+"author": "Mark Johnson",
+"aid": "",
+"institutions": [
+"Macquarie University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "RanPAC: Random Projections and Pre-trained Models for Continual Learning",
+"person": "mark mcdonnell",
+"author": "Mark McDonnell",
+"aid": "~Mark_McDonnell1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "On Enforcing Better Conditioned Meta-Learning for Rapid Few-Shot Adaptation",
+"person": "markus hiller",
+"author": "Markus Hiller",
+"aid": "~Markus_Hiller1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Rethinking Generalization in Few-Shot Classification",
+"person": "markus hiller",
+"author": "Markus Hiller",
+"aid": "~Markus_Hiller1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Perceiving Longer Sequences With Bi-Directional Cross-Attention Transformers",
+"person": "markus hiller",
+"author": "Markus Hiller",
+"aid": "~Markus_Hiller1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1997,
+"title": "Comparison of Human and Machine Word Recognition",
+"person": "markus schenkel",
+"author": "Markus Schenkel",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1995,
+"title": "A Novel Channel Selection System in Cochlear Implants Using Artificial Neural Network",
+"person": "marwan a jabri",
+"author": "Marwan A. Jabri",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Pre-training with Random Orthogonal Projection Image Modeling",
+"person": "maryam haghighat",
+"author": "Maryam Haghighat",
+"aid": "~Maryam_Haghighat1",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Graph–Smoothed Bayesian Black-Box Shift Estimator and Its Information Geometry",
+"person": "masanari kimura",
+"author": "Masanari Kimura",
+"aid": "~Masanari_Kimura2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Maximum Average Randomly Sampled: A Scale Free and Non-parametric Algorithm for Stochastic Bandits",
+"person": "masoud moravej khorasani",
+"author": "Masoud Moravej Khorasani",
+"aid": "~Masoud_Moravej_Khorasani1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "DNA: Proximal Policy Optimization with a Dual Network Architecture",
+"person": "matthew aitchison",
+"author": "Matthew Aitchison",
+"aid": "~Matthew_Aitchison1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Atari-5: Distilling the Arcade Learning Environment down to Five Games",
+"person": "matthew aitchison",
+"author": "Matthew Aitchison",
+"aid": "~Matthew_Aitchison1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Continuously Tempered PDMP samplers",
+"person": "matthew sutton",
+"author": "Matthew Sutton",
+"aid": "~Matthew_Sutton1",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Joint Dimensionality Reduction and Metric Learning: A Geometric Take",
+"person": "mehrtash harandi",
+"author": "Mehrtash Harandi",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Normal-GS: 3D Gaussian Splatting with Normal-Involved Rendering",
+"person": "meng wei",
+"author": "Meng Wei",
+"aid": "~Meng_Wei10",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Learning Implicit Credit Assignment for Cooperative Multi-Agent Reinforcement Learning",
+"person": "meng zhou",
+"author": "Meng Zhou",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Quantile Bandits for Best Arms Identification",
+"person": "mengyan zhang",
+"author": "Mengyan Zhang",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Enhancing Large Language Models through Adaptive Tokenizers",
+"person": "mengyu zheng",
+"author": "Mengyu Zheng",
+"aid": "~Mengyu_Zheng1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Differentiable Neural Architecture Search in Equivalent Space with Exploration Enhancement",
+"person": "miao zhang",
+"author": "Miao Zhang",
+"aid": "",
+"institutions": [
+"Monash University",
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "iDARTS: Differentiable Architecture Search with Stochastic Implicit Gradients",
+"person": "miao zhang",
+"author": "Miao Zhang",
+"aid": "",
+"institutions": [
+"Monash University",
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Adapting to Reward Progressivity via Spectral Reinforcement Learning",
+"person": "michael dann",
+"author": "Michael Dann",
+"aid": "~Michael_Dann1",
+"institutions": [
+"RMIT University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2003,
+"title": "Application of SVMs for Colour Classification and Collision Detection with AIBO Robots",
+"person": "michael j quinlan",
+"author": "Michael J. Quinlan",
+"aid": "",
+"institutions": [
+"University of Newcastle"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "TacticZero: Learning to Prove Theorems from Scratch with Deep Reinforcement Learning",
+"person": "minchao wu",
+"author": "Minchao Wu",
+"aid": "~Minchao_Wu1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery",
+"person": "ming hu",
+"author": "Ming Hu",
+"aid": "~Ming_Hu4",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Neural Temporal Walks: Motif-Aware Representation Learning on Continuous-Time Dynamic Graphs",
+"person": "ming jin",
+"author": "Ming Jin",
+"aid": "~Ming_Jin3",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models",
+"person": "ming jin",
+"author": "Ming Jin",
+"aid": "~Ming_Jin3",
+"institutions": [
+"Griffith University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Deep Declarative Dynamic Time Warping for End-to-End Learning of Alignment Paths",
+"person": "ming xu",
+"author": "Ming Xu",
+"aid": "~Ming_Xu5",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Revisiting Implicit Differentiation for Learning Problems in Optimal Control",
+"person": "ming xu",
+"author": "Ming Xu",
+"aid": "~Ming_Xu5",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "The Best of Both Worlds: Bridging Quality and Diversity in Data Selection with Bipartite Graph",
+"person": "minghao wu",
+"author": "Minghao Wu",
+"aid": "~Minghao_Wu1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Riemannian Pursuit for Big Matrix Recovery",
+"person": "mingkui tan",
+"author": "Mingkui Tan",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2015,
+"title": "Discovering Temporal Causal Relations from Subsampled Data",
+"person": "mingming gong",
+"author": "Mingming Gong",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2016,
+"title": "Domain Adaptation with Conditional Transferable Components",
+"person": "mingming gong",
+"author": "Mingming Gong",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Handling Long-tailed Feature Distribution in AdderNets",
+"person": "minjing dong",
+"author": "Minjing Dong",
+"aid": "~Minjing_Dong1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Towards Stable and Robust AdderNets",
+"person": "minjing dong",
+"author": "Minjing Dong",
+"aid": "~Minjing_Dong1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Random Normalization Aggregation for Adversarial Defense",
+"person": "minjing dong",
+"author": "Minjing Dong",
+"aid": "~Minjing_Dong1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Neural Network Poisson Models for Behavioural and Neural Spike Train Data",
+"person": "moein khajehnejad",
+"author": "Moein Khajehnejad",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Cross-Domain Transferability of Adversarial Perturbations",
+"person": "muhammad muzammal naseer",
+"author": "Muhammad Muzammal Naseer",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "InstanT: Semi-supervised Learning with Instance-dependent Thresholds",
+"person": "muyang li",
+"author": "Muyang Li",
+"aid": "~Muyang_Li3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Towards Realistic Model Selection for Semi-supervised Learning",
+"person": "muyang li",
+"author": "Muyang Li",
+"aid": "~Muyang_Li3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Uncertainty Estimation for Multi-view Data: The Power of Seeing the Whole Picture",
+"person": "myong chol jung",
+"author": "Myong Chol Jung",
+"aid": "~Myong_Chol_Jung1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Beyond Unimodal: Generalising Neural Processes for Multimodal Uncertainty Estimation",
+"person": "myong chol jung",
+"author": "Myong Chol Jung",
+"aid": "~Myong_Chol_Jung1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "The Polynomial Stein Discrepancy for Assessing Moment Convergence",
+"person": "narayan srinivasan",
+"author": "Narayan Srinivasan",
+"aid": "~Narayan_Srinivasan1",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Adaptive Data Analysis for Growing Data",
+"person": "neil g marchant",
+"author": "Neil G Marchant",
+"aid": "~Neil_G_Marchant1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2009,
+"title": "Information theoretic measures for clusterings comparison: is a correction for chance necessary?",
+"person": "nguyen xuan vinh",
+"author": "Nguyễn Xuân Vinh",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1991,
+"title": "Learning in Feedforward Networks with Nonsmooth Functions",
+"person": "nicholas j redding",
+"author": "Nicholas J. Redding",
+"aid": "",
+"institutions": [
+"DSTO"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2005,
+"title": "Fast Online Policy Gradient Learning with SMD Gain Vector Adaptation",
+"person": "nicol n schraudolph",
+"author": "Nicol N. Schraudolph",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2006,
+"title": "Fast Iterative Kernel PCA",
+"person": "nicol n schraudolph",
+"author": "Nicol N. Schraudolph",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2008,
+"title": "Efficient Exact Inference in Planar Ising Models",
+"person": "nicol n schraudolph",
+"author": "Nicol N. Schraudolph",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "From Stochastic Mixability to Fast Rates",
+"person": "nishant a mehta",
+"author": "Nishant A. Mehta",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "ENSUR: Equitable and Statistically Unbiased Recommendation",
+"person": "nitin bisht",
+"author": "Nitin Bisht",
+"aid": "~Nitin_Bisht1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2011,
+"title": "Generalized Lasso based Approximation of Sparse Coding for Visual Recognition",
+"person": "nobuyuki morioka",
+"author": "Nobuyuki Morioka",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2008,
+"title": "Estimating labels from label proportions",
+"person": "novi quadrianto",
+"author": "Novi Quadrianto",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2008,
+"title": "Kernelized Sorting",
+"person": "novi quadrianto",
+"author": "Novi Quadrianto",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2009,
+"title": "Convex Relaxation of Mixture Regression with Efficient Algorithms",
+"person": "novi quadrianto",
+"author": "Novi Quadrianto",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2009,
+"title": "Distribution Matching for Transduction",
+"person": "novi quadrianto",
+"author": "Novi Quadrianto",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2010,
+"title": "Multitask Learning without Label Correspondences",
+"person": "novi quadrianto",
+"author": "Novi Quadrianto",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2012,
+"title": "Assessing Blinding in Clinical Trials",
+"person": "ognjen arandjelovic",
+"author": "Ognjen Arandjelovic",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Semi-supervised Keypoint Localization",
+"person": "olga moskvyak",
+"author": "Olga Moskvyak",
+"aid": "~Olga_Moskvyak1",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Inexact Newton-type Methods for Optimisation with Nonnegativity Constraints",
+"person": "oscar smee",
+"author": "Oscar Smee",
+"aid": "~Oscar_Smee1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2017,
+"title": "Deep Subspace Clustering Networks",
+"person": "pan ji",
+"author": "Pan Ji",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Variational Inference for Graph Convolutional Networks in the Absence of Graph Data and Adversarial Settings",
+"person": "pantelis elinas",
+"author": "Pantelis Elinas",
+"aid": "",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Consistent Structural Relation Learning for Zero-Shot Segmentation",
+"person": "peike li",
+"author": "Peike Li",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Re-calibrating Feature Attributions for Model Interpretation",
+"person": "peiyu yang",
+"author": "Peiyu Yang",
+"aid": "~Peiyu_Yang1",
+"institutions": [
+"University of Western Australia"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Partially-Supervised Image Captioning",
+"person": "peter anderson",
+"author": "Peter Anderson",
+"aid": "",
+"institutions": [
+"Macquarie University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1998,
+"title": "Almost Linear VC Dimension Bounds for Piecewise Polynomial Networks",
+"person": "peter l bartlett",
+"author": "Peter L. Bartlett",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2017,
+"title": "Spectrally-normalized margin bounds for neural networks",
+"person": "peter l bartlett",
+"author": "Peter L Bartlett",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Continual Deep Learning by Functional Regularisation of Memorable Past",
+"person": "pingbo pan",
+"author": "Pingbo Pan",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "M$^4$I: Multi-modal Models Membership Inference",
+"person": "pingyi hu",
+"author": "Pingyi Hu",
+"aid": "~Pingyi_Hu1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Importance Sampling for Nonlinear Models",
+"person": "prakash palanivelu rajmohan",
+"author": "Prakash Palanivelu Rajmohan",
+"aid": "~Prakash_Palanivelu_Rajmohan1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2017,
+"title": "Process-constrained batch Bayesian optimisation",
+"person": "pratibha vellanki",
+"author": "Pratibha Vellanki",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Learning Distinct and Representative Modes for Image Captioning",
+"person": "qi chen",
+"author": "Qi Chen",
+"aid": "~Qi_Chen4",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Weak-eval-Strong: Evaluating and Eliciting Lateral Thinking of LLMs with Situation Puzzles",
+"person": "qi chen",
+"author": "Qi Chen",
+"aid": "~Qi_Chen4",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation",
+"person": "qiming zhang",
+"author": "Qiming ZHANG",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "$\\mathscr{N}$-WL: A New Hierarchy of Expressivity for Graph Neural Networks",
+"person": "qing wang",
+"author": "Qing Wang",
+"aid": "~Qing_Wang14",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "OnlineTAS: An Online Baseline for Temporal Action Segmentation",
+"person": "qing zhong",
+"author": "Qing Zhong",
+"aid": "~Qing_Zhong1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Towards Optimal Feature-Shaping Methods for Out-of-Distribution Detection",
+"person": "qinyu zhao",
+"author": "Qinyu Zhao",
+"aid": "~Qinyu_Zhao1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Can We Predict Performance of Large Models across Vision-Language Tasks?",
+"person": "qinyu zhao",
+"author": "Qinyu Zhao",
+"aid": "~Qinyu_Zhao1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Humanly Certifying Superhuman Classifiers",
+"person": "qiongkai xu",
+"author": "Qiongkai Xu",
+"aid": "~Qiongkai_Xu1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Identifying Causal Direction via Variational Bayesian Compression",
+"person": "quang duy tran",
+"author": "Quang-Duy Tran",
+"aid": "~Quang-Duy_Tran1",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Active Set Ordering",
+"person": "quoc phong nguyen",
+"author": "Quoc Phong Nguyen",
+"aid": "~Quoc_Phong_Nguyen2",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICML",
+"year": 2005,
+"title": "Heteroscedastic Gaussian process regression",
+"person": "quoc v le",
+"author": "Quoc Viet Le",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2006,
+"title": "Simpler knowledge-based support vector machines",
+"person": "quoc v le",
+"author": "Quoc Viet Le",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "BRUSLEATTACK: A QUERY-EFFICIENT SCORE- BASED BLACK-BOX SPARSE ADVERSARIAL ATTACK",
+"person": "quoc viet vo",
+"author": "Quoc Viet Vo",
+"aid": "~Quoc_Viet_Vo1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Batch Bayesian optimisation via density-ratio estimation with guarantees",
+"person": "rafael oliveira",
+"author": "Rafael Oliveira",
+"aid": "~Rafael_Oliveira1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Bayesian Adaptive Calibration and Optimal Design",
+"person": "rafael oliveira",
+"author": "Rafael Oliveira",
+"aid": "~Rafael_Oliveira1",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Thompson Sampling in Function Spaces via Neural Operators",
+"person": "rafael oliveira",
+"author": "Rafael Oliveira",
+"aid": "~Rafael_Oliveira1",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2016,
+"title": "Spatio-Temporal Hilbert Maps for Continuous Occupancy Representation in Dynamic Environments",
+"person": "ransalu senanayake",
+"author": "Ransalu Senanayake",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2003,
+"title": "A Similarity-Based Learning Approach for Adaptive Negotiations",
+"person": "raymond y k lau",
+"author": "Raymond Y.K. Lau",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1993,
+"title": "WATTLE: A Trainable Gain Analogue VLSI Neural Network",
+"person": "richard coggins",
+"author": "Richard Coggins",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1994,
+"title": "ICEG Morphology Classification using an Analogue VLSI Neural Network",
+"person": "richard coggins",
+"author": "Richard Coggins",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2015,
+"title": "Rademacher Observations, Private Data, and Boosting",
+"person": "richard nock",
+"author": "Richard Nock",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2016,
+"title": "k-variates++: more pluses in the k-means++",
+"person": "richard nock",
+"author": "Richard Nock",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2016,
+"title": "A scaled Bregman theorem with applications",
+"person": "richard nock",
+"author": "Richard Nock",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2016,
+"title": "On Regularizing Rademacher Observation Losses",
+"person": "richard nock",
+"author": "Richard Nock",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2017,
+"title": "f-GANs in an Information Geometric Nutshell",
+"person": "richard nock",
+"author": "Richard Nock",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Lossless or Quantized Boosting with Integer Arithmetic",
+"person": "richard nock",
+"author": "Richard Nock",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Supervised learning: no loss no cry",
+"person": "richard nock",
+"author": "Richard Nock",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "DINGO: Distributed Newton-Type Method for Gradient-Norm Optimization",
+"person": "rixon crane",
+"author": "Rixon Crane",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "DINO: Distributed Newton-Type Optimization Method",
+"person": "rixon crane",
+"author": "Rixon Crane",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1991,
+"title": "Splines, Rational Functions and Neural Networks",
+"person": "robert c williamson",
+"author": "Robert C. Williamson",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Spectral Subsampling MCMC for Stationary Time Series",
+"person": "robert salomone",
+"author": "Robert Salomone",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Fairness risk measures",
+"person": "robert williamson",
+"author": "Robert Williamson",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "DeepSimHO: Stable Pose Estimation for Hand-Object Interaction via Physics Simulation",
+"person": "rong wang",
+"author": "Rong Wang",
+"aid": "~Rong_Wang3",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "McDiarmid-Type Inequalities for Graph-Dependent Variables and Stability Bounds",
+"person": "rui ray zhang",
+"author": "Rui (Ray) Zhang",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Quantile Propagation for Wasserstein-Approximate Gaussian Processes",
+"person": "rui zhang",
+"author": "Rui Zhang",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Direct Parameterization of Lipschitz-Bounded Deep Networks",
+"person": "ruigang wang",
+"author": "Ruigang Wang",
+"aid": "~Ruigang_Wang2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Monotone, Bi-Lipschitz, and Polyak-Łojasiewicz Networks",
+"person": "ruigang wang",
+"author": "Ruigang Wang",
+"aid": "~Ruigang_Wang2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Diversity-enhancing Generative Network for Few-shot Hypothesis Adaptation",
+"person": "ruijiang dong",
+"author": "Ruijiang Dong",
+"aid": "~Ruijiang_Dong1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "LAM3D: Large Image-Point Clouds Alignment Model for 3D Reconstruction from Single Image",
+"person": "ruikai cui",
+"author": "Ruikai Cui",
+"aid": "~Ruikai_Cui1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Model Inversion with Layer-Specific Modeling and Alignment for Data-Free Continual Learning",
+"person": "ruilin tong",
+"author": "Ruilin Tong",
+"aid": "~Ruilin_Tong1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Eliminating Catastrophic Overfitting Via Abnormal Adversarial Examples Regularization",
+"person": "runqi lin",
+"author": "Runqi Lin",
+"aid": "~Runqi_Lin1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "On the Over-Memorization During Natural, Robust and Catastrophic Overfitting",
+"person": "runqi lin",
+"author": "Runqi Lin",
+"aid": "~Runqi_Lin1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Layer-Aware Analysis of Catastrophic Overfitting: Revealing the Pseudo-Robust Shortcut Dependency",
+"person": "runqi lin",
+"author": "Runqi Lin",
+"aid": "~Runqi_Lin1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "A Lens into Interpretable Transformer Mistakes via Semantic Dependency",
+"person": "ruo jing dong",
+"author": "Ruo-Jing Dong",
+"aid": "~Ruo-Jing_Dong1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2018,
+"title": "Invariance of Weight Distributions in Rectified MLPs",
+"person": "russell tsuchida",
+"author": "Russell Tsuchida",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "Declarative nets that are equilibrium models",
+"person": "russell tsuchida",
+"author": "Russell Tsuchida",
+"aid": "~Russell_Tsuchida1",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Squared Neural Families: A New Class of Tractable Density Models",
+"person": "russell tsuchida",
+"author": "Russell Tsuchida",
+"aid": "~Russell_Tsuchida1",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Squared families are useful conjugate priors",
+"person": "russell tsuchida",
+"author": "Russell Tsuchida",
+"aid": "~Russell_Tsuchida1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "R$^2$-Gaussian: Rectifying Radiative Gaussian Splatting for Tomographic Reconstruction",
+"person": "ruyi zha",
+"author": "Ruyi Zha",
+"aid": "~Ruyi_Zha1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "The Contextual Lasso: Sparse Linear Models via Deep Neural Networks",
+"person": "ryan thompson",
+"author": "Ryan Thompson",
+"aid": "~Ryan_Thompson1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "ProDAG: Projected Variational Inference for Directed Acyclic Graphs",
+"person": "ryan thompson",
+"author": "Ryan Thompson",
+"aid": "~Ryan_Thompson1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2004,
+"title": "Binet-Cauchy Kernels",
+"person": "s v n vishwanathan",
+"author": "S.V.N. Vishwanathan",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2006,
+"title": "Accelerated training of conditional random fields with stochastic gradient methods",
+"person": "s v n vishwanathan",
+"author": "S. V. N. Vishwanathan",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2006,
+"title": "Fast Computation of Graph Kernels",
+"person": "s v n vishwanathan",
+"author": "S.V.N. Vishwanathan",
+"aid": "",
+"institutions": [
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "SHARP-Distill: A 68× Faster Recommender System with Hypergraph Neural Networks and Language Models",
+"person": "saman forouzandeh",
+"author": "Saman Forouzandeh",
+"aid": "~Saman_Forouzandeh1",
+"institutions": [
+"RMIT University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Conditional Generative Modeling via Learning the Latent Space",
+"person": "sameera ramasinghe",
+"author": "Sameera Ramasinghe",
+"aid": "~Sameera_Ramasinghe1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Rethinking conditional GAN training: An approach using geometrically structured latent manifolds",
+"person": "sameera ramasinghe",
+"author": "Sameera Ramasinghe",
+"aid": "~Sameera_Ramasinghe1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "A Direct Approximation of AIXI Using Logical State Abstractions",
+"person": "samuel yang zhao",
+"author": "Samuel Yang-Zhao",
+"aid": "~Samuel_Yang-Zhao1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "TFS-NeRF: Template-Free NeRF for Semantic 3D Reconstruction of Dynamic Scene",
+"person": "sandika biswas",
+"author": "Sandika Biswas",
+"aid": "~Sandika_Biswas2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "High Dimensional Bayesian Optimization with Elastic Gaussian Process",
+"person": "santu rana",
+"author": "Santu Rana",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "NPCL: Neural Processes for Uncertainty-Aware Continual Learning",
+"person": "saurav jha",
+"author": "Saurav Jha",
+"aid": "~Saurav_Jha1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "3D-Prover: Diversity Driven Theorem Proving With Determinantal Point Processes",
+"person": "sean lamont",
+"author": "Sean Lamont",
+"aid": "~Sean_Lamont1",
+"institutions": [
+"Australian National University",
+"DSTO"
+]
+},
+{
+"conf": "ICML",
+"year": 2015,
+"title": "How Can Deep Rectifier Networks Achieve Linear Separability and Preserve Distances?",
+"person": "senjian an",
+"author": "Senjian An",
+"aid": "",
+"institutions": [
+"University of Western Australia"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Primitive Vision: Improving Diagram Understanding in MLLMs",
+"person": "shan zhang",
+"author": "Shan Zhang",
+"aid": "~Shan_Zhang1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Domain Generalization via Entropy Regularization",
+"person": "shanshan zhao",
+"author": "Shanshan Zhao",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Label-Agnostic Forgetting: A Supervision-Free Unlearning in Deep Models",
+"person": "shaofei shen",
+"author": "Shaofei Shen",
+"aid": "~Shaofei_Shen1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Contrastive Graph Poisson Networks: Semi-Supervised Learning with Extremely Limited Labels",
+"person": "sheng wan",
+"author": "Sheng Wan",
+"aid": "~Sheng_Wan1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Personalized Adapter for Large Meteorology Model on Devices: Towards Weather Foundation Models",
+"person": "shengchao chen",
+"author": "Shengchao Chen",
+"aid": "~Shengchao_Chen1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Fortifying Time Series: DTW-Certified Robust Anomaly Detection",
+"person": "shijie liu",
+"author": "Shijie Liu",
+"aid": "~Shijie_Liu4",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Optimal visual search based on a model of target detectability in natural images",
+"person": "shima rashidi",
+"author": "Shima Rashidi",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Algorithmic Assurance: An Active Approach to Algorithmic Testing using Bayesian Optimisation",
+"person": "shivapratap gopakumar",
+"author": "Shivapratap Gopakumar",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Offline Behavior Distillation",
+"person": "shiye lei",
+"author": "Shiye Lei",
+"aid": "~Shiye_Lei1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Local Vertex Colouring Graph Neural Networks",
+"person": "shouheng li",
+"author": "Shouheng Li",
+"aid": "~Shouheng_Li1",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Bayes beats Cross Validation: Efficient and Accurate Ridge Regression via Expectation Maximization",
+"person": "shu tew",
+"author": "Shu Tew",
+"aid": "~Shu_Tew1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Test-Time Adaptation with CLIP Reward for Zero-Shot Generalization in Vision-Language Models",
+"person": "shuai zhao",
+"author": "Shuai Zhao",
+"aid": "~Shuai_Zhao1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "CO-PILOT: COllaborative Planning and reInforcement Learning On sub-Task curriculum",
+"person": "shuang ao",
+"author": "Shuang Ao",
+"aid": "~Shuang_Ao3",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Free Lunch for Few-shot Learning: Distribution Calibration",
+"person": "shuo yang",
+"author": "Shuo Yang",
+"aid": "~Shuo_Yang5",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "Objects in Semantic Topology",
+"person": "shuo yang",
+"author": "Shuo Yang",
+"aid": "~Shuo_Yang5",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Dataset Pruning: Reducing Training Data by Examining Generalization Influence",
+"person": "shuo yang",
+"author": "Shuo Yang",
+"aid": "~Shuo_Yang5",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "FishNet: A Versatile Backbone for Image, Region, and Pixel Level Prediction",
+"person": "shuyang sun",
+"author": "Shuyang Sun",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Exploring the cloud of feature interaction scores in a Rashomon set",
+"person": "sichao li",
+"author": "Sichao Li",
+"aid": "~Sichao_Li1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Standardized Mutual Information for Clustering Comparisons: One Step Further in Adjustment for Chance",
+"person": "simone romano",
+"author": "Simone Romano",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Addressing Mark Imbalance in Integration-free Marked Temporal Point Processes",
+"person": "sishun liu",
+"author": "Sishun Liu",
+"aid": "~Sishun_Liu1",
+"institutions": [
+"RMIT University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "UPDeT: Universal Multi-agent RL via Policy Decoupling with Transformers",
+"person": "siyi hu",
+"author": "Siyi Hu",
+"aid": "~Siyi_Hu1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Policy Diagnosis via Measuring Role Diversity in Cooperative Multi-agent RL",
+"person": "siyi hu",
+"author": "Siyi Hu",
+"aid": "",
+"institutions": [
+"Monash University",
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching",
+"person": "siyu xu",
+"author": "Siyu Xu",
+"aid": "~Siyu_Xu1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents",
+"person": "siyu zhou",
+"author": "Siyu Zhou",
+"aid": "~Siyu_Zhou2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Class2Simi: A Noise Reduction Perspective on Learning with Noisy Labels",
+"person": "songhua wu",
+"author": "Songhua Wu",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Coherent Probabilistic Forecasts for Hierarchical Time Series",
+"person": "souhaib ben taieb",
+"author": "Souhaib Ben Taieb",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Diversifying Parallel Ergodic Search: A Signature Kernel Evolution Strategy",
+"person": "sreevardhan sirigiri",
+"author": "Sreevardhan Sirigiri",
+"aid": "~Sreevardhan_Sirigiri1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Width-based Lookaheads with Learnt Base Policies and Heuristics Over the Atari-2600 Benchmark",
+"person": "stefan o toole",
+"author": "Stefan O'Toole",
+"aid": "~Stefan_O'Toole1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Learning non-equilibrium diffusions with Schrödinger bridges: from exactly solvable to simulation-free",
+"person": "stephen y zhang",
+"author": "Stephen Y. Zhang",
+"aid": "~Stephen_Y._Zhang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 1995,
+"title": "The Gamma MLP for Speech Phoneme Recognition",
+"person": "steve lawrence",
+"author": "Steve Lawrence",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2013,
+"title": "Factorial Multi-Task Learning : A Bayesian Nonparametric Approach",
+"person": "sunil gupta",
+"author": "Sunil Gupta",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Early Stopping Against Label Noise Without Validation Data",
+"person": "suqin yuan",
+"author": "Suqin Yuan",
+"aid": "~Suqin_Yuan1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Enhancing Sample Selection Against Label Noise by Cutting Mislabeled Easy Examples",
+"person": "suqin yuan",
+"author": "Suqin Yuan",
+"aid": "~Suqin_Yuan1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Slack-Free Spiking Neural Network Formulation for Hypergraph Minimum Vertex Cover",
+"person": "tam ngoc bang nguyen",
+"author": "Tam Ngoc-Bang Nguyen",
+"aid": "~Tam_Ngoc-Bang_Nguyen1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2013,
+"title": "Algorithms for Direct 0–1 Loss Optimization in Binary Classification",
+"person": "tan nguyen",
+"author": "Tan Nguyen",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Masked Distillation with Receptive Tokens",
+"person": "tao huang",
+"author": "Tao Huang",
+"aid": "~Tao_Huang5",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Knowledge Diffusion for Distillation",
+"person": "tao huang",
+"author": "Tao Huang",
+"aid": "~Tao_Huang5",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "LexMAE: Lexicon-Bottlenecked Pretraining for Large-Scale Retrieval",
+"person": "tao shen",
+"author": "Tao Shen",
+"aid": "~Tao_Shen1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2007,
+"title": "Stable Dual Dynamic Programming",
+"person": "tao wang",
+"author": "Tao Wang",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2009,
+"title": "The Ordered Residual Kernel for Robust Motion Subspace Clustering",
+"person": "tat jun chin",
+"author": "Tat-jun Chin",
+"aid": "",
+"institutions": [
+"University of Adelaide",
+"University of South Australia"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Sparse Gaussian Processes: Structured Approximations and Power-EP Revisited",
+"person": "thang d bui",
+"author": "Thang D Bui",
+"aid": "~Thang_D_Bui1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "DeepCoDA: personalized interpretability for compositional health data",
+"person": "thomas quinn",
+"author": "Thomas Quinn",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Bayesian Nonparametric Multilevel Clustering with Group-Level Contexts",
+"person": "tien vu nguyen",
+"author": "Tien Vu Nguyen",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Learn, Imagine and Create: Text-to-Image Generation from Prior Knowledge",
+"person": "tingting qiao",
+"author": "Tingting Qiao",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2017,
+"title": "A Bayesian Data Augmentation Approach for Learning Deep Models",
+"person": "toan tran",
+"author": "Toan Tran",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Bayesian Generative Active Deep Learning",
+"person": "toan tran",
+"author": "Toan Tran",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Optimizing Sequential Experimental Design with Deep Reinforcement Learning",
+"person": "tom blau",
+"author": "Tom Blau",
+"aid": "",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "ICML",
+"year": 2008,
+"title": "Spectral clustering with inconsistent advice",
+"person": "tom coleman",
+"author": "Tom Coleman",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Neural Collaborative Subspace Clustering",
+"person": "tong zhang",
+"author": "Tong Zhang",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Algorithmic Stability and Hypothesis Complexity",
+"person": "tongliang liu",
+"author": "Tongliang Liu",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2013,
+"title": "The Sample-Complexity of General Reinforcement Learning",
+"person": "tor lattimore",
+"author": "Tor Lattimore",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2008,
+"title": "Hierarchical Semi-Markov Conditional Random Fields for Recursive Sequential Data",
+"person": "tran t truyen",
+"author": "Tran T. Truyen",
+"aid": "",
+"institutions": [
+"Curtin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Gamma-Poisson Dynamic Matrix Factorization Embedded with Metadata Influence",
+"person": "trong dinh thac do",
+"author": "Trong Dinh Thac Do",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2016,
+"title": "Dual Space Gradient Descent for Online Learning",
+"person": "trung le",
+"author": "Trung Le",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "LAMDA: Label Matching Deep Domain Adaptation",
+"person": "trung le",
+"author": "Trung Le",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Fast Allocation of Gaussian Process Experts",
+"person": "trung nguyen",
+"author": "Trung Nguyen",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2011,
+"title": "Simultaneous Sampling and Multi-Structure Fitting with Adaptive Reversible Jump MCMC",
+"person": "trung t pham",
+"author": "Trung T. Pham",
+"aid": "",
+"institutions": [
+"University of Adelaide",
+"University of South Australia"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "Automated Variational Inference for Gaussian Process Models",
+"person": "trung v nguyen",
+"author": "Trung V. Nguyen",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2013,
+"title": "Thurstonian Boltzmann Machines: Learning from Multiple Inequalities",
+"person": "truyen tran",
+"author": "Truyen Tran",
+"aid": "",
+"institutions": [
+"Deakin University",
+"Curtin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2017,
+"title": "Dual Discriminator Generative Adversarial Nets",
+"person": "tu nguyen",
+"author": "Tu Nguyen",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "PromptIR: Prompting for All-in-One Image Restoration",
+"person": "vaishnav potlapalli",
+"author": "Vaishnav Potlapalli",
+"aid": "~Vaishnav_Potlapalli2",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Flat Seeking Bayesian Neural Networks",
+"person": "van anh nguyen",
+"author": "Van-Anh Nguyen",
+"aid": "~Van-Anh_Nguyen1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Optimal Transport Model Distributional Robustness",
+"person": "van anh nguyen",
+"author": "Van-Anh Nguyen",
+"aid": "~Van-Anh_Nguyen1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Geometry-Aware Collaborative Multi-Solutions Optimizer for Model Fine-Tuning with Parameter Efficiency",
+"person": "van anh nguyen",
+"author": "Van-Anh Nguyen",
+"aid": "~Van-Anh_Nguyen1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "OTLDA: A Geometry-aware Optimal Transport Approach for Topic Modeling",
+"person": "viet huynh",
+"author": "Viet Huynh",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "QUERY EFFICIENT DECISION BASED SPARSE ATTACKS AGAINST BLACK-BOX DEEP LEARNING MODELS",
+"person": "viet vo",
+"author": "Viet Vo",
+"aid": "~Viet_Vo1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Zero-Shot Performance Prediction for Probabilistic Scaling Laws",
+"person": "viktoria schram",
+"author": "Viktoria Schram",
+"aid": "~Viktoria_Schram1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2011,
+"title": "Unsupervised dimensionality reduction via gradient-based matrix factorization with two adaptive learning rates",
+"person": "vladimir nikulin",
+"author": "Vladimir Nikulin",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Optimal Transport Kernels for Sequential and Parallel Neural Architecture Search",
+"person": "vu nguyen",
+"author": "Vu Nguyen",
+"aid": "",
+"institutions": [
+"Amazon (Adelaide)"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "An Additive Instance-Wise Approach to Multi-class Model Interpretation",
+"person": "vy vo",
+"author": "Vy Vo",
+"aid": "~Vy_Vo2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Optimal Transport for Structure Learning Under Missing Data",
+"person": "vy vo",
+"author": "Vy Vo",
+"aid": "~Vy_Vo2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Parameter Estimation in DAGs from Incomplete Data via Optimal Transport",
+"person": "vy vo",
+"author": "Vy Vo",
+"aid": "~Vy_Vo2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "DFNets: Spectral CNNs for Graphs with Feedback-Looped Filters",
+"person": "w o k asiri suranga wijesinghe",
+"author": "W. O. K. Asiri Suranga Wijesinghe",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Bayesian Ego-graph inference for Networked Multi-Agent Reinforcement Learning",
+"person": "wei duan",
+"author": "Wei Duan",
+"aid": "~Wei_Duan2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Generalized Category Discovery under Domain Shift: A Frequency Domain Perspective",
+"person": "wei feng",
+"author": "Wei Feng",
+"aid": "~Wei_Feng5",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Towards Unsupervised Training of Matching-based Graph Edit Distance Solver via Preference-aware GAN",
+"person": "wei huang",
+"author": "Wei Huang",
+"aid": "~Wei_Huang45",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Contact-aware Human Motion Forecasting",
+"person": "wei mao",
+"author": "Wei Mao",
+"aid": "~Wei_Mao1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Neural SDF Flow for 3D Reconstruction of Dynamic Scenes",
+"person": "wei mao",
+"author": "Wei Mao",
+"aid": "~Wei_Mao1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Diversity Enhanced Active Learning with Strictly Proper Scoring Rules",
+"person": "wei tan",
+"author": "Wei Tan",
+"aid": "~Wei_Tan2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "De novo Protein Design Using Geometric Vector Field Networks",
+"person": "weian mao",
+"author": "Weian Mao",
+"aid": "~Weian_Mao2",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "What Does Rotation Prediction Tell Us about Classifier Accuracy under Varying Testing Environments?",
+"person": "weijian deng",
+"author": "Weijian Deng",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "On the Strong Correlation Between Model Invariance and Generalization",
+"person": "weijian deng",
+"author": "Weijian Deng",
+"aid": "~Weijian_Deng1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Confidence and Dispersity Speak: Characterizing Prediction Matrix for Unsupervised Accuracy Estimation",
+"person": "weijian deng",
+"author": "Weijian Deng",
+"aid": "~Weijian_Deng1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "A Closer Look at the Robustness of Contrastive Language-Image Pre-Training (CLIP)",
+"person": "weijie tu",
+"author": "Weijie Tu",
+"aid": "~Weijie_Tu1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "An Empirical Study Into What Matters for Calibrating Vision-Language Models",
+"person": "weijie tu",
+"author": "Weijie Tu",
+"aid": "~Weijie_Tu1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Ranked from Within: Ranking Large Multimodal Models Without Labels",
+"person": "weijie tu",
+"author": "Weijie Tu",
+"aid": "~Weijie_Tu1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Learning Efficient and Robust Ordinary Differential Equations via Invertible Neural Networks",
+"person": "weiming zhi",
+"author": "Weiming Zhi",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2015,
+"title": "On the Optimality of Classifier Chain for Multi-label Classification",
+"person": "weiwei liu",
+"author": "Weiwei Liu",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2017,
+"title": "Sparse Embedded $k$-Means Clustering",
+"person": "weiwei liu",
+"author": "Weiwei Liu",
+"aid": "",
+"institutions": [
+"University of Technology Sydney",
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation",
+"person": "wenbo zhang",
+"author": "Wenbo Zhang",
+"aid": "~Wenbo_Zhang9",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Visual Recognition with Deep Nearest Centroids",
+"person": "wenguan wang",
+"author": "Wenguan Wang",
+"aid": "~Wenguan_Wang4",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "TransHP: Image Classification with Hierarchical Prompting",
+"person": "wenhao wang",
+"author": "Wenhao Wang",
+"aid": "~Wenhao_Wang2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Image Copy Detection for Diffusion Models",
+"person": "wenhao wang",
+"author": "Wenhao Wang",
+"aid": "~Wenhao_Wang2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Origin Identification for Text-Guided Image-to-Image Diffusion Models",
+"person": "wenhao wang",
+"author": "Wenhao Wang",
+"aid": "~Wenhao_Wang2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Optimal Kernel Choice for Score Function-based Causal Discovery",
+"person": "wenjie wang",
+"author": "Wenjie Wang",
+"aid": "~Wenjie_Wang3",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Practical Kernel Selection for Kernel-based Conditional Independence Test",
+"person": "wenjie wang",
+"author": "Wenjie Wang",
+"aid": "~Wenjie_Wang3",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "MissScore: High-Order Score Estimation in the Presence of Missing Data",
+"person": "wenqin liu",
+"author": "Wenqin Liu",
+"aid": "~Wenqin_Liu1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "Omni-Scale CNNs: a simple and effective kernel size configuration for time series classification",
+"person": "wensi tang",
+"author": "Wensi Tang",
+"aid": "~Wensi_Tang1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2018,
+"title": "Stein Points",
+"person": "wilson ye chen",
+"author": "Wilson Ye Chen",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2013,
+"title": "The Pareto Regret Frontier",
+"person": "wouter m koolen",
+"author": "Wouter M. Koolen",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "Efficient Minimax Strategies for Square Loss Games",
+"person": "wouter m koolen",
+"author": "Wouter M. Koolen",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "Learning the Learning Rate for Prediction with Expert Advice",
+"person": "wouter m koolen",
+"author": "Wouter M. Koolen",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Graph Your Own Prompt",
+"person": "xi ding",
+"author": "Xi Ding",
+"aid": "~Xi_Ding1",
+"institutions": [
+"Australian National University",
+"Griffith University"
+]
+},
+{
+"conf": "ICML",
+"year": 2013,
+"title": "Learning Hash Functions Using Column Generation",
+"person": "xi li",
+"author": "Xi Li",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2012,
+"title": "Learning as MAP Inference in Discrete Graphical Models",
+"person": "xianghang liu",
+"author": "Xianghang Liu",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2014,
+"title": "Projecting Markov Random Field Parameters for Fast Mixing",
+"person": "xianghang liu",
+"author": "Xianghang Liu",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Are Anchor Points Really Indispensable in Label-Noise Learning?",
+"person": "xiaobo xia",
+"author": "Xiaobo Xia",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Part-dependent Label Noise: Towards Instance-dependent Label Noise",
+"person": "xiaobo xia",
+"author": "Xiaobo Xia",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Robust early-learning: Hindering the memorization of noisy labels",
+"person": "xiaobo xia",
+"author": "Xiaobo Xia",
+"aid": "~Xiaobo_Xia1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "Sample Selection with Uncertainty of Losses for Learning with Noisy Labels",
+"person": "xiaobo xia",
+"author": "Xiaobo Xia",
+"aid": "~Xiaobo_Xia1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Pluralistic Image Completion with Gaussian Mixture Models",
+"person": "xiaobo xia",
+"author": "Xiaobo Xia",
+"aid": "~Xiaobo_Xia1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Moderate Coreset: A Universal Method of Data Selection for Real-world Data-efficient Deep Learning",
+"person": "xiaobo xia",
+"author": "Xiaobo Xia",
+"aid": "~Xiaobo_Xia1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Refined Coreset Selection: Towards Minimal Coreset Size under Model Performance Constraints",
+"person": "xiaobo xia",
+"author": "Xiaobo Xia",
+"aid": "~Xiaobo_Xia1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Neural Architecture Retrieval",
+"person": "xiaohuan pei",
+"author": "Xiaohuan Pei",
+"aid": "~Xiaohuan_Pei1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "KDGAN: Knowledge Distillation with Generative Adversarial Networks",
+"person": "xiaojie wang",
+"author": "Xiaojie Wang",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Doubly Robust Joint Learning for Recommendation on Data Missing Not at Random",
+"person": "xiaojie wang",
+"author": "Xiaojie Wang",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Telling Peer Direct Effects from Indirect Effects in Observational Network Data",
+"person": "xiaojing du",
+"author": "Xiaojing Du",
+"aid": "~Xiaojing_Du1",
+"institutions": [
+"University of South Australia"
+]
+},
+{
+"conf": "ICML",
+"year": 2015,
+"title": "Complex Event Detection using Semantic Saliency and Nearly-Isotonic SVM",
+"person": "xiaojun chang",
+"author": "Xiaojun Chang",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Privacy Assessment on Reconstructed Images: Are Existing Evaluation Metrics Faithful to Human Perception?",
+"person": "xiaoxiao sun",
+"author": "Xiaoxiao Sun",
+"aid": "~Xiaoxiao_Sun1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Alice Benchmarks: Connecting Real World Re-Identification with the Synthetic",
+"person": "xiaoxiao sun",
+"author": "Xiaoxiao Sun",
+"aid": "~Xiaoxiao_Sun1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "CIFAR-10-Warehouse: Broad and More Realistic Testbeds in Model Generalization Analysis",
+"person": "xiaoxiao sun",
+"author": "Xiaoxiao Sun",
+"aid": "~Xiaoxiao_Sun1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "BiMark: Unbiased Multilayer Watermarking for Large Language Models",
+"person": "xiaoyan feng",
+"author": "Xiaoyan Feng",
+"aid": "~Xiaoyan_Feng1",
+"institutions": [
+"Griffith University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "One Leaf Reveals the Season: Occlusion-Based Contrastive Learning with Semantic-Aware Views for Efficient Visual Representation",
+"person": "xiaoyu yang",
+"author": "Xiaoyu Yang",
+"aid": "~Xiaoyu_Yang2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Walking the Tightrope: Autonomous Disentangling Beneficial and Detrimental Drifts in Non-Stationary Custom-Tuning",
+"person": "xiaoyu yang",
+"author": "Xiaoyu Yang",
+"aid": "~Xiaoyu_Yang2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Understand Before You Generate: Self-Guided Training for Autoregressive Image Generation",
+"person": "xiaoyu yue",
+"author": "Xiaoyu Yue",
+"aid": "~Xiaoyu_Yue1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "GNNEvaluator: Evaluating GNN Performance On Unseen Graphs Without Labels",
+"person": "xin zheng",
+"author": "Xin Zheng",
+"aid": "~Xin_Zheng4",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Structure-free Graph Condensation: From Large-scale Graphs to Condensed Graph-free Data",
+"person": "xin zheng",
+"author": "Xin Zheng",
+"aid": "~Xin_Zheng4",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Online GNN Evaluation Under Test-time Graph Distribution Shifts",
+"person": "xin zheng",
+"author": "Xin Zheng",
+"aid": "~Xin_Zheng4",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Test-Time Graph Neural Dataset Search With Generative Projection",
+"person": "xin zheng",
+"author": "Xin Zheng",
+"aid": "~Xin_Zheng4",
+"institutions": [
+"Griffith University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Train on Pins and Test on Obstacles for Rectilinear Steiner Minimum Tree",
+"person": "xingbo du",
+"author": "Xingbo Du",
+"aid": "~Xingbo_Du1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2018,
+"title": "Dimensionality-Driven Learning with Noisy Labels",
+"person": "xingjun ma",
+"author": "Xingjun Ma",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Normalized Loss Functions for Deep Learning with Noisy Labels",
+"person": "xingjun ma",
+"author": "Xingjun Ma",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "How does Disagreement Help Generalization against Label Corruption?",
+"person": "xingrui yu",
+"author": "Xingrui Yu",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Intrinsic Reward Driven Imitation Learning via Generative Model",
+"person": "xingrui yu",
+"author": "Xingrui Yu",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2006,
+"title": "Hyperparameter Learning for Graph Based Semi-supervised Learning Algorithms",
+"person": "xinhua zhang",
+"author": "Xinhua Zhang",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2007,
+"title": "Conditional random fields for multi-agent reinforcement learning",
+"person": "xinhua zhang",
+"author": "Xinhua Zhang",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2008,
+"title": "Kernel Measures of Independence for non-iid Data",
+"person": "xinhua zhang",
+"author": "Xinhua Zhang",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2013,
+"title": "Learning with Invariance via Linear Functionals on Reproducing Kernel Hilbert Space",
+"person": "xinhua zhang",
+"author": "Xinhua Zhang",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2013,
+"title": "Polar Operators for Structured Sparse Estimation",
+"person": "xinhua zhang",
+"author": "Xinhua Zhang",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Latent Optimal Paths by Gumbel Propagation for Variational Bayesian Dynamic Programming",
+"person": "xinlei niu",
+"author": "Xinlei Niu",
+"aid": "~Xinlei_Niu1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "From News to Forecast: Integrating Event Analysis in LLM-Based Time Series Forecasting with Reflection",
+"person": "xinlei wang",
+"author": "Xinlei Wang",
+"aid": "~Xinlei_Wang3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "SOLOv2: Dynamic and Fast Instance Segmentation",
+"person": "xinlong wang",
+"author": "Xinlong Wang",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Commutative Lie Group VAE for Disentanglement Learning",
+"person": "xinqi zhu",
+"author": "Xinqi Zhu",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Towards Accurate Time Series Forecasting via Implicit Decoding",
+"person": "xinyu li",
+"author": "Xinyu Li",
+"aid": "~Xinyu_Li24",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Causal Structure Recovery with Latent Variables under Milder Distributional and Graphical Assumptions",
+"person": "xiu chuan li",
+"author": "Xiu-Chuan Li",
+"aid": "~Xiu-Chuan_Li1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2021,
+"title": "Locally Free Weight Sharing for Network Width Search",
+"person": "xiu su",
+"author": "Xiu Su",
+"aid": "~Xiu_Su1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "K-shot NAS: Learnable Weight-Sharing for NAS with K-shot Supernets",
+"person": "xiu su",
+"author": "Xiu Su",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Understanding Partial Multi-Label Learning via Mutual Information",
+"person": "xiuwen gong",
+"author": "Xiuwen Gong",
+"aid": "~Xiuwen_Gong2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Partial Label Learning via Label Influence Function",
+"person": "xiuwen gong",
+"author": "Xiuwen Gong",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Does Label Smoothing Help Deep Partial Label Learning?",
+"person": "xiuwen gong",
+"author": "Xiuwen Gong",
+"aid": "~Xiuwen_Gong2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Bridging Data Gaps in Diffusion Models with Adversarial Noise-Based Transfer Learning",
+"person": "xiyu wang",
+"author": "Xiyu Wang",
+"aid": "~Xiyu_Wang2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "CATER: Intellectual Property Protection on Text Generation APIs via Conditional Watermarks",
+"person": "xuanli he",
+"author": "Xuanli He",
+"aid": "~Xuanli_He2",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Network Pruning via Transformable Architecture Search",
+"person": "xuanyi dong",
+"author": "Xuanyi Dong",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Everybody Needs Good Neighbours: An Unsupervised Locality-based Method for Bias Mitigation",
+"person": "xudong han",
+"author": "Xudong Han",
+"aid": "~Xudong_Han2",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "How Framelets Enhance Graph Neural Networks",
+"person": "xuebin zheng",
+"author": "Xuebin Zheng",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Provably End-to-end Label-noise Learning without Anchor Points",
+"person": "xuefeng li",
+"author": "Xuefeng Li",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Hierarchical Neural Architecture Search for Deep Stereo Matching",
+"person": "xuelian cheng",
+"author": "Xuelian Cheng",
+"aid": "",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Cognitive Mirrors: Exploring the Diverse Functional Roles of Attention Heads in LLM Reasoning",
+"person": "xueqi ma",
+"author": "Xueqi Ma",
+"aid": "~Xueqi_Ma1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Neural Scene Flow Prior",
+"person": "xueqian li",
+"author": "Xueqian Li",
+"aid": "~Xueqian_Li1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Rényi Neural Processes",
+"person": "xuesong wang",
+"author": "Xuesong Wang",
+"aid": "~Xuesong_Wang5",
+"institutions": [
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Rectangular Bounding Process",
+"person": "xuhui fan",
+"author": "Xuhui Fan",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Scalable Deep Generative Relational Model with High-Order Node Dependence",
+"person": "xuhui fan",
+"author": "Xuhui Fan",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Poisson-Randomised DirBN: Large Mutation is Needed in Dirichlet Belief Networks",
+"person": "xuhui fan",
+"author": "Xuhui Fan",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Continuous-time edge modelling using non-parametric point processes",
+"person": "xuhui fan",
+"author": "Xuhui Fan",
+"aid": "~Xuhui_Fan1",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Free-Form Variational Inference for Gaussian Process State-Space Models",
+"person": "xuhui fan",
+"author": "Xuhui Fan",
+"aid": "~Xuhui_Fan1",
+"institutions": [
+"University of Newcastle"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "RePaViT: Scalable Vision Transformer Acceleration via Structural Reparameterization on Feedforward Network Layers",
+"person": "xuwei xu",
+"author": "Xuwei Xu",
+"aid": "~Xuwei_Xu1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Progressive Graph Learning for Open-Set Domain Adaptation",
+"person": "yadan luo",
+"author": "Yadan Luo",
+"aid": "",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Exploring Active 3D Object Detection from a Generalization Perspective",
+"person": "yadan luo",
+"author": "Yadan Luo",
+"aid": "~Yadan_Luo1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "SWAP-NAS: Sample-Wise Activation Patterns for Ultra-fast NAS",
+"person": "yameng peng",
+"author": "Yameng Peng",
+"aid": "~Yameng_Peng1",
+"institutions": [
+"RMIT University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "FedSpeed: Larger Local Interval, Less Communication Round, and Higher Generalization Accuracy",
+"person": "yan sun",
+"author": "Yan Sun",
+"aid": "~Yan_Sun3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Dynamic Regularized Sharpness Aware Minimization in Federated Learning: Approaching Global Consistency and Smooth Landscape",
+"person": "yan sun",
+"author": "Yan Sun",
+"aid": "~Yan_Sun3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Understanding How Consistency Works in Federated Learning via Stage-wise Relaxed Initialization",
+"person": "yan sun",
+"author": "Yan Sun",
+"aid": "~Yan_Sun3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "A-FedPD: Aligning Dual-Drift is All Federated Primal-Dual Learning Needs",
+"person": "yan sun",
+"author": "Yan Sun",
+"aid": "~Yan_Sun3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2026,
+"title": "Convergent Differential Privacy Analysis for General Federated Learning",
+"person": "yan sun",
+"author": "Yan Sun",
+"aid": "~Yan_Sun3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Trust Region Reward Optimization and Proximal Inverse Reward Optimization Algorithm",
+"person": "yang chen",
+"author": "Yang Chen",
+"aid": "~Yang_Chen12",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "MG-Net: Learn to Customize QAOA with Circuit Depth Awareness",
+"person": "yang qian",
+"author": "Yang Qian",
+"aid": "~Yang_Qian1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Bounding Box Stability against Feature Dropout Reflects Detector Generalization across Environments",
+"person": "yang yang",
+"author": "Yang Yang",
+"aid": "~Yang_Yang32",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Construction and Application of Materials Knowledge Graph in Multidisciplinary Materials Science via Large Language Model",
+"person": "yanpeng ye",
+"author": "Yanpeng Ye",
+"aid": "~Yanpeng_Ye2",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Neural Architecture Search in A Proxy Validation Loss Landscape",
+"person": "yanxi li",
+"author": "Yanxi Li",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Adapting Neural Architectures Between Domains",
+"person": "yanxi li",
+"author": "Yanxi Li",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Neural Architecture Dilation for Adversarial Robustness",
+"person": "yanxi li",
+"author": "Yanxi Li",
+"aid": "~Yanxi_Li1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2022,
+"title": "Spatial-Channel Token Distillation for Vision MLPs",
+"person": "yanxi li",
+"author": "Yanxi Li",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Adversarial Robustness through Random Weight Sampling",
+"person": "yanxiang ma",
+"author": "Yanxiang Ma",
+"aid": "~Yanxiang_Ma1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Adversarial Robustness via Deformable Convolution with Stochasticity",
+"person": "yanxiang ma",
+"author": "Yanxiang Ma",
+"aid": "~Yanxiang_Ma1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "NavBench: Probing Multimodal Large Language Models for Embodied Navigation",
+"person": "yanyuan qiao",
+"author": "Yanyuan Qiao",
+"aid": "~Yanyuan_Qiao1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "NICE: NoIse-modulated Consistency rEgularization for Data-Efficient GANs",
+"person": "yao ni",
+"author": "Yao Ni",
+"aid": "~Yao_Ni1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2013,
+"title": "Online Learning in Markov Decision Processes with Adversarially Chosen Transition Probability Distributions",
+"person": "yasin abbasi yadkori",
+"author": "Yasin Abbasi Yadkori",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Tracking Adversarial Targets",
+"person": "yasin abbasi yadkori",
+"author": "Yasin Abbasi-Yadkori",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2015,
+"title": "Large-Scale Markov Decision Problems with KL Control Cost and its Application to Crowdsourcing",
+"person": "yasin abbasi yadkori",
+"author": "Yasin Abbasi-Yadkori",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "One Practical Algorithm for Both Stochastic and Adversarial Bandits",
+"person": "yevgeny seldin",
+"author": "Yevgeny Seldin",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "ICML",
+"year": 2014,
+"title": "Prediction with Limited Advice and Multiarmed Bandits with Paid Observations",
+"person": "yevgeny seldin",
+"author": "Yevgeny Seldin",
+"aid": "",
+"institutions": [
+"Queensland University of Technology"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "CS-Isolate: Extracting Hard Confident Examples by Content and Style Isolation",
+"person": "yexiong lin",
+"author": "Yexiong Lin",
+"aid": "~Yexiong_Lin1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Learning the Latent Causal Structure for Modeling Label Noise",
+"person": "yexiong lin",
+"author": "Yexiong Lin",
+"aid": "~Yexiong_Lin1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2015,
+"title": "Metadata Dependent Mondrian Processes",
+"person": "yi wang",
+"author": "Yi Wang",
+"aid": "",
+"institutions": [
+"University of New South Wales",
+"NICTA"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "On the Value of Cross-Modal Misalignment in Multimodal Representation Learning",
+"person": "yichao cai",
+"author": "Yichao Cai",
+"aid": "~Yichao_Cai1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Language and Visual Entity Relationship Graph for Agent Navigation",
+"person": "yicong hong",
+"author": "Yicong Hong",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Conditionally-Conjugate Gaussian Process Factor Analysis for Spike Count Data via Data Augmentation",
+"person": "yididiya y nadew",
+"author": "Yididiya Y. Nadew",
+"aid": "~Yididiya_Y._Nadew1",
+"institutions": [
+"Macquarie University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "Pareto Policy Pool for Model-based Offline Reinforcement Learning",
+"person": "yijun yang",
+"author": "Yijun Yang",
+"aid": "~Yijun_Yang3",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Continual Task Allocation in Meta-Policy Network via Sparse Prompting",
+"person": "yijun yang",
+"author": "Yijun Yang",
+"aid": "~Yijun_Yang3",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2002,
+"title": "Non-Disjoint Discretization for Naive-Bayes Classifiers",
+"person": "ying yang",
+"author": "Ying Yang",
+"aid": "",
+"institutions": [
+"Deakin University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Understanding and Improving Early Stopping for Learning with Noisy Labels",
+"person": "yingbin bai",
+"author": "Yingbin Bai",
+"aid": "~Yingbin_Bai1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "RSA: Reducing Semantic Shift from Aggressive Augmentations for Self-supervised Learning",
+"person": "yingbin bai",
+"author": "Yingbin Bai",
+"aid": "~Yingbin_Bai1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Subclass-Dominant Label Noise: A Counterexample for the Success of Early Stopping",
+"person": "yingbin bai",
+"author": "Yingbin Bai",
+"aid": "~Yingbin_Bai1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "DeWave: Discrete Encoding of EEG Waves for EEG to Text Translation",
+"person": "yiqun duan",
+"author": "Yiqun Duan",
+"aid": "~Yiqun_Duan1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Towards Self-Interpretable Graph-Level Anomaly Detection",
+"person": "yixin liu",
+"author": "Yixin Liu",
+"aid": "~Yixin_Liu3",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "ARC: A Generalist Graph Anomaly Detector with In-Context Learning",
+"person": "yixin liu",
+"author": "Yixin Liu",
+"aid": "~Yixin_Liu3",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Integration-free Training for Spatio-temporal Multimodal Covariate Deep Kernel Point Processes",
+"person": "yixuan zhang",
+"author": "YIXUAN ZHANG",
+"aid": "~YIXUAN_ZHANG1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Dual-Personalizing Adapter for Federated Foundation Models",
+"person": "yiyuan yang",
+"author": "yiyuan yang",
+"aid": "~yiyuan_yang2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Rethinking and Scaling Up Graph Contrastive Learning: An Extremely Efficient Approach with Group Discrimination",
+"person": "yizhen zheng",
+"author": "YIZHEN ZHENG",
+"aid": "~YIZHEN_ZHENG1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Finding the Missing-half: Graph Complementary Learning for Homophily-prone and Heterophily-prone Graphs",
+"person": "yizhen zheng",
+"author": "YIZHEN ZHENG",
+"aid": "~YIZHEN_ZHENG1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "POMDP Planning for Object Search in Partially Unknown Environment",
+"person": "yongbo chen",
+"author": "Yongbo Chen",
+"aid": "~Yongbo_Chen1",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Deep Graph Mating",
+"person": "yongcheng jing",
+"author": "Yongcheng Jing",
+"aid": "~Yongcheng_Jing1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Video Frame Interpolation without Temporal Priors",
+"person": "youjian zhang",
+"author": "Youjian Zhang",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2016,
+"title": "Hawkes Processes with Stochastic Excitations",
+"person": "young lee",
+"author": "Young Lee",
+"aid": "",
+"institutions": [
+"NICTA",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Domain Generalization by Learning and Removing Domain-specific Features",
+"person": "yu ding",
+"author": "Yu Ding",
+"aid": "~Yu_Ding7",
+"institutions": [
+"University of Wollongong"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Haar Graph Pooling",
+"person": "yu guang wang",
+"author": "Yu Guang Wang",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "KS-GNN: Keywords Search over Incomplete Graphs via Graphs Neural Network",
+"person": "yu hao",
+"author": "YU HAO",
+"aid": "~YU_HAO2",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "FreeLong: Training-Free Long Video Generation with SpectralBlend Temporal Attention",
+"person": "yu lu",
+"author": "Yu Lu",
+"aid": "~Yu_Lu11",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "What Matters in Data for DPO?",
+"person": "yu pan",
+"author": "Yu Pan",
+"aid": "~Yu_Pan9",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Dual T: Reducing Estimation Error for Transition Matrix in Label-noise Learning",
+"person": "yu yao",
+"author": "Yu Yao",
+"aid": "",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Instance-dependent Label-noise Learning under a Structural Causal Model",
+"person": "yu yao",
+"author": "Yu Yao",
+"aid": "~Yu_Yao3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2022,
+"title": "Rethinking Class-Prior Estimation for Positive-Unlabeled Learning",
+"person": "yu yao",
+"author": "Yu Yao",
+"aid": "~Yu_Yao3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2023,
+"title": "Which is Better for Learning with Noisy Labels: The Semi-supervised Method or Modeling Label Noise?",
+"person": "yu yao",
+"author": "Yu Yao",
+"aid": "~Yu_Yao3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Can Dependencies Induced by LLM-Agent Workflows Be Trusted?",
+"person": "yu yao",
+"author": "Yu Yao",
+"aid": "~Yu_Yao3",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Exploiting Worker Correlation for Label Aggregation in Crowdsourcing",
+"person": "yuan li",
+"author": "Yuan Li",
+"aid": "",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Learning to Generate Columns with Application to Vertex Coloring",
+"person": "yuan sun",
+"author": "Yuan Sun",
+"aid": "~Yuan_Sun1",
+"institutions": [
+"La Trobe University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Generator Identification for Linear SDEs with Additive and Multiplicative Noise",
+"person": "yuanyuan wang",
+"author": "Yuanyuan Wang",
+"aid": "~Yuanyuan_Wang5",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Identifiability Analysis of Linear ODE Systems with Hidden Confounders",
+"person": "yuanyuan wang",
+"author": "Yuanyuan Wang",
+"aid": "~Yuanyuan_Wang5",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Improved Feature Distillation via Projector Ensemble",
+"person": "yudong chen",
+"author": "Yudong Chen",
+"aid": "~Yudong_Chen4",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Federated Learning from Pre-Trained Models: A Contrastive Learning Approach",
+"person": "yue tan",
+"author": "Yue Tan",
+"aid": "~Yue_Tan2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Is Heterogeneity Notorious? Taming Heterogeneity to Handle Test-Time Shift in Federated Learning",
+"person": "yue tan",
+"author": "Yue Tan",
+"aid": "~Yue_Tan2",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Bisecle: Binding and Separation in Continual Learning for Video Language Understanding",
+"person": "yue tan",
+"author": "Yue Tan",
+"aid": "~Yue_Tan2",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Feature Unlearning: Theoretical Foundations and Practical Applications with Shuffling",
+"person": "yue yang",
+"author": "Yue Yang",
+"aid": "~Yue_Yang10",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "MVSplat360: Feed-Forward 360 Scene Synthesis from Sparse Views",
+"person": "yuedong chen",
+"author": "Yuedong Chen",
+"aid": "~Yuedong_Chen1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Subgroup-based Rank-1 Lattice Quasi-Monte Carlo",
+"person": "yueming lyu",
+"author": "Yueming LYU",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "ViTAE: Vision Transformer Advanced by Exploring Intrinsic Inductive Bias",
+"person": "yufei xu",
+"author": "Yufei Xu",
+"aid": "~Yufei_Xu1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "ViTPose: Simple Vision Transformer Baselines for Human Pose Estimation",
+"person": "yufei xu",
+"author": "Yufei Xu",
+"aid": "~Yufei_Xu1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Identifiable Latent Polynomial Causal Models through the Lens of Change",
+"person": "yuhang liu",
+"author": "Yuhang Liu",
+"aid": "~Yuhang_Liu1",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "Sample-specific Noise Injection for Diffusion-based Adversarial Purification",
+"person": "yuhao sun",
+"author": "Yuhao Sun",
+"aid": "~Yuhao_Sun8",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Mitigating Label Noise on Graphs via Topological Sample Selection",
+"person": "yuhao wu",
+"author": "Yuhao Wu",
+"aid": "~Yuhao_Wu2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Unraveling the Impact of Heterophilic Structures on Graph Positive-Unlabeled Learning",
+"person": "yuhao wu",
+"author": "Yuhao Wu",
+"aid": "~Yuhao_Wu2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2008,
+"title": "Supervised Exponential Family Principal Component Analysis via Convex Optimization",
+"person": "yuhong guo",
+"author": "Yuhong Guo",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "Spatial-Aware Feature Aggregation for Image based Cross-View Geo-Localization",
+"person": "yujiao shi",
+"author": "Yujiao Shi",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Deep Reinforcement Learning with Stacked Hierarchical Attention for Text-based Games",
+"person": "yunqiu xu",
+"author": "Yunqiu Xu",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Adaptive Stabilization Based on Machine Learning for Column Generation",
+"person": "yunzhuang shen",
+"author": "Yunzhuang Shen",
+"aid": "~Yunzhuang_Shen1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2020,
+"title": "Adaptive Adversarial Multi-task Representation Learning",
+"person": "yuren mao",
+"author": "Yuren Mao",
+"aid": "",
+"institutions": [
+"University of New South Wales"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Boosted Density Estimation Remastered",
+"person": "zac cranko",
+"author": "Zac Cranko",
+"aid": "",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "ICML",
+"year": 2019,
+"title": "Monge blunts Bayes: Hardness Results for Adversarial Training",
+"person": "zac cranko",
+"author": "Zac Cranko",
+"aid": "",
+"institutions": [
+"University of Sydney",
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2012,
+"title": "Symbolic Dynamic Programming for Continuous State and Observation POMDPs",
+"person": "zahra zamani",
+"author": "Zahra Zamani",
+"aid": "",
+"institutions": [
+"Australian National University",
+"NICTA"
+]
+},
+{
+"conf": "ICML",
+"year": 2017,
+"title": "Efficient Orthogonal Parametrisation of Recurrent Neural Networks Using Householder Reflections",
+"person": "zakaria mhammedi",
+"author": "Zakaria Mhammedi",
+"aid": "",
+"institutions": [
+"University of Melbourne",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2018,
+"title": "Constant Regret, Generalized Mixability, and Mirror Descent",
+"person": "zakaria mhammedi",
+"author": "Zakaria Mhammedi",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2019,
+"title": "PAC-Bayes Un-Expected Bernstein Inequality",
+"person": "zakaria mhammedi",
+"author": "Zakaria Mhammedi",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Learning the Linear Quadratic Regulator from Nonlinear Observations",
+"person": "zakaria mhammedi",
+"author": "Zakaria Mhammedi",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "PAC-Bayesian Bound for the Conditional Value at Risk",
+"person": "zakaria mhammedi",
+"author": "Zakaria Mhammedi",
+"aid": "",
+"institutions": [
+"Australian National University",
+"CSIRO (Data61)"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "FlashMo: Geometric Interpolants and Frequency-Aware Sparsity for Scalable Efficient Motion Generation",
+"person": "zeyu zhang",
+"author": "Zeyu Zhang",
+"aid": "~Zeyu_Zhang11",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "SCoT: Unifying Consistency Models and Rectified Flows via Straight-Consistent Trajectories",
+"person": "zhangkai wu",
+"author": "Zhangkai Wu",
+"aid": "~zhangkai_wu1",
+"institutions": [
+"Macquarie University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Mosaic Representation Learning for Self-supervised Visual Pre-training",
+"person": "zhaoqing wang",
+"author": "Zhaoqing Wang",
+"aid": "~Zhaoqing_Wang1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2021,
+"title": "Learning Bounds for Open-Set Learning",
+"person": "zhen fang",
+"author": "Zhen Fang",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Factor Graph Neural Networks",
+"person": "zhen zhang",
+"author": "Zhen Zhang",
+"aid": "",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Truncated Matrix Power Iteration for Differentiable DAG Learning",
+"person": "zhen zhang",
+"author": "Zhen Zhang",
+"aid": "~Zhen_Zhang2",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Solving the Asymmetric Traveling Salesman Problem via Trace-Guided Cost Augmentation",
+"person": "zhen zhang",
+"author": "Zhen Zhang",
+"aid": "~Zhen_Zhang2",
+"institutions": [
+"University of Adelaide"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "DreamSteerer: Enhancing Source Image Conditioned Editability using Personalized Diffusion Models",
+"person": "zhengyang yu",
+"author": "Zhengyang Yu",
+"aid": "~Zhengyang_Yu3",
+"institutions": [
+"Australian National University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2020,
+"title": "Field-wise Learning for Multi-field Categorical Data",
+"person": "zhibin li",
+"author": "Zhibin Li",
+"aid": "",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Defending Multimodal Backdoored Models by Repulsive Visual Prompt Tuning",
+"person": "zhifang zhang",
+"author": "Zhifang Zhang",
+"aid": "~Zhifang_Zhang1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Anchor-based Maximum Discrepancy for Relative Similarity Testing",
+"person": "zhijian zhou",
+"author": "Zhijian Zhou",
+"aid": "~Zhijian_Zhou1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "DUAL: Learning Diverse Kernels for Aggregated Two-sample and Independence Testing",
+"person": "zhijian zhou",
+"author": "Zhijian Zhou",
+"aid": "~Zhijian_Zhou1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "R-divergence for Estimating Model-oriented Distribution Discrepancy",
+"person": "zhilin zhao",
+"author": "Zhilin Zhao",
+"aid": "~Zhilin_Zhao1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2024,
+"title": "Revealing Distribution Discrepancy by Sampling Transfer in Unlabeled Data",
+"person": "zhilin zhao",
+"author": "Zhilin Zhao",
+"aid": "~Zhilin_Zhao1",
+"institutions": [
+"Macquarie University"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Federated Recommendation with Additive Personalization",
+"person": "zhiwei li",
+"author": "Zhiwei Li",
+"aid": "~Zhiwei_Li5",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "MuRating: A High Quality Data Selecting Approach to Multilingual Large Language Model Pretraining",
+"person": "zhixun chen",
+"author": "Zhixun Chen",
+"aid": "~Zhixun_Chen1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Provable Ordering and Continuity in Vision-Language Pretraining for Generalizable Embodied Agents",
+"person": "zhizhen zhang",
+"author": "Zhizhen Zhang",
+"aid": "~Zhizhen_Zhang1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "More Thinking, Less Seeing? Assessing Amplified Hallucination in Multimodal Reasoning Models",
+"person": "zhongxing xu",
+"author": "Zhongxing Xu",
+"aid": "~Zhongxing_Xu1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "When One Moment Isn't Enough: Multi-Moment Retrieval with Cross-Moment Interactions",
+"person": "zhuo cao",
+"author": "Zhuo Cao",
+"aid": "~Zhuo_Cao1",
+"institutions": [
+"University of Queensland"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Harnessing Out-Of-Distribution Examples via Augmenting Content and Style",
+"person": "zhuo huang",
+"author": "Zhuo Huang",
+"aid": "~Zhuo_Huang2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "FlatMatch: Bridging Labeled Data and Unlabeled Data with Cross-Sharpness for Semi-Supervised Learning",
+"person": "zhuo huang",
+"author": "Zhuo Huang",
+"aid": "~Zhuo_Huang2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2024,
+"title": "Machine Vision Therapy: Multimodal Large Language Models Can Enhance Visual Robustness via Denoising In-Context Learning",
+"person": "zhuo huang",
+"author": "Zhuo Huang",
+"aid": "~Zhuo_Huang2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "RS-Del: Edit Distance Robustness Certificates for Sequence Classifiers via Randomized Deletion",
+"person": "zhuoqun huang",
+"author": "Zhuoqun Huang",
+"aid": "~Zhuoqun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "AdaptDel: Adaptable Deletion Rate Randomized Smoothing for Certified Robustness",
+"person": "zhuoqun huang",
+"author": "Zhuoqun Huang",
+"aid": "~Zhuoqun_Huang1",
+"institutions": [
+"University of Melbourne"
+]
+},
+{
+"conf": "ICLR",
+"year": 2023,
+"title": "Stay Moral and Explore: Learn to Behave Morally in Text-based Games",
+"person": "zijing shi",
+"author": "Zijing Shi",
+"aid": "~Zijing_Shi1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Online Portfolio Selection with ML Predictions",
+"person": "ziliang zhang",
+"author": "Ziliang Zhang",
+"aid": "~Ziliang_Zhang2",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Improving Non-Transferable Representation Learning by Harnessing Content and Style",
+"person": "ziming hong",
+"author": "Ziming Hong",
+"aid": "~Ziming_Hong1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "ICML",
+"year": 2025,
+"title": "When Data-Free Knowledge Distillation Meets Non-Transferable Teacher: Escaping Out-of-Distribution Trap is All You Need",
+"person": "ziming hong",
+"author": "Ziming Hong",
+"aid": "~Ziming_Hong1",
+"institutions": [
+"University of Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2025,
+"title": "Watch and Listen: Understanding Audio-Visual-Speech Moments with Multimodal LLM",
+"person": "zinuo li",
+"author": "Zinuo Li",
+"aid": "~Zinuo_Li1",
+"institutions": [
+"University of Western Australia"
+]
+},
+{
+"conf": "ICLR",
+"year": 2024,
+"title": "Causal Inference with Conditional Front-Door Adjustment and Identifiable Variational Autoencoder",
+"person": "ziqi xu",
+"author": "Ziqi Xu",
+"aid": "~Ziqi_Xu1",
+"institutions": [
+"University of South Australia"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Fast Vision Transformers with HiLo Attention",
+"person": "zizheng pan",
+"author": "Zizheng Pan",
+"aid": "~Zizheng_Pan1",
+"institutions": [
+"Monash University"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2021,
+"title": "Associating Objects with Transformers for Video Object Segmentation",
+"person": "zongxin yang",
+"author": "Zongxin Yang",
+"aid": "~Zongxin_Yang1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2022,
+"title": "Decoupling Features in Hierarchical Propagation for Video Object Segmentation",
+"person": "zongxin yang",
+"author": "Zongxin Yang",
+"aid": "~Zongxin_Yang1",
+"institutions": [
+"University of Technology Sydney"
+]
+},
+{
+"conf": "NeurIPS",
+"year": 2023,
+"title": "Beyond Pretrained Features: Noisy Image Modeling Provides Adversarial Defense",
+"person": "zunzhi you",
+"author": "Zunzhi You",
+"aid": "~Zunzhi_You1",
+"institutions": [
+"University of Sydney"
+]
+}
+]

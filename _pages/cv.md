@@ -179,6 +179,12 @@ redirect_from:
   .cv-hbar__value { font-weight: 600; }
   .cv-table summary { margin-top: .8em; font-size: .72em; opacity: .75; cursor: pointer; }
   .cv-table table { margin-top: .5em; font-size: .75em; }
+  .cv-rank { display: flex; align-items: center; gap: .9em; margin-bottom: .75em; padding: .8em 1.1em; border-radius: 12px; border: 1px solid var(--accent); background: rgba(127,127,127,.06); background: color-mix(in srgb, var(--accent) 8%, transparent); color: inherit; text-decoration: none; }
+  .cv-rank:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+  .cv-rank__text { display: flex; flex-direction: column; gap: .15em; font-size: .8em; }
+  .cv-rank__text b { color: var(--accent); }
+  .cv-rank__text span { opacity: .7; }
+  .cv-rank__go { margin-left: auto; font-size: .75em; color: var(--accent); white-space: nowrap; }
 </style>
 
 <div class="cv-stats" markdown="0">
@@ -211,6 +217,17 @@ redirect_from:
       <span class="cv-kpi__sub">{{ site.grants.size }} grants · {{ grant_lead_money }} as lead</span>
     </div>
   </div>
+
+  {%- assign fr = site.data.first_author_ranking %}
+  {%- if fr %}
+  <a class="cv-rank" href="{{ base_path }}/first-author-ranking/">
+    <span class="cv-rank__text">
+      <b>First-author ranking at ICLR, ICML and NeurIPS</b>
+      <span>{{ fr.researchers_text }} researchers and {{ fr.papers_text }} papers, {{ fr.first_year }}–{{ fr.last_year }}, with filters by country, institution and year</span>
+    </span>
+    <span class="cv-rank__go">Open ranking &rarr;</span>
+  </a>
+  {%- endif %}
 
   <div class="cv-charts">
     <div class="cv-chart cv-chart--wide">

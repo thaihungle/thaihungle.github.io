@@ -138,6 +138,7 @@ exclude:
   - assets/js/plugins
   - assets/js/vendor
   - config
+  - scripts
   - gulpfile.js
   - log
   - node_modules

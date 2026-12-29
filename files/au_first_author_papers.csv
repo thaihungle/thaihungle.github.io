@@ -1,0 +1,737 @@
+first_author,year,venue,title,australian_institution_on_paper
+A. C. Tsoi,1990,NeurIPS,"Comparison of three classification techniques: CART, C4.5 and Multi-Layer Perceptrons",University of Queensland
+Aaron Defazio,2012,NeurIPS,A Convex Formulation for Learning Scale-Free Networks via Submodular Relaxation,Australian National University; NICTA
+Aaron Defazio,2014,ICML,"Finito: A faster, permutable incremental gradient method for big data problems",Australian National University; NICTA
+Aaron Defazio,2014,NeurIPS,SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives,Australian National University; Ambiata
+Aaron Defazio,2016,NeurIPS,A Simple Practical Accelerated Method for Finite Sums,Ambiata
+Adam Kowalczyk,1992,NeurIPS,Some Estimates of Necessary Number of Connections and Hidden Units for Feed-Forward Networks,Telstra Research Laboratories
+Adam Kowalczyk,1993,NeurIPS,Counting function theorem for multi-layer networks,Telstra Research Laboratories
+Adam Kowalczyk,1994,NeurIPS,Generalisation in Feedforward Networks,Telstra Research Laboratories
+Adam Kowalczyk,1995,NeurIPS,Examples of learning curves from a modified VC-formalism,Telstra Research Laboratories
+Adam Kowalczyk,1996,NeurIPS,MLP Can Provably Generalize Much Better than VC-bounds Indicate,Telstra Research Laboratories
+Adam Kowalczyk,2000,NeurIPS,Sparsity of Data Representation of Optimal Kernel Machine and Leave-one-out Estimator,Telstra Research Laboratories
+Adam Kowalczyk,2001,NeurIPS,Kernel Machines and Boolean Functions,Telstra Research Laboratories
+Aditya Menon,2015,ICML,Learning from Corrupted Binary Labels via Class-Probability Estimation,Australian National University; NICTA
+Aditya Menon,2016,ICML,Linking losses for density ratio and class-probability estimation,Australian National University; CSIRO (Data61)
+Ah Chung Tsoi,1991,NeurIPS,Application of Neural Network Methodology to the Modelling of the Yield Strength in a Steel Rolling Plate Mill,University of Queensland
+Akide Liu,2024,NeurIPS,MiniCache: KV Cache Compression in Depth Dimension for Large Language Models,Monash University
+Akide Liu,2025,NeurIPS,FPSAttention: Training-Aware FP8 and Sparsity Co-Design for Fast Video Diffusion,Monash University
+Alan Herschtal,2004,ICML,Optimising area under the ROC curve using gradient descent,Telstra Research Laboratories
+Alan Malek,2014,ICML,Linear Programming for Large-Scale Markov Decision Problems,Queensland University of Technology
+Alasdair Tran,2023,ICLR,Factorized Fourier Neural Operators,Australian National University
+Alex J. Smola,1999,NeurIPS,The Entropy Regularization Information Criterion,Australian National University
+Alex J. Smola,2000,NeurIPS,Regularization with Dot-Product Kernels,Australian National University
+Alex J. Smola,2000,NeurIPS,Sparse Greedy Gaussian Process Regression,Australian National University
+Alex J. Smola,2003,NeurIPS,Laplace Propagation,Australian National University; NICTA
+Alex J. Smola,2007,NeurIPS,Bundle Methods for Machine Learning,Australian National University; NICTA
+Alexander Soen,2021,NeurIPS,On the Variance of the Fisher Information for Deep Learning,Australian National University
+Alexander Soen,2022,NeurIPS,Fair Wrapping for Black-box Predictions,Australian National University
+Alexander Soen,2024,NeurIPS,Rejection via Learning Density Ratios,Australian National University
+Alexander Soen,2024,NeurIPS,Trade-Offs of Diagonal Fisher Information Matrix Estimators,Australian National University
+Alexey Ignatiev,2019,NeurIPS,On Relating Explanations and Adversarial Examples,Monash University
+Alistair Shilton,2023,ICML,Gradient Descent in Neural Networks as Sequential Learning in Reproducing Kernel Banach Space,Deakin University
+Alistair Shilton,2025,NeurIPS,Reproducing Kernel Banach Space Models for Neural Networks with Application to Rademacher Complexity Analysis,Deakin University
+Amila Silva,2023,NeurIPS,CoLLAT: On Adding Fine-grained Audio Understanding to Language Models using Token-Level Locked-Language Tuning,University of Melbourne
+Amin Parvaneh,2020,NeurIPS,Counterfactual Vision-and-Language Navigation: Unravelling the Unseen,University of Adelaide
+Amir Dezfouli,2015,NeurIPS,Scalable Inference for Gaussian Process Models with Black-Box Likelihoods,University of New South Wales
+Amir Dezfouli,2018,ICML,Variational Network Inference: Strong and Stable with Concrete Support,University of New South Wales; CSIRO (Data61)
+Amir Dezfouli,2018,NeurIPS,Integrated accounts of behavioral and neuroimaging data using flexible recurrent neural network models,University of New South Wales; CSIRO (Data61)
+Amir Dezfouli,2019,NeurIPS,Disentangled behavioural representations,University of Sydney; Australian National University; CSIRO (Data61)
+Amir Rahimi,2020,NeurIPS,Intra Order-preserving Functions for Calibration of Multi-Class Neural Networks,Australian National University
+Andi Han,2021,NeurIPS,On Riemannian Optimization over Positive Definite Matrices with the Bures-Wasserstein Geometry,University of Sydney
+Andi Han,2025,ICML,Efficient Optimization with Orthogonality Constraint: a Randomized Riemannian Submanifold Method,University of Sydney
+Andi Han,2025,ICML,On the Role of Label Noise in the Feature Learning Process,University of Sydney
+Andre V. Schaik,2005,NeurIPS,An aVLSI Cricket Ear Model,University of Sydney
+Andrew Craig Cullen,2022,NeurIPS,"Double Bubble, Toil and Trouble: Enhancing Certified Robustness through Transitivity",University of Melbourne
+Andrew Craig Cullen,2024,ICML,Et Tu Certifications: Robustness Certificates Yield Better Adversarial Examples,University of Melbourne
+Andrew D. Back,1994,NeurIPS,A Comparison of Discrete-Time Operator Models for Nonlinear System Identification,University of Queensland
+Andrew Isaac,2003,ICML,Goal-directed learning to fly,University of New South Wales
+Andrew Wrigley,2017,ICML,Tensor Belief Propagation,Australian National University
+André van Schaik,1999,NeurIPS,An Analog VLSI Model of Periodicity Extraction,University of Sydney
+Anh Tuan Bui,2022,ICLR,A Unified Wasserstein Distributional Robustness Framework for Adversarial Training,Monash University
+Anh Tuan Bui,2024,NeurIPS,Erasing Undesirable Concepts in Diffusion Models with Adversarial Preservation,Monash University
+Anh Viet Do,2023,NeurIPS,Rigorous Runtime Analysis of MOEA/D for Solving Multi-Objective Minimum Weight Base Problems,University of Adelaide
+Anh-Dung Dinh,2023,ICML,PixelAsParam: A Gradient View on Diffusion Sampling with Guidance,University of Sydney
+Anh-Dung Dinh,2023,NeurIPS,Rethinking Conditional Diffusion Sampling with Progressive Guidance,University of Sydney
+Aoqi Zuo,2022,NeurIPS,Counterfactual Fairness with Partially Known Causal Graph,University of Melbourne
+Aoqi Zuo,2024,ICLR,Interventional Fairness on Partially Known Causal Graphs: A Constrained Optimization Approach,University of Melbourne
+Aref Miri Rekavandi,2024,NeurIPS,Certified Adversarial Robustness via Randomized $\alpha$-Smoothing for Regression Models,University of Melbourne
+Arun Kumar Anjanapura Venkatesh,2021,NeurIPS,Kernel Functional Optimisation,Deakin University
+Arun Kumar Anjanapura Venkatesh,2022,NeurIPS,Human-AI Collaborative Bayesian Optimisation,Deakin University
+Asiri Wijesinghe,2022,ICLR,"A New Perspective on ""How Graph Neural Networks Go Beyond Weisfeiler-Lehman?""",Australian National University
+Bao Gia Doan,2022,ICML,Bayesian Learning with Information Gain Provably Bounds Risk for a Robust Adversarial Defense,University of Adelaide
+Barry Flower,1992,NeurIPS,Summed Weight Neuron Perturbation: An O(N) Improvement Over Weight Perturbation,University of Sydney
+Basura Fernando,2016,ICML,Learning End-to-end Video Classification with Rank-Pooling,Australian National University
+Benjamin I. P. Rubinstein,2017,ICML,Pain-Free Random Differential Privacy with Sensitivity Sampling,University of Melbourne
+Benjamin Paassen,2021,ICLR,Graph Edit Networks,University of Sydney
+Benteng Ma,2020,NeurIPS,Auto Learning Attention,University of Sydney
+Bernhard Hengst,2002,ICML,Discovering Hierarchy in Reinforcement Learning with HEXQ,University of New South Wales
+Bethia Sun,2024,NeurIPS,"Fully Distributed, Flexible Compositional Visual Representations via Soft Tensor Products",University of New South Wales
+Bo Han,2018,NeurIPS,Co-teaching: Robust training of deep neural networks with extremely noisy labels,University of Technology Sydney
+Bo Miao,2024,NeurIPS,Referring Human Pose and Mask Estimation In the Wild,University of Western Australia
+Bo Peng,2024,ICLR,ConjNorm: Tractable Density Estimation for Out-of-Distribution Detection,University of Technology Sydney
+Bo Peng,2024,ICML,Knowledge Distillation with Auxiliary Variable,University of Technology Sydney
+Bosong Huang,2025,NeurIPS,ShapeX: Shapelet-Driven Post Hoc Explanations for Time Series Classification Models,Griffith University
+Bowen Yuan,2024,NeurIPS,Color-Oriented Redundancy Reduction in Dataset Distillation,University of Queensland
+Bowen Zhang,2021,NeurIPS,Dynamic Neural Representational Decoders for High-Resolution Semantic Segmentation,University of Adelaide
+Bowen Zhang,2022,NeurIPS,SegViT: Semantic Segmentation with Plain Vision Transformers,University of Adelaide
+Bradley Tonkes,1999,NeurIPS,Evolving Learnable Languages,University of Queensland
+Brendan van Rooyen,2015,NeurIPS,Learning with Symmetric Label Noise: The Importance of Being Unhinged,Australian National University
+Canh T. Dinh,2020,NeurIPS,Personalized Federated Learning with Moreau Envelopes,University of Sydney
+Catherine Stevens,1993,NeurIPS,Tonal Music as a Componential Code: Learning Temporal Relationships Between and Within Pitch and Timing Components,University of Queensland
+Chang Xu,2014,ICML,Large-margin Weakly Supervised Dimensionality Reduction,University of Technology Sydney
+Changyou Chen,2013,ICML,Dependent Normalized Random Measures,Australian National University
+Chaojian Yu,2022,ICML,Understanding Robust Overfitting of Adversarial Training and Beyond,University of Sydney
+Chaoxi Niu,2024,NeurIPS,Replay-and-Forget-Free Graph Class-Incremental Learning: A Task Profiling and Prompting Approach,University of Technology Sydney
+Charles O'Neill,2025,ICML,Compute Optimal Inference and Provable Amortisation Gap in Sparse Autoencoders,Australian National University
+Chee Wee Phua,2007,ICML,Tracking value function dynamics to improve reinforcement learning with piecewise linear function approximation,University of New South Wales
+Chen Chen,2025,NeurIPS,SRSR: Enhancing Semantic Accuracy in Real-World Image Super-Resolution with Spatially Re-Focused Text-Conditioning,University of Sydney
+Chenchen Tan,2025,NeurIPS,Wisdom is Knowing What not to Say: Hallucination-Free LLMs Unlearning via Attention Shifting,Monash University
+Cheng S. Ong,2002,NeurIPS,Hyperkernels,Australian National University
+Cheng Soon Ong,2004,ICML,Learning with non-positive kernels,Australian National University
+Chengbin Du,2023,NeurIPS,Stable Diffusion is Unstable,University of Sydney
+Chengyi Cai,2024,ICML,Sample-specific Masks for Visual Reprogramming-based Prompting,University of Melbourne
+Chengyi Cai,2024,NeurIPS,Bayesian-guided Label Mapping for Visual Reprogramming,University of Melbourne
+Chengyi Cai,2025,ICML,Understanding Model Reprogramming for CLIP via Decoupling Visual Prompts,University of Melbourne
+Chenwei DING,2019,NeurIPS,Likelihood-Free Overcomplete ICA and Applications In Causal Discovery,University of Sydney
+Chi Bach Pham,2023,ICML,A Scalable Frank-Wolfe-Based Algorithm for the Max-Cut SDP,Monash University
+Choon H. Teo,2007,NeurIPS,Convex Learning with Invariances,Australian National University
+Choon Hui Teo,2006,ICML,Fast and space efficient string kernels using suffix arrays,Australian National University; NICTA
+Christian J. Walder,2017,ICML,Fast Bayesian Intensity Estimation for the Permanental Process,Australian National University; CSIRO (Data61)
+Christian Walder,2018,ICML,Neural Dynamic Programming for Musical Self Similarity,Australian National University; CSIRO (Data61)
+Christian Walder,2020,NeurIPS,All your loss are belong to Bayes,Australian National University; CSIRO (Data61)
+Chuanxia Zheng,2022,NeurIPS,MoVQ: Modulating Quantized Vectors for High-Fidelity Image Generation,Monash University
+Chunhua Shen,2008,NeurIPS,PSDBoost: Matrix-Generation Linear Programming for Positive Semidefinite Matrices Learning,Australian National University; NICTA
+Clement Louis Canonne,2022,NeurIPS,Nearly-Tight Bounds for Testing Histogram Distributions,University of Sydney
+Clement Louis Canonne,2024,NeurIPS,Entropy testing and its application to testing Bayesian networks,University of Sydney
+Cong Lei,2024,ICLR,Neural Auto-designer for Enhanced Quantum Kernels,University of Sydney
+Conghui Li,2025,NeurIPS,GMM-based VAE model with Normalising Flow for effective stochastic segmentation,Monash University
+Craig T. Jin,1999,NeurIPS,Neural System Model of Human Sound Localization,University of Sydney
+Cuong Pham,2023,NeurIPS,Model and Feature Diversity for Bayesian Neural Networks in Mutual Learning,Monash University
+DONGXU LI,2020,NeurIPS,TSPNet: Hierarchical Feature Learning via Temporal Semantic Pyramid for Sign Language Translation,Australian National University; CSIRO (Data61)
+Damien Teney,2020,NeurIPS,On the Value of Out-of-Distribution Testing: An Example of Goodhart's Law,University of Adelaide
+Dan Navarro,2010,NeurIPS,Learning the context of a category,University of Adelaide
+Daniel J. Navarro,2006,NeurIPS,A Nonparametric Bayesian Method for Inferring Features From Similarity Judgments,University of Adelaide
+Daniel M. Steinberg,2014,NeurIPS,Extended and Unscented Gaussian Processes,NICTA
+Daniel M. Steinberg,2025,NeurIPS,Amortized Active Generation of Pareto Sets,CSIRO (Data61)
+Daniel McNamara,2017,ICML,Risk Bounds for Transferring Representations With and Without Fine-Tuning,Australian National University; CSIRO (Data61)
+David J. Crisp,1999,NeurIPS,A Geometric Interpretation of v-SVM Classifiers,University of Adelaide; University of South Australia
+David Lovell,2023,ICML,Never mind the metrics---what about the uncertainty? Visualising binary confusion matrix metric distributions to put performance in perspective,Queensland University of Technology
+Dawei Zhou,2022,ICML,Modeling Adversarial Noise for Adversarial Training,University of Sydney
+Debo Cheng,2024,ICLR,Conditional Instrumental Variable Regression with Representation Learning for Causal Inference,University of South Australia
+Di Wu,2024,ICLR,FedInverse: Evaluating Privacy Leakage in Federated Learning,University of Southern Queensland
+Dongwoo Kim,2018,ICML,Self-Bounded Prediction Suffix Tree via Approximate String Matching,Australian National University
+Douglas Aberdeen,2005,NeurIPS,Policy-Gradient Methods for Planning,NICTA
+Duncan Potts,2004,ICML,Incremental learning of linear model trees,University of New South Wales
+Duo Peng,2024,ICML,UPAM: Unified Prompt Attack in Text-to-Image Generation Models Against Both Textual Filters and Visual Checkers,Monash University
+Eduardo Rodrigues Gomes,2009,ICML,Dynamic analysis of multiagent Q -learning with ε-greedy exploration,Swinburne University
+Edward Kim,2023,NeurIPS,Reference-Based POMDPs,Australian National University
+Edwin Bonilla,2016,ICML,Extended and Unscented Kitchen Sinks,University of New South Wales
+Edwin V. Bonilla,2010,NeurIPS,Gaussian Process Preference Elicitation,Australian National University; NICTA
+En Yu,2025,NeurIPS,Learning Robust Spectral Dynamics for Temporal Domain Generalization,University of Technology Sydney
+Erchuan Zhang,2022,NeurIPS,Sparse Hypergraph Community Detection Thresholds in Stochastic Block Model,Edith Cowan University
+Erdun Gao,2022,NeurIPS,MissDAG: Causal Discovery in the Presence of Missing Data with Continuous Additive Noise Models,University of Melbourne
+Erdun Gao,2024,ICLR,A Variational Framework for Estimating Continuous Treatment Effects with Measurement Error,University of Melbourne
+Ernest Wan,1996,NeurIPS,Interpolating Earth-science Data using RBF Networks and Mixtures of Experts,CSIRO (Data61)
+Eslam Zaher,2024,ICML,Manifold Integrated Gradients: Riemannian Geometry for Feature Attribution,University of Queensland
+Evan Greensmith,2001,NeurIPS,Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning,Australian National University
+Evan Markou,2024,NeurIPS,Guiding Neural Collapse: Optimising Towards the Nearest Simplex Equiangular Tight Frame,Australian National University
+Evan Markou,2025,NeurIPS,Sharper Convergence Rates for Nonconvex Optimisation via Reduction Mappings,Australian National University
+Fei Zheng,2006,ICML,Efficient lazy elimination for averaged one-dependence estimators,Monash University
+Feilong Tang,2025,NeurIPS,UniViT: Unifying Image and Video Understanding in One Vision Encoder,Monash University
+Feiyang Ye,2021,NeurIPS,Multi-Objective Meta Learning,University of Technology Sydney
+Feiyang Ye,2024,ICLR,Adaptive Stochastic Gradient Algorithm for Black-box Multi-Objective Learning,University of Technology Sydney
+Feng Liu,2020,ICML,Learning Deep Kernels for Non-Parametric Two-Sample Tests,University of Technology Sydney
+Feng Liu,2021,NeurIPS,Meta Two-Sample Testing: Learning Kernels for Testing with Limited Data,University of Technology Sydney
+Fengxiang He,2019,NeurIPS,Control Batch Size and Learning Rate to Generalize Well: Theoretical and Empirical Evidence,University of Sydney
+Finnian Lattimore,2016,NeurIPS,Causal Bandits: Learning Good Interventions via Causal Inference,Australian National University; NICTA; CSIRO (Data61)
+Florian List,2021,ICML,The Earth Mover’s Pinball Loss: Quantiles for Histogram-Valued Regression,University of Sydney
+Frederic Z. Zhang,2024,NeurIPS,Knowledge Composition using Task Vectors with Learned Anisotropic Scaling,University of Adelaide
+Ge Zhang,2022,NeurIPS,Dual-discriminative Graph Neural Network for Imbalanced Graph-level Anomaly Detection,Macquarie University
+Gengwei Zhang,2021,NeurIPS,Few-Shot Segmentation via Cycle-Consistent Transformer,University of Technology Sydney
+Giorgio Patrini,2014,NeurIPS,(Almost) No Label No Cry,Australian National University; NICTA
+Giorgio Patrini,2016,ICML,"Loss factorization, weakly supervised learning and label noise robustness",Australian National University; CSIRO (Data61)
+Guangrui Li,2023,ICLR,Decompose to Generalize: Species-Generalized Animal Pose Estimation,University of Technology Sydney
+Guangxi Li,2022,NeurIPS,Concentration of Data Encoding in Parameterized Quantum Circuits,University of Technology Sydney
+Guangzheng Hu,2025,ICML,Learning Imbalanced Data with Beneficial Label Noise,University of Melbourne
+Gunnar Rätsch,2001,NeurIPS,On the Convergence of Leveraging,Australian National University
+Gunnar Rätsch,2002,NeurIPS,Adapting Codes and Embeddings for Polychotomies,Australian National University
+Guo Zeng,2025,NeurIPS,A Novel General Framework for Sharp Lower Bounds in Succinct Stochastic Bandits,University of Melbourne
+Hadi Mohaghegh Dolatabadi,2020,NeurIPS,AdvFlow: Inconspicuous Black-box Adversarial Attacks using Normalizing Flows,University of Melbourne
+Hadi Mohasel Afshar,2015,NeurIPS,"Reflection, Refraction, and Hamiltonian Monte Carlo",Australian National University
+Hadi Mohasel Afshar,2022,NeurIPS,Fixed-Distance Hamiltonian Monte Carlo,University of Sydney
+Haiming Xu,2022,NeurIPS,Semi-supervised Semantic Segmentation with Prototype-based Consistency Regularization,University of Adelaide
+Haiqing Zhu,2024,ICML,Online Learning in Betting Markets: Profit versus Prediction,Australian National University
+Haiqing Zhu,2025,NeurIPS,Look-Ahead Reasoning on Learning Platforms,Australian National University
+Han Wu,2023,ICLR,Hierarchical Relational Learning for Few-Shot Knowledge Graph Completion,University of Sydney
+Han Wu,2025,NeurIPS,MoEMeta: Mixture-of-Experts Meta Learning for Few-Shot Relational Learning,University of Sydney
+Han Zheng,2020,NeurIPS,Cooperative Heterogeneous Deep Reinforcement Learning,University of Technology Sydney
+Hansheng Xue,2022,NeurIPS,Graph Coloring via Neural Networks for Haplotype Assembly and Viral Quasispecies Reconstruction,Australian National University
+Hanxun Huang,2021,ICLR,Unlearnable Examples: Making Personal Data Unexploitable,University of Melbourne
+Hanxun Huang,2021,NeurIPS,Exploring Architectural Ingredients of Adversarially Robust Deep Neural Networks,University of Melbourne
+Hanxun Huang,2023,ICLR,Distilling Cognitive Backdoor Patterns within an Image,University of Melbourne
+Hanxun Huang,2024,ICLR,LDReg: Local Dimensionality Regularized Self-Supervised Learning,University of Melbourne
+Hanxun Huang,2025,ICLR,Detecting Backdoor Samples in Contrastive Language Image Pretraining,University of Melbourne
+Hanxun Huang,2025,ICML,X-Transfer Attacks: Towards Super Transferable Adversarial Attacks on CLIP,University of Melbourne
+Hanxun Huang,2026,ICML,AudioMosaic: Contrastive Masked Audio Representation Learning,University of Melbourne
+Hao WU,2023,ICML,Tight Data Access Bounds for Private Top-$k$ Selection,University of Melbourne
+Hao Xue,2021,NeurIPS,MobTCast: Leveraging Auxiliary Trajectory Forecasting for Human Mobility Prediction,RMIT University
+Hao Zhu,2021,NeurIPS,Contrastive Laplacian Eigenmaps,CSIRO (Data61); Australian National University
+Hao Zhu,2022,NeurIPS,Generalized Laplacian Eigenmaps,CSIRO (Data61); Australian National University
+Haocheng Luo,2024,NeurIPS,Explicit Eigenvalue Regularization Improves Sharpness-Aware Minimization,Monash University
+Haocheng Luo,2025,NeurIPS,Unveiling m-Sharpness Through the Structure of Stochastic Gradient Noise,Monash University
+Haodong Lu,2024,ICLR,Learning with Mixture of Prototypes for Out-of-Distribution Detection,University of New South Wales
+Haris Aziz,2022,NeurIPS,Random Rank: The One and Only Strategyproof and Proportionally Fair Randomized Facility Location Mechanism,University of New South Wales
+Haris Aziz,2023,NeurIPS,Group Fairness in Peer Review,University of New South Wales
+Haris Aziz,2025,NeurIPS,Learning-Augmented Facility Location Mechanisms for the Envy Ratio Objective,University of New South Wales
+He Zhang,2023,ICML,Demystifying Uneven Vulnerability of Link Stealing Attacks against Graph Neural Networks,Monash University
+He Zhao,2017,ICML,Leveraging Node Attributes for Incomplete Relational Data,Monash University
+He Zhao,2018,ICML,Inter and Intra Topic Structure Learning with Word Embeddings,Monash University
+He Zhao,2021,ICLR,Neural Topic Model via Optimal Transport,Monash University
+He Zhao,2023,ICML,Transformed Distribution Matching for Missing Value Imputation,CSIRO (Data61)
+Hechuan Wen,2025,ICML,Enhancing Treatment Effect Estimation via Active Learning: A Counterfactual Covering Perspective,University of Queensland
+Hemanth Saratchandran,2025,NeurIPS,Spectral Conditioning of Attention Improves Transformer Performance,University of Adelaide
+Heming Du,2021,ICLR,VTNet: Visual Transformer Network for Object Goal Navigation,Australian National University
+Hisham Husain,2019,NeurIPS,A Primal-Dual link between GANs and Autoencoders,Australian National University; CSIRO (Data61)
+Hisham Husain,2020,NeurIPS,Distributional Robustness with IPMs and links to Regularization and GANs,Australian National University; CSIRO (Data61)
+Hoang Anh Dung,2024,ICML,Sharpness-Aware Data Generation for Zero-shot Quantization,Monash University
+Hoang Chuong Nguyen,2025,NeurIPS,IBGS: Image-Based Gaussian Splatting,Australian National University
+Hongtao Huang,2025,NeurIPS,Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction,University of New South Wales
+Hossein Askari,2025,NeurIPS,Latent Refinement via Flow Matching for Training-free Linear Inverse Problem Solving,University of Queensland
+Huan Lei,2023,ICLR,CircNet: Meshing 3D Point Clouds with Circumcenter Detection,Australian National University
+Huitong Yang,2025,NeurIPS,CodeMerge: Codebook-Guided Model Merging for Robust Test-Time Adaptation in Autonomous Driving,University of Queensland
+Hung Le,2018,NeurIPS,Variational Memory Encoder-Decoder,Deakin University
+Hung Le,2019,ICLR,Learning to Remember More with Less Memorization,Deakin University
+Hung Le,2020,ICLR,Neural Stored-program Memory,Deakin University
+Hung Le,2020,ICML,Self-Attentive Associative Memory,Deakin University
+Hung Le,2021,NeurIPS,Model-Based Episodic Memory Induces Dynamic Hybrid Controls,Deakin University
+Hung Le,2022,ICML,Neurocoder: General-Purpose Computation Using Stored Neural Programs,Deakin University
+Hung Le,2022,NeurIPS,Learning to Constrain Policy Optimization with Virtual Trust Region,Deakin University
+Hung Le,2025,ICLR,Stable Hadamard Memory: Revitalizing Memory-Augmented Agents for Reinforcement Learning,Deakin University
+Hung Tran-The,2020,NeurIPS,Sub-linear Regret Bounds for Bayesian Optimisation in Unknown Search Spaces,Deakin University
+Hung Tran-The,2021,ICML,Bayesian Optimistic Optimisation with Exponentially Decaying Regret,Deakin University
+Hung Tran-The,2022,NeurIPS,Expected Improvement for Contextual Bandits,Deakin University
+Huong Ha,2019,NeurIPS,Bayesian Optimization with Unknown Search Space,Deakin University
+Imezadelajara,2025,NeurIPS,Mysteries of the Deep: Role of Intermediate Representations in Out of Distribution Detection,University of Adelaide
+J. Hyam Rubinstein,2022,NeurIPS,Unlabelled Sample Compression Schemes for Intersection-Closed Classes and Extremal Classes,University of Melbourne
+Jack Valmadre,2022,NeurIPS,Hierarchical classification at multiple operating points,University of Adelaide
+Jacob Westerhout,2024,ICML,On the Asymptotic Distribution of the Minimum Empirical Risk,University of Queensland
+James Petterson,2010,NeurIPS,Reverse Multi-Label Learning,Australian National University
+James Petterson,2011,NeurIPS,Submodular Multi-Label Learning,NICTA; Australian National University
+Janet Wiles,1990,NeurIPS,Direct memory access using two cues: Finding the intersection of sets in a connectionist model,University of Queensland
+Janet Wiles,1991,NeurIPS,Operators and curried functions: Training and analysis of simple recurrent networks,University of Queensland
+Janet Wiles,1992,NeurIPS,Intersecting regions: The Key to combinatorial structure in hidden unit space,University of Queensland
+Jia Syuen Lim,2024,NeurIPS,DiPEx: Dispersing Prompt Expansion for Class-Agnostic Object Detection,University of Queensland
+Jiabo He,2021,NeurIPS,$\alpha$-IoU: A Family of Power Intersection over Union Losses for Bounding Box Regression,University of Melbourne
+Jiacheng Cheng,2020,ICML,Learning with Bounded Instance and Label-dependent Label Noise,University of Sydney
+Jiacheng Zhang,2024,ICML,Improving Accuracy-robustness Trade-off via Pixel Reweighted Adversarial Training,University of Melbourne
+Jiacheng Zhang,2025,ICML,"One Stone, Two Birds: Enhancing Adversarial Defense Through the Lens of Distributional Discrepancy",University of Melbourne
+Jiahao Ma,2025,NeurIPS,Puzzles: Unbounded Video-Depth Augmentation for Scalable End-to-End 3D Reconstruction,Australian National University
+Jiaheng Dong,2025,NeurIPS,E-BATS: Efficient Backpropagation-Free Test-Time Adaptation for Speech Foundation Models,University of Melbourne
+Jianqiao Zheng,2025,NeurIPS,Structured Initialization for Vision Transformers,University of Adelaide
+Jianyuan Wang,2020,NeurIPS,Displacement-Invariant Matching Cost Learning for Accurate Optical Flow Estimation,Australian National University
+Jiaxian Guo,2020,ICML,LTF: A Label Transformation Framework for Correcting Label Shift,University of Sydney
+Jiaxian Guo,2022,ICLR,A Relational Intervention Approach for Unsupervised Dynamics Generalization in Model-Based Reinforcement Learning,University of Sydney
+Jie Ma,2023,NeurIPS,Structured Federated Learning through Clustered Additive Modeling,University of Technology Sydney
+Jin Li,2025,NeurIPS,Revealing Multimodal Causality with Large Language Models,University of Technology Sydney
+Jin Yu,2008,ICML,A quasi-Newton approach to non-smooth convex optimization,Australian National University; NICTA
+Jing Liu,2022,NeurIPS,EcoFormer: Energy-Saving Attention with Linear Complexity,Monash University
+Jing Liu,2024,ICLR,QLLM: Accurate and Efficient Low-Bitwidth Quantization for Large Language Models,Monash University
+Jingmin Zhu,2025,NeurIPS,Boosting Skeleton-based Zero-Shot Action Recognition with Training-Free Test-Time Adaptation,Monash University
+Jinhao Li,2024,ICML,Visual-Text Cross Alignment: Refining the Similarity Score in Vision-Language Models,University of Melbourne
+Jinjin Gu,2023,NeurIPS,Networks are Slacking Off: Understanding Generalization Problem in Image Deraining,University of Sydney
+Jinliang Deng,2024,NeurIPS,Parsimony or Capability? Decomposition Delivers Both in Long-term Time Series Forecasting,University of Technology Sydney
+Jiyang Zheng,2024,ICLR,Enhancing Contrastive Learning for Ordinal Regression via Ordinal Content Preserved Data Augmentation,University of Sydney
+Jiyang Zheng,2025,NeurIPS,Aligning What Matters: Masked Latent Adaptation for Text-to-Audio-Video Generation,University of Sydney
+Jochen Garcke,2006,ICML,Regression with the optimised combination technique,Australian National University
+Joel Veness,2009,NeurIPS,Bootstrapping from Game Tree Search,NICTA
+Jonathan Baxter,1997,NeurIPS,The Canonical Distortion Measure in Feature Space and 1-NN Classification,Australian National University
+Jonathan Wilton,2022,NeurIPS,Positive-Unlabeled Learning using Random Forests via Recursive Greedy Risk Minimization,University of Queensland
+Jose M Alvarez,2016,NeurIPS,Learning the Number of Neurons in Deep Networks,CSIRO (Data61)
+Joseph Wilson,2025,NeurIPS,Uncertainty Quantification with the Empirical Neural Tangent Kernel,University of Queensland
+Jueqing Lu,2025,ICML,Navigating Conflicting Views: Harnessing Trust for Learning,Monash University
+Julian J. McAuley,2008,NeurIPS,Robust Near-Isometric Matching via Structured Learning of Graphical Models,Australian National University; NICTA
+Julian John McAuley,2006,ICML,Learning high-order MRF priors of color images,University of New South Wales; NICTA
+Julian John McAuley,2010,ICML,Exploiting Data-Independence for Fast Belief-Propagation,Australian National University; NICTA
+Junlin Han,2022,ICML,You Only Cut Once: Boosting Data Augmentation with a Single Cut,Australian National University; CSIRO (Data61); University of Adelaide
+Junyan Wang,2023,ICLR,Maximizing Spatio-Temporal Entropy of Deep 3D CNNs for Efficient Video Recognition,University of New South Wales
+Justin Domke,2013,NeurIPS,Projecting Ising Model Parameters for Fast Mixing,Australian National University; NICTA
+Justin Domke,2013,NeurIPS,Structured Learning via Logistic Regression,Australian National University; NICTA
+Justin Domke,2015,NeurIPS,Maximum Likelihood Learning With Arbitrary Treewidth via Fast-Mixing Parameter Sets,Australian National University; NICTA
+Kai Yi,2023,NeurIPS,Graph Denoising Diffusion for Inverse Protein Folding,University of New South Wales
+Kaining Zhang,2022,NeurIPS,Escaping from the Barren Plateau via Gaussian Initializations in Deep Variational Quantum Circuits,University of Sydney
+Kaiyu Guo,2025,ICML,Improving Out-of-Distribution Detection via Dynamic Covariance Calibration,University of Queensland
+Kang Han,2023,NeurIPS,Volume Feature Rendering for Fast Neural Radiance Field Reconstruction,James Cook University
+Kealan Dunnett,2025,NeurIPS,Backdoor Mitigation via Invertible Pruning Masks,CSIRO (Data61); Queensland University of Technology
+Kelvin Hsu,2019,ICML,Bayesian Deconditional Kernel Mean Embeddings,University of Sydney; CSIRO (Data61)
+Kevin H Lam,2023,ICML,LegendreTron: Uprising Proper Multiclass Loss Learning,University of New South Wales
+Kha Pham,2022,NeurIPS,Functional Indirection Neural Estimator for Better Out-of-distribution Generalization,Deakin University
+Kha Pham,2023,ICLR,Improving Out-of-distribution Generalization with Indirection Representations,Deakin University
+Kien Do,2022,NeurIPS,Momentum Adversarial Distillation: Handling Large Distribution Shifts in Data-Free Knowledge Distillation,Deakin University
+LEI BAI,2020,NeurIPS,Adaptive Graph Convolutional Recurrent Network for Traffic Forecasting,University of New South Wales
+LINHAO LUO,2024,ICLR,Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning,Monash University
+LU LIU,2019,NeurIPS,Learning to Propagate for Graph Meta-Learning,University of Technology Sydney
+Lachlan Ewen MacDonald,2023,NeurIPS,On skip connections and normalisation layers in deep optimisation,University of Adelaide
+Lam Ngo,2025,NeurIPS,MOBO-OSD: Batch Multi-Objective Bayesian Optimization via Orthogonal Search Directions,RMIT University
+Laurence Davies,2025,NeurIPS,Amortized Variational Transdimensional Inference,University of New South Wales
+Laurens R. Leerink,1993,NeurIPS,Constructive Learning Using Internal Representation Conflicts,University of Sydney
+Le Song,2005,NeurIPS,Phase Synchrony Rate for the Recognition of Motor Imagery in Brain-Computer Interface,NICTA; University of Sydney
+Le Song,2006,ICML,Classifying EEG for brain-computer interfaces: learning optimal filters for dynamical system features,University of Sydney; NICTA
+Le Song,2007,ICML,A dependence maximization view of clustering,University of Sydney
+Le Song,2007,ICML,Supervised feature selection via dependence estimation,University of Sydney
+Le Song,2007,NeurIPS,Colored Maximum Variance Unfolding,NICTA
+Le Song,2008,ICML,Tailoring density estimation via reproducing kernel moment matching,NICTA
+Lei Wang,2024,ICML,Taylor Videos for Action Recognition,Australian National University
+Leonard G. C. Hamey,1991,NeurIPS,Benchmarking Feed-Forward Neural Networks: Models and Measures,Macquarie University
+Lequan Lin,2025,NeurIPS,ACT as Human: Multimodal Large Language Model Data Annotation with Critical Thinking,University of Sydney
+Li Cheng,2006,NeurIPS,implicit Online Learning with Kernels,NICTA
+Li Cheng,2007,ICML,Learning to compress images and videos,Australian National University
+Li Liang,2025,NeurIPS,CymbaDiff: Structured Spatial Diffusion for Sketch-based 3D Semantic Urban Scene Generation,University of Western Australia
+Liam Hodgkinson,2023,ICML,Monotonicity and Double Descent in Uncertainty Estimation with Gaussian Processes,University of Melbourne
+Liam Hodgkinson,2025,ICML,Models of Heavy-Tailed Mechanistic Universality,University of Melbourne
+Liang Chen,2022,NeurIPS,OST: Improving Generalization of DeepFake Detection via One-Shot Test-Time Training,University of Adelaide
+Liang Chen,2024,NeurIPS,LFME: A Simple Framework for Learning from Multiple Experts in Domain Generalization,University of Adelaide
+Liang Ding,2021,ICLR,Understanding and Improving Lexical Choice in Non-Autoregressive Translation,University of Sydney
+Lingqiao Liu,2014,NeurIPS,Encoding High Dimensional Local Features by Sparse Coding Based Fisher Vectors,University of Adelaide
+Linwei Tao,2023,ICML,Dual Focal Loss for Calibration,University of Sydney
+Linwei Tao,2024,ICLR,A Benchmark Study on Calibration,University of Sydney
+Lionel Ott,2014,NeurIPS,On Integrated Clustering and Outlier Detection,University of Sydney
+Liulei Li,2023,NeurIPS,Neural-Logic Human-Object Interaction Detection,University of Technology Sydney
+Liulei Li,2024,NeurIPS,Human-Object Interaction Detection Collaborated with Large Relation-driven Diffusion Models,University of Technology Sydney
+Liyao Tang,2023,NeurIPS,All Points Matter: Entropy-Regularized Distribution Alignment for Weakly-supervised 3D Segmentation,University of Sydney
+Liyao Tang,2025,NeurIPS,On Geometry-Enhanced Parameter-Efficient Fine-Tuning for 3D Scene Segmentation,University of Sydney
+Llew Mason,1998,NeurIPS,Direct Optimization of Margins Improves Generalization in Combined Classifiers,Australian National University
+Llew Mason,1999,NeurIPS,Boosting Algorithms as Gradient Descent,Australian National University
+Long Tung Vuong,2023,ICML,Vector Quantized Wasserstein Auto-Encoder,Monash University
+Louis C Tiao,2021,ICML,BORE: Bayesian Optimization by Density-Ratio Estimation,University of Sydney
+Mahsa Baktashmotlagh,2013,ICML,Non-Linear Stationary Subspace Analysis with Application to Video Classification,NICTA; University of Queensland
+Majid Abdolshah,2019,NeurIPS,Multi-objective Bayesian optimisation with preferences over objectives,Deakin University
+Majid Abdolshah,2021,ICML,A New Representation of Successor Features for Transfer across Dissimilar Environments,Deakin University
+Manh Luong,2024,ICLR,Revisiting Deep Audio-Text Retrieval Through the Lens of Transportation,Monash University
+Manh Luong,2025,NeurIPS,Unbiased Sliced Wasserstein Kernels for High-Quality Audio Captioning,Monash University
+Maqsood Mahmud,2010,ICML,Constructing States for Reinforcement Learning,Australian National University
+Marcel Keller,2022,ICML,Secure Quantized Training for Deep Learning,Australian National University; CSIRO (Data61)
+Marcus Hutter,2007,NeurIPS,Temporal Difference Updating without a Learning Rate,Australian National University; NICTA
+Marcus Hutter,2009,NeurIPS,Discrete MDL Predicts in Total Variation,Australian National University; NICTA
+Mark D. Reid,2009,ICML,Surrogate regret bounds for proper losses,Australian National University
+Mark Johnson,2010,NeurIPS,Synergies in learning words and their referents,Macquarie University
+Mark McDonnell,2023,NeurIPS,RanPAC: Random Projections and Pre-trained Models for Continual Learning,University of Adelaide
+Markus Hiller,2022,NeurIPS,On Enforcing Better Conditioned Meta-Learning for Rapid Few-Shot Adaptation,University of Melbourne
+Markus Hiller,2022,NeurIPS,Rethinking Generalization in Few-Shot Classification,University of Melbourne
+Markus Hiller,2024,NeurIPS,Perceiving Longer Sequences With Bi-Directional Cross-Attention Transformers,University of Melbourne
+Markus Schenkel,1997,NeurIPS,Comparison of Human and Machine Word Recognition,University of Sydney
+Marwan A. Jabri,1995,NeurIPS,A Novel Channel Selection System in Cochlear Implants Using Artificial Neural Network,University of Sydney
+Maryam Haghighat,2024,ICLR,Pre-training with Random Orthogonal Projection Image Modeling,Queensland University of Technology
+Masanari Kimura,2025,NeurIPS,Graph–Smoothed Bayesian Black-Box Shift Estimator and Its Information Geometry,University of Melbourne
+Masoud Moravej Khorasani,2023,NeurIPS,Maximum Average Randomly Sampled: A Scale Free and Non-parametric Algorithm for Stochastic Bandits,University of Melbourne
+Matthew Aitchison,2022,NeurIPS,DNA: Proximal Policy Optimization with a Dual Network Architecture,Australian National University
+Matthew Aitchison,2023,ICML,Atari-5: Distilling the Arcade Learning Environment down to Five Games,Australian National University
+Matthew Sutton,2022,NeurIPS,Continuously Tempered PDMP samplers,Queensland University of Technology
+Mehrtash Harandi,2017,ICML,Joint Dimensionality Reduction and Metric Learning: A Geometric Take,Australian National University; CSIRO (Data61)
+Meng Wei,2024,NeurIPS,Normal-GS: 3D Gaussian Splatting with Normal-Involved Rendering,Monash University
+Meng Zhou,2020,NeurIPS,Learning Implicit Credit Assignment for Cooperative Multi-Agent Reinforcement Learning,University of Sydney
+Mengyan Zhang,2021,ICML,Quantile Bandits for Best Arms Identification,Australian National University
+Mengyu Zheng,2024,NeurIPS,Enhancing Large Language Models through Adaptive Tokenizers,University of Sydney
+Miao Zhang,2020,NeurIPS,Differentiable Neural Architecture Search in Equivalent Space with Exploration Enhancement,Monash University; University of Technology Sydney
+Miao Zhang,2021,ICML,iDARTS: Differentiable Architecture Search with Stochastic Implicit Gradients,Monash University; University of Technology Sydney
+Michael Dann,2021,ICLR,Adapting to Reward Progressivity via Spectral Reinforcement Learning,RMIT University
+Michael J. Quinlan,2003,NeurIPS,Application of SVMs for Colour Classification and Collision Detection with AIBO Robots,University of Newcastle
+Minchao Wu,2021,NeurIPS,TacticZero: Learning to Prove Theorems from Scratch with Deep Reinforcement Learning,Australian National University
+Ming Hu,2025,NeurIPS,Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery,Monash University
+Ming Jin,2022,NeurIPS,Neural Temporal Walks: Motif-Aware Representation Learning on Continuous-Time Dynamic Graphs,Monash University
+Ming Jin,2024,ICLR,Time-LLM: Time Series Forecasting by Reprogramming Large Language Models,Griffith University
+Ming Xu,2023,ICLR,Deep Declarative Dynamic Time Warping for End-to-End Learning of Alignment Paths,Australian National University
+Ming Xu,2023,NeurIPS,Revisiting Implicit Differentiation for Learning Problems in Optimal Control,Australian National University
+Minghao Wu,2025,ICML,The Best of Both Worlds: Bridging Quality and Diversity in Data Selection with Bipartite Graph,Monash University
+Mingkui Tan,2014,ICML,Riemannian Pursuit for Big Matrix Recovery,University of Adelaide
+Mingming Gong,2015,ICML,Discovering Temporal Causal Relations from Subsampled Data,University of Technology Sydney
+Mingming Gong,2016,ICML,Domain Adaptation with Conditional Transferable Components,University of Technology Sydney
+Minjing Dong,2021,NeurIPS,Handling Long-tailed Feature Distribution in AdderNets,University of Sydney
+Minjing Dong,2021,NeurIPS,Towards Stable and Robust AdderNets,University of Sydney
+Minjing Dong,2022,NeurIPS,Random Normalization Aggregation for Adversarial Defense,University of Sydney
+Moein Khajehnejad,2022,ICML,Neural Network Poisson Models for Behavioural and Neural Spike Train Data,Monash University
+Muhammad Muzammal Naseer,2019,NeurIPS,Cross-Domain Transferability of Adversarial Perturbations,Australian National University
+Muyang Li,2023,NeurIPS,InstanT: Semi-supervised Learning with Instance-dependent Thresholds,University of Sydney
+Muyang Li,2024,ICML,Towards Realistic Model Selection for Semi-supervised Learning,University of Sydney
+Myong Chol Jung,2022,NeurIPS,Uncertainty Estimation for Multi-view Data: The Power of Seeing the Whole Picture,Monash University
+Myong Chol Jung,2023,NeurIPS,Beyond Unimodal: Generalising Neural Processes for Multimodal Uncertainty Estimation,Monash University
+Narayan Srinivasan,2025,ICML,The Polynomial Stein Discrepancy for Assessing Moment Convergence,Queensland University of Technology
+Neil G Marchant,2025,NeurIPS,Adaptive Data Analysis for Growing Data,University of Melbourne
+Nguyễn Xuân Vinh,2009,ICML,Information theoretic measures for clusterings comparison: is a correction for chance necessary?,University of New South Wales; NICTA
+Nicholas J. Redding,1991,NeurIPS,Learning in Feedforward Networks with Nonsmooth Functions,DSTO
+Nicol N. Schraudolph,2005,NeurIPS,Fast Online Policy Gradient Learning with SMD Gain Vector Adaptation,NICTA
+Nicol N. Schraudolph,2006,NeurIPS,Fast Iterative Kernel PCA,NICTA
+Nicol N. Schraudolph,2008,NeurIPS,Efficient Exact Inference in Planar Ising Models,Australian National University; NICTA
+Nishant A. Mehta,2014,NeurIPS,From Stochastic Mixability to Fast Rates,Australian National University
+Nitin Bisht,2025,ICML,ENSUR: Equitable and Statistically Unbiased Recommendation,University of Technology Sydney
+Nobuyuki Morioka,2011,NeurIPS,Generalized Lasso based Approximation of Sparse Coding for Visual Recognition,University of New South Wales; NICTA
+Novi Quadrianto,2008,ICML,Estimating labels from label proportions,Australian National University
+Novi Quadrianto,2008,NeurIPS,Kernelized Sorting,Australian National University; NICTA
+Novi Quadrianto,2009,NeurIPS,Convex Relaxation of Mixture Regression with Efficient Algorithms,Australian National University; NICTA
+Novi Quadrianto,2009,NeurIPS,Distribution Matching for Transduction,Australian National University; NICTA
+Novi Quadrianto,2010,NeurIPS,Multitask Learning without Label Correspondences,Australian National University; NICTA
+Ognjen Arandjelovic,2012,NeurIPS,Assessing Blinding in Clinical Trials,Deakin University
+Olga Moskvyak,2021,ICLR,Semi-supervised Keypoint Localization,Queensland University of Technology
+Oscar Smee,2024,ICML,Inexact Newton-type Methods for Optimisation with Nonnegativity Constraints,University of Queensland
+Pan Ji,2017,NeurIPS,Deep Subspace Clustering Networks,University of Adelaide
+Pantelis Elinas,2020,NeurIPS,Variational Inference for Graph Convolutional Networks in the Absence of Graph Data and Adversarial Settings,CSIRO (Data61)
+Peike Li,2020,NeurIPS,Consistent Structural Relation Learning for Zero-Shot Segmentation,University of Technology Sydney
+Peiyu Yang,2023,ICLR,Re-calibrating Feature Attributions for Model Interpretation,University of Western Australia
+Peter Anderson,2018,NeurIPS,Partially-Supervised Image Captioning,Macquarie University
+Peter L Bartlett,2017,NeurIPS,Spectrally-normalized margin bounds for neural networks,Queensland University of Technology
+Peter L. Bartlett,1998,NeurIPS,Almost Linear VC Dimension Bounds for Piecewise Polynomial Networks,Australian National University
+Pingbo Pan,2020,NeurIPS,Continual Deep Learning by Functional Regularisation of Memorable Past,University of Technology Sydney
+Pingyi Hu,2022,NeurIPS,M$^4$I: Multi-modal Models Membership Inference,University of Adelaide
+Prakash Palanivelu Rajmohan,2025,ICML,Importance Sampling for Nonlinear Models,University of Queensland
+Pratibha Vellanki,2017,NeurIPS,Process-constrained batch Bayesian optimisation,Deakin University
+Qi Chen,2022,NeurIPS,Learning Distinct and Representative Modes for Image Captioning,University of Adelaide
+Qi Chen,2024,NeurIPS,Weak-eval-Strong: Evaluating and Eliciting Lateral Thinking of LLMs with Situation Puzzles,University of Adelaide
+Qiming ZHANG,2019,NeurIPS,Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation,University of Sydney
+Qing Wang,2023,ICLR,$\mathscr{N}$-WL: A New Hierarchy of Expressivity for Graph Neural Networks,Australian National University
+Qing Zhong,2024,NeurIPS,OnlineTAS: An Online Baseline for Temporal Action Segmentation,University of Adelaide
+Qinyu Zhao,2024,ICLR,Towards Optimal Feature-Shaping Methods for Out-of-Distribution Detection,Australian National University
+Qinyu Zhao,2025,ICML,Can We Predict Performance of Large Models across Vision-Language Tasks?,Australian National University
+Qiongkai Xu,2023,ICLR,Humanly Certifying Superhuman Classifiers,University of Melbourne
+Quang-Duy Tran,2025,ICML,Identifying Causal Direction via Variational Bayesian Compression,Deakin University
+Quoc Phong Nguyen,2024,NeurIPS,Active Set Ordering,Deakin University
+Quoc Viet Le,2005,ICML,Heteroscedastic Gaussian process regression,Australian National University
+Quoc Viet Le,2006,ICML,Simpler knowledge-based support vector machines,Australian National University; NICTA
+Quoc Viet Vo,2024,ICLR,BRUSLEATTACK: A QUERY-EFFICIENT SCORE- BASED BLACK-BOX SPARSE ADVERSARIAL ATTACK,University of Adelaide
+Rafael Oliveira,2022,NeurIPS,Batch Bayesian optimisation via density-ratio estimation with guarantees,University of Sydney
+Rafael Oliveira,2024,NeurIPS,Bayesian Adaptive Calibration and Optimal Design,CSIRO (Data61)
+Rafael Oliveira,2025,NeurIPS,Thompson Sampling in Function Spaces via Neural Operators,CSIRO (Data61)
+Ransalu Senanayake,2016,NeurIPS,Spatio-Temporal Hilbert Maps for Continuous Occupancy Representation in Dynamic Environments,University of Sydney
+Raymond Y.K. Lau,2003,ICML,A Similarity-Based Learning Approach for Adaptive Negotiations,Queensland University of Technology
+Richard Coggins,1993,NeurIPS,WATTLE: A Trainable Gain Analogue VLSI Neural Network,University of Sydney
+Richard Coggins,1994,NeurIPS,ICEG Morphology Classification using an Analogue VLSI Neural Network,University of Sydney
+Richard Nock,2015,ICML,"Rademacher Observations, Private Data, and Boosting",Australian National University; NICTA
+Richard Nock,2016,ICML,k-variates++: more pluses in the k-means++,Australian National University; CSIRO (Data61)
+Richard Nock,2016,NeurIPS,A scaled Bregman theorem with applications,University of Sydney; Australian National University; CSIRO (Data61)
+Richard Nock,2016,NeurIPS,On Regularizing Rademacher Observation Losses,University of Sydney; Australian National University; CSIRO (Data61)
+Richard Nock,2017,NeurIPS,f-GANs in an Information Geometric Nutshell,University of Sydney; Australian National University; CSIRO (Data61)
+Richard Nock,2019,ICML,Lossless or Quantized Boosting with Integer Arithmetic,University of Sydney; Australian National University; CSIRO (Data61)
+Richard Nock,2020,ICML,Supervised learning: no loss no cry,Australian National University; CSIRO (Data61)
+Rixon Crane,2019,NeurIPS,DINGO: Distributed Newton-Type Method for Gradient-Norm Optimization,University of Queensland
+Rixon Crane,2020,ICML,DINO: Distributed Newton-Type Optimization Method,University of Queensland
+Robert C. Williamson,1991,NeurIPS,"Splines, Rational Functions and Neural Networks",Australian National University
+Robert Salomone,2020,ICML,Spectral Subsampling MCMC for Stationary Time Series,University of New South Wales
+Robert Williamson,2019,ICML,Fairness risk measures,Australian National University
+Rong Wang,2023,NeurIPS,DeepSimHO: Stable Pose Estimation for Hand-Object Interaction via Physics Simulation,Australian National University
+Rui (Ray) Zhang,2019,NeurIPS,McDiarmid-Type Inequalities for Graph-Dependent Variables and Stability Bounds,Monash University
+Rui Zhang,2020,NeurIPS,Quantile Propagation for Wasserstein-Approximate Gaussian Processes,Australian National University; CSIRO (Data61)
+Ruigang Wang,2023,ICML,Direct Parameterization of Lipschitz-Bounded Deep Networks,University of Sydney
+Ruigang Wang,2024,ICML,"Monotone, Bi-Lipschitz, and Polyak-Łojasiewicz Networks",University of Sydney
+Ruijiang Dong,2023,ICML,Diversity-enhancing Generative Network for Few-shot Hypothesis Adaptation,University of Melbourne
+Ruikai Cui,2024,NeurIPS,LAM3D: Large Image-Point Clouds Alignment Model for 3D Reconstruction from Single Image,Australian National University
+Ruilin Tong,2025,NeurIPS,Model Inversion with Layer-Specific Modeling and Alignment for Data-Free Continual Learning,University of New South Wales
+Runqi Lin,2023,NeurIPS,Eliminating Catastrophic Overfitting Via Abnormal Adversarial Examples Regularization,University of Sydney
+Runqi Lin,2024,ICLR,"On the Over-Memorization During Natural, Robust and Catastrophic Overfitting",University of Sydney
+Runqi Lin,2024,ICML,Layer-Aware Analysis of Catastrophic Overfitting: Revealing the Pseudo-Robust Shortcut Dependency,University of Sydney
+Ruo-Jing Dong,2025,ICML,A Lens into Interpretable Transformer Mistakes via Semantic Dependency,University of Sydney
+Russell Tsuchida,2018,ICML,Invariance of Weight Distributions in Rectified MLPs,University of Queensland
+Russell Tsuchida,2022,ICLR,Declarative nets that are equilibrium models,CSIRO (Data61)
+Russell Tsuchida,2023,NeurIPS,Squared Neural Families: A New Class of Tractable Density Models,CSIRO (Data61)
+Russell Tsuchida,2025,NeurIPS,Squared families are useful conjugate priors,Monash University
+Ruyi Zha,2024,NeurIPS,R$^2$-Gaussian: Rectifying Radiative Gaussian Splatting for Tomographic Reconstruction,Australian National University
+Ryan Thompson,2023,NeurIPS,The Contextual Lasso: Sparse Linear Models via Deep Neural Networks,University of New South Wales
+Ryan Thompson,2025,NeurIPS,ProDAG: Projected Variational Inference for Directed Acyclic Graphs,University of Technology Sydney
+S. V. N. Vishwanathan,2006,ICML,Accelerated training of conditional random fields with stochastic gradient methods,Australian National University; NICTA
+S.V.N. Vishwanathan,2004,NeurIPS,Binet-Cauchy Kernels,NICTA
+S.V.N. Vishwanathan,2006,NeurIPS,Fast Computation of Graph Kernels,NICTA
+Saman Forouzandeh,2025,ICML,SHARP-Distill: A 68× Faster Recommender System with Hypergraph Neural Networks and Language Models,RMIT University
+Sameera Ramasinghe,2021,ICLR,Conditional Generative Modeling via Learning the Latent Space,Australian National University
+Sameera Ramasinghe,2021,NeurIPS,Rethinking conditional GAN training: An approach using geometrically structured latent manifolds,Australian National University
+Samuel Yang-Zhao,2022,NeurIPS,A Direct Approximation of AIXI Using Logical State Abstractions,Australian National University
+Sandika Biswas,2024,NeurIPS,TFS-NeRF: Template-Free NeRF for Semantic 3D Reconstruction of Dynamic Scene,Monash University
+Santu Rana,2017,ICML,High Dimensional Bayesian Optimization with Elastic Gaussian Process,Deakin University
+Saurav Jha,2023,NeurIPS,NPCL: Neural Processes for Uncertainty-Aware Continual Learning,University of New South Wales
+Sean Lamont,2025,NeurIPS,3D-Prover: Diversity Driven Theorem Proving With Determinantal Point Processes,Australian National University; DSTO
+Senjian An,2015,ICML,How Can Deep Rectifier Networks Achieve Linear Separability and Preserve Distances?,University of Western Australia
+Shan Zhang,2025,ICML,Primitive Vision: Improving Diagram Understanding in MLLMs,Australian National University
+Shanshan Zhao,2020,NeurIPS,Domain Generalization via Entropy Regularization,University of Sydney
+Shaofei Shen,2024,ICLR,Label-Agnostic Forgetting: A Supervision-Free Unlearning in Deep Models,University of Queensland
+Sheng Wan,2021,NeurIPS,Contrastive Graph Poisson Networks: Semi-Supervised Learning with Extremely Limited Labels,University of Sydney
+Shengchao Chen,2024,NeurIPS,Personalized Adapter for Large Meteorology Model on Devices: Towards Weather Foundation Models,University of Technology Sydney
+Shijie Liu,2025,NeurIPS,Fortifying Time Series: DTW-Certified Robust Anomaly Detection,University of Melbourne
+Shima Rashidi,2020,NeurIPS,Optimal visual search based on a model of target detectability in natural images,University of Melbourne
+Shivapratap Gopakumar,2018,NeurIPS,Algorithmic Assurance: An Active Approach to Algorithmic Testing using Bayesian Optimisation,Deakin University
+Shiye Lei,2024,NeurIPS,Offline Behavior Distillation,University of Sydney
+Shouheng Li,2023,ICML,Local Vertex Colouring Graph Neural Networks,CSIRO (Data61)
+Shu Tew,2023,NeurIPS,Bayes beats Cross Validation: Efficient and Accurate Ridge Regression via Expectation Maximization,Monash University
+Shuai Zhao,2024,ICLR,Test-Time Adaptation with CLIP Reward for Zero-Shot Generalization in Vision-Language Models,University of Technology Sydney
+Shuang Ao,2021,NeurIPS,CO-PILOT: COllaborative Planning and reInforcement Learning On sub-Task curriculum,University of Technology Sydney
+Shuo Yang,2021,ICLR,Free Lunch for Few-shot Learning: Distribution Calibration,University of Technology Sydney
+Shuo Yang,2022,ICLR,Objects in Semantic Topology,University of Technology Sydney
+Shuo Yang,2023,ICLR,Dataset Pruning: Reducing Training Data by Examining Generalization Influence,University of Technology Sydney
+Shuyang Sun,2018,NeurIPS,"FishNet: A Versatile Backbone for Image, Region, and Pixel Level Prediction",University of Sydney
+Sichao Li,2024,ICLR,Exploring the cloud of feature interaction scores in a Rashomon set,Australian National University
+Simone Romano,2014,ICML,Standardized Mutual Information for Clustering Comparisons: One Step Further in Adjustment for Chance,University of Melbourne
+Sishun Liu,2025,NeurIPS,Addressing Mark Imbalance in Integration-free Marked Temporal Point Processes,RMIT University
+Siyi Hu,2021,ICLR,UPDeT: Universal Multi-agent RL via Policy Decoupling with Transformers,Monash University
+Siyi Hu,2022,ICML,Policy Diagnosis via Measuring Role Diversity in Cooperative Multi-agent RL,Monash University; University of Technology Sydney
+Siyu Xu,2025,NeurIPS,VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching,University of Sydney
+Siyu Zhou,2025,NeurIPS,WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents,University of Technology Sydney
+Songhua Wu,2021,ICML,Class2Simi: A Noise Reduction Perspective on Learning with Noisy Labels,University of Sydney
+Souhaib Ben Taieb,2017,ICML,Coherent Probabilistic Forecasts for Hierarchical Time Series,Monash University
+Sreevardhan Sirigiri,2025,NeurIPS,Diversifying Parallel Ergodic Search: A Signature Kernel Evolution Strategy,University of Sydney
+Stefan O'Toole,2021,NeurIPS,Width-based Lookaheads with Learnt Base Policies and Heuristics Over the Atari-2600 Benchmark,University of Melbourne
+Stephen Y. Zhang,2025,NeurIPS,Learning non-equilibrium diffusions with Schrödinger bridges: from exactly solvable to simulation-free,University of Melbourne
+Steve Lawrence,1995,NeurIPS,The Gamma MLP for Speech Phoneme Recognition,University of Queensland
+Sunil Gupta,2013,ICML,Factorial Multi-Task Learning : A Bayesian Nonparametric Approach,Deakin University
+Suqin Yuan,2024,ICLR,Early Stopping Against Label Noise Without Validation Data,University of Sydney
+Suqin Yuan,2025,NeurIPS,Enhancing Sample Selection Against Label Noise by Cutting Mislabeled Easy Examples,University of Sydney
+Tam Ngoc-Bang Nguyen,2024,NeurIPS,Slack-Free Spiking Neural Network Formulation for Hypergraph Minimum Vertex Cover,University of Adelaide
+Tan Nguyen,2013,ICML,Algorithms for Direct 0–1 Loss Optimization in Binary Classification,Queensland University of Technology
+Tao Huang,2023,ICLR,Masked Distillation with Receptive Tokens,University of Sydney
+Tao Huang,2023,NeurIPS,Knowledge Diffusion for Distillation,University of Sydney
+Tao Shen,2023,ICLR,LexMAE: Lexicon-Bottlenecked Pretraining for Large-Scale Retrieval,University of Technology Sydney
+Tao Wang,2007,NeurIPS,Stable Dual Dynamic Programming,Australian National University
+Tat-jun Chin,2009,NeurIPS,The Ordered Residual Kernel for Robust Motion Subspace Clustering,University of Adelaide; University of South Australia
+Thang D Bui,2025,NeurIPS,Sparse Gaussian Processes: Structured Approximations and Power-EP Revisited,Australian National University
+Thomas Quinn,2020,ICML,DeepCoDA: personalized interpretability for compositional health data,Deakin University
+Tien Vu Nguyen,2014,ICML,Bayesian Nonparametric Multilevel Clustering with Group-Level Contexts,Deakin University
+Tingting Qiao,2019,NeurIPS,"Learn, Imagine and Create: Text-to-Image Generation from Prior Knowledge",University of Sydney
+Toan Tran,2017,NeurIPS,A Bayesian Data Augmentation Approach for Learning Deep Models,University of Adelaide
+Toan Tran,2019,ICML,Bayesian Generative Active Deep Learning,University of Adelaide
+Tom Blau,2022,ICML,Optimizing Sequential Experimental Design with Deep Reinforcement Learning,CSIRO (Data61)
+Tom Coleman,2008,ICML,Spectral clustering with inconsistent advice,University of Melbourne
+Tong Zhang,2019,ICML,Neural Collaborative Subspace Clustering,Australian National University
+Tongliang Liu,2017,ICML,Algorithmic Stability and Hypothesis Complexity,University of Sydney
+Tor Lattimore,2013,ICML,The Sample-Complexity of General Reinforcement Learning,Australian National University
+Tran T. Truyen,2008,NeurIPS,Hierarchical Semi-Markov Conditional Random Fields for Recursive Sequential Data,Curtin University
+Trong Dinh Thac Do,2018,NeurIPS,Gamma-Poisson Dynamic Matrix Factorization Embedded with Metadata Influence,University of Technology Sydney
+Trung Le,2016,NeurIPS,Dual Space Gradient Descent for Online Learning,Deakin University
+Trung Le,2021,ICML,LAMDA: Label Matching Deep Domain Adaptation,Monash University
+Trung Nguyen,2014,ICML,Fast Allocation of Gaussian Process Experts,Australian National University; NICTA
+Trung T. Pham,2011,NeurIPS,Simultaneous Sampling and Multi-Structure Fitting with Adaptive Reversible Jump MCMC,University of Adelaide; University of South Australia
+Trung V. Nguyen,2014,NeurIPS,Automated Variational Inference for Gaussian Process Models,Australian National University; NICTA
+Truyen Tran,2013,ICML,Thurstonian Boltzmann Machines: Learning from Multiple Inequalities,Deakin University; Curtin University
+Tu Nguyen,2017,NeurIPS,Dual Discriminator Generative Adversarial Nets,Deakin University
+Vaishnav Potlapalli,2023,NeurIPS,PromptIR: Prompting for All-in-One Image Restoration,Australian National University
+Van-Anh Nguyen,2023,NeurIPS,Flat Seeking Bayesian Neural Networks,Monash University
+Van-Anh Nguyen,2023,NeurIPS,Optimal Transport Model Distributional Robustness,Monash University
+Van-Anh Nguyen,2025,NeurIPS,Geometry-Aware Collaborative Multi-Solutions Optimizer for Model Fine-Tuning with Parameter Efficiency,Monash University
+Viet Huynh,2020,NeurIPS,OTLDA: A Geometry-aware Optimal Transport Approach for Topic Modeling,Monash University
+Viet Vo,2022,ICLR,QUERY EFFICIENT DECISION BASED SPARSE ATTACKS AGAINST BLACK-BOX DEEP LEARNING MODELS,University of Adelaide
+Viktoria Schram,2025,NeurIPS,Zero-Shot Performance Prediction for Probabilistic Scaling Laws,University of Melbourne
+Vladimir Nikulin,2011,ICML,Unsupervised dimensionality reduction via gradient-based matrix factorization with two adaptive learning rates,University of Queensland
+Vu Nguyen,2021,ICML,Optimal Transport Kernels for Sequential and Parallel Neural Architecture Search,Amazon (Adelaide)
+Vy Vo,2023,ICLR,An Additive Instance-Wise Approach to Multi-class Model Interpretation,Monash University
+Vy Vo,2024,ICML,Optimal Transport for Structure Learning Under Missing Data,Monash University
+Vy Vo,2024,ICML,Parameter Estimation in DAGs from Incomplete Data via Optimal Transport,Monash University
+W. O. K. Asiri Suranga Wijesinghe,2019,NeurIPS,DFNets: Spectral CNNs for Graphs with Feedback-Looped Filters,Australian National University
+Wei Duan,2025,NeurIPS,Bayesian Ego-graph inference for Networked Multi-Agent Reinforcement Learning,University of Technology Sydney
+Wei Feng,2025,NeurIPS,Generalized Category Discovery under Domain Shift: A Frequency Domain Perspective,Monash University
+Wei Huang,2025,NeurIPS,Towards Unsupervised Training of Matching-based Graph Edit Distance Solver via Preference-aware GAN,University of New South Wales
+Wei Mao,2022,NeurIPS,Contact-aware Human Motion Forecasting,Australian National University
+Wei Mao,2024,ICLR,Neural SDF Flow for 3D Reconstruction of Dynamic Scenes,Australian National University
+Wei Tan,2021,NeurIPS,Diversity Enhanced Active Learning with Strictly Proper Scoring Rules,Monash University
+Weian Mao,2024,ICLR,De novo Protein Design Using Geometric Vector Field Networks,University of Adelaide
+Weijian Deng,2021,ICML,What Does Rotation Prediction Tell Us about Classifier Accuracy under Varying Testing Environments?,Australian National University
+Weijian Deng,2022,NeurIPS,On the Strong Correlation Between Model Invariance and Generalization,Australian National University
+Weijian Deng,2023,ICML,Confidence and Dispersity Speak: Characterizing Prediction Matrix for Unsupervised Accuracy Estimation,Australian National University
+Weijie Tu,2023,NeurIPS,A Closer Look at the Robustness of Contrastive Language-Image Pre-Training (CLIP),Australian National University
+Weijie Tu,2024,ICML,An Empirical Study Into What Matters for Calibrating Vision-Language Models,Australian National University
+Weijie Tu,2025,ICML,Ranked from Within: Ranking Large Multimodal Models Without Labels,Australian National University
+Weiming Zhi,2022,ICML,Learning Efficient and Robust Ordinary Differential Equations via Invertible Neural Networks,University of Sydney
+Weiwei Liu,2015,NeurIPS,On the Optimality of Classifier Chain for Multi-label Classification,University of Technology Sydney
+Weiwei Liu,2017,NeurIPS,Sparse Embedded $k$-Means Clustering,University of Technology Sydney; University of New South Wales
+Wenbo Zhang,2025,NeurIPS,Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation,University of Adelaide
+Wenguan Wang,2023,ICLR,Visual Recognition with Deep Nearest Centroids,University of Technology Sydney
+Wenhao Wang,2023,NeurIPS,TransHP: Image Classification with Hierarchical Prompting,University of Technology Sydney
+Wenhao Wang,2024,NeurIPS,Image Copy Detection for Diffusion Models,University of Technology Sydney
+Wenhao Wang,2025,ICML,Origin Identification for Text-Guided Image-to-Image Diffusion Models,University of Technology Sydney
+Wenjie Wang,2024,ICML,Optimal Kernel Choice for Score Function-based Causal Discovery,University of Melbourne
+Wenjie Wang,2025,NeurIPS,Practical Kernel Selection for Kernel-based Conditional Independence Test,University of Melbourne
+Wenqin Liu,2025,ICML,MissScore: High-Order Score Estimation in the Presence of Missing Data,University of Melbourne
+Wensi Tang,2022,ICLR,Omni-Scale CNNs: a simple and effective kernel size configuration for time series classification,University of Technology Sydney
+Wilson Ye Chen,2018,ICML,Stein Points,University of Technology Sydney
+Wouter M. Koolen,2013,NeurIPS,The Pareto Regret Frontier,Queensland University of Technology
+Wouter M. Koolen,2014,NeurIPS,Efficient Minimax Strategies for Square Loss Games,Queensland University of Technology
+Wouter M. Koolen,2014,NeurIPS,Learning the Learning Rate for Prediction with Expert Advice,Queensland University of Technology
+Xi Ding,2025,NeurIPS,Graph Your Own Prompt,Australian National University; Griffith University
+Xi Li,2013,ICML,Learning Hash Functions Using Column Generation,University of Adelaide
+Xianghang Liu,2012,NeurIPS,Learning as MAP Inference in Discrete Graphical Models,University of New South Wales; NICTA
+Xianghang Liu,2014,NeurIPS,Projecting Markov Random Field Parameters for Fast Mixing,University of New South Wales; NICTA
+Xiaobo Xia,2019,NeurIPS,Are Anchor Points Really Indispensable in Label-Noise Learning?,University of Sydney
+Xiaobo Xia,2020,NeurIPS,Part-dependent Label Noise: Towards Instance-dependent Label Noise,University of Sydney
+Xiaobo Xia,2021,ICLR,Robust early-learning: Hindering the memorization of noisy labels,University of Sydney
+Xiaobo Xia,2022,ICLR,Sample Selection with Uncertainty of Losses for Learning with Noisy Labels,University of Sydney
+Xiaobo Xia,2022,NeurIPS,Pluralistic Image Completion with Gaussian Mixture Models,University of Sydney
+Xiaobo Xia,2023,ICLR,Moderate Coreset: A Universal Method of Data Selection for Real-world Data-efficient Deep Learning,University of Sydney
+Xiaobo Xia,2024,ICML,Refined Coreset Selection: Towards Minimal Coreset Size under Model Performance Constraints,University of Sydney
+Xiaohuan Pei,2024,ICLR,Neural Architecture Retrieval,University of Sydney
+Xiaojie Wang,2018,NeurIPS,KDGAN: Knowledge Distillation with Generative Adversarial Networks,University of Melbourne
+Xiaojie Wang,2019,ICML,Doubly Robust Joint Learning for Recommendation on Data Missing Not at Random,University of Melbourne
+Xiaojing Du,2025,ICML,Telling Peer Direct Effects from Indirect Effects in Observational Network Data,University of South Australia
+Xiaojun Chang,2015,ICML,Complex Event Detection using Semantic Saliency and Nearly-Isotonic SVM,University of Technology Sydney
+Xiaoxiao Sun,2023,NeurIPS,Privacy Assessment on Reconstructed Images: Are Existing Evaluation Metrics Faithful to Human Perception?,Australian National University
+Xiaoxiao Sun,2024,ICLR,Alice Benchmarks: Connecting Real World Re-Identification with the Synthetic,Australian National University
+Xiaoxiao Sun,2024,ICLR,CIFAR-10-Warehouse: Broad and More Realistic Testbeds in Model Generalization Analysis,Australian National University
+Xiaoyan Feng,2025,ICML,BiMark: Unbiased Multilayer Watermarking for Large Language Models,Griffith University
+Xiaoyu Yang,2025,ICML,One Leaf Reveals the Season: Occlusion-Based Contrastive Learning with Semantic-Aware Views for Efficient Visual Representation,University of Technology Sydney
+Xiaoyu Yang,2025,NeurIPS,Walking the Tightrope: Autonomous Disentangling Beneficial and Detrimental Drifts in Non-Stationary Custom-Tuning,University of Technology Sydney
+Xiaoyu Yue,2025,NeurIPS,Understand Before You Generate: Self-Guided Training for Autoregressive Image Generation,University of Sydney
+Xin Zheng,2023,NeurIPS,GNNEvaluator: Evaluating GNN Performance On Unseen Graphs Without Labels,Monash University
+Xin Zheng,2023,NeurIPS,Structure-free Graph Condensation: From Large-scale Graphs to Condensed Graph-free Data,Monash University
+Xin Zheng,2024,ICLR,Online GNN Evaluation Under Test-time Graph Distribution Shifts,Monash University
+Xin Zheng,2025,ICML,Test-Time Graph Neural Dataset Search With Generative Projection,Griffith University
+Xingbo Du,2025,NeurIPS,Train on Pins and Test on Obstacles for Rectilinear Steiner Minimum Tree,University of New South Wales
+Xingjun Ma,2018,ICML,Dimensionality-Driven Learning with Noisy Labels,University of Melbourne
+Xingjun Ma,2020,ICML,Normalized Loss Functions for Deep Learning with Noisy Labels,University of Melbourne
+Xingrui Yu,2019,ICML,How does Disagreement Help Generalization against Label Corruption?,University of Technology Sydney
+Xingrui Yu,2020,ICML,Intrinsic Reward Driven Imitation Learning via Generative Model,University of Technology Sydney
+Xinhua Zhang,2006,NeurIPS,Hyperparameter Learning for Graph Based Semi-supervised Learning Algorithms,Australian National University; NICTA
+Xinhua Zhang,2007,ICML,Conditional random fields for multi-agent reinforcement learning,Australian National University
+Xinhua Zhang,2008,NeurIPS,Kernel Measures of Independence for non-iid Data,Australian National University; NICTA
+Xinhua Zhang,2013,NeurIPS,Learning with Invariance via Linear Functionals on Reproducing Kernel Hilbert Space,Australian National University; NICTA
+Xinhua Zhang,2013,NeurIPS,Polar Operators for Structured Sparse Estimation,Australian National University; NICTA
+Xinlei Niu,2024,ICML,Latent Optimal Paths by Gumbel Propagation for Variational Bayesian Dynamic Programming,Australian National University
+Xinlei Wang,2024,NeurIPS,From News to Forecast: Integrating Event Analysis in LLM-Based Time Series Forecasting with Reflection,University of Sydney
+Xinlong Wang,2020,NeurIPS,SOLOv2: Dynamic and Fast Instance Segmentation,University of Adelaide
+Xinqi Zhu,2021,ICML,Commutative Lie Group VAE for Disentanglement Learning,University of Sydney
+Xinyu Li,2025,NeurIPS,Towards Accurate Time Series Forecasting via Implicit Decoding,University of Melbourne
+Xiu Su,2021,ICLR,Locally Free Weight Sharing for Network Width Search,University of Sydney
+Xiu Su,2021,ICML,K-shot NAS: Learnable Weight-Sharing for NAS with K-shot Supernets,University of Sydney
+Xiu-Chuan Li,2024,ICLR,Causal Structure Recovery with Latent Variables under Milder Distributional and Graphical Assumptions,University of Sydney
+Xiuwen Gong,2021,NeurIPS,Understanding Partial Multi-Label Learning via Mutual Information,University of Sydney
+Xiuwen Gong,2022,ICML,Partial Label Learning via Label Influence Function,University of Sydney
+Xiuwen Gong,2024,ICML,Does Label Smoothing Help Deep Partial Label Learning?,University of Technology Sydney
+Xiyu Wang,2024,ICML,Bridging Data Gaps in Diffusion Models with Adversarial Noise-Based Transfer Learning,University of Sydney
+Xuanli He,2022,NeurIPS,CATER: Intellectual Property Protection on Text Generation APIs via Conditional Watermarks,Monash University
+Xuanyi Dong,2019,NeurIPS,Network Pruning via Transformable Architecture Search,University of Technology Sydney
+Xudong Han,2023,ICLR,Everybody Needs Good Neighbours: An Unsupervised Locality-based Method for Bias Mitigation,University of Melbourne
+Xuebin Zheng,2021,ICML,How Framelets Enhance Graph Neural Networks,University of Sydney
+Xuefeng Li,2021,ICML,Provably End-to-end Label-noise Learning without Anchor Points,University of New South Wales
+Xuelian Cheng,2020,NeurIPS,Hierarchical Neural Architecture Search for Deep Stereo Matching,Monash University
+Xueqi Ma,2025,NeurIPS,Cognitive Mirrors: Exploring the Diverse Functional Roles of Attention Heads in LLM Reasoning,University of Melbourne
+Xueqian Li,2021,NeurIPS,Neural Scene Flow Prior,University of Adelaide
+Xuesong Wang,2025,ICML,Rényi Neural Processes,CSIRO (Data61)
+Xuhui Fan,2018,NeurIPS,Rectangular Bounding Process,University of New South Wales
+Xuhui Fan,2019,NeurIPS,Scalable Deep Generative Relational Model with High-Order Node Dependence,University of New South Wales
+Xuhui Fan,2021,ICML,Poisson-Randomised DirBN: Large Mutation is Needed in Dirichlet Belief Networks,University of New South Wales
+Xuhui Fan,2021,NeurIPS,Continuous-time edge modelling using non-parametric point processes,University of New South Wales
+Xuhui Fan,2023,ICML,Free-Form Variational Inference for Gaussian Process State-Space Models,University of Newcastle
+Xuwei Xu,2025,ICML,RePaViT: Scalable Vision Transformer Acceleration via Structural Reparameterization on Feedforward Network Layers,University of Queensland
+YIXUAN ZHANG,2023,NeurIPS,Integration-free Training for Spatio-temporal Multimodal Covariate Deep Kernel Point Processes,University of Technology Sydney
+YIZHEN ZHENG,2022,NeurIPS,Rethinking and Scaling Up Graph Contrastive Learning: An Extremely Efficient Approach with Group Discrimination,Monash University
+YIZHEN ZHENG,2023,ICML,Finding the Missing-half: Graph Complementary Learning for Homophily-prone and Heterophily-prone Graphs,Monash University
+YU HAO,2021,NeurIPS,KS-GNN: Keywords Search over Incomplete Graphs via Graphs Neural Network,University of New South Wales
+Yadan Luo,2020,ICML,Progressive Graph Learning for Open-Set Domain Adaptation,University of Queensland
+Yadan Luo,2023,ICLR,Exploring Active 3D Object Detection from a Generalization Perspective,University of Queensland
+Yameng Peng,2024,ICLR,SWAP-NAS: Sample-Wise Activation Patterns for Ultra-fast NAS,RMIT University
+Yan Sun,2023,ICLR,"FedSpeed: Larger Local Interval, Less Communication Round, and Higher Generalization Accuracy",University of Sydney
+Yan Sun,2023,ICML,Dynamic Regularized Sharpness Aware Minimization in Federated Learning: Approaching Global Consistency and Smooth Landscape,University of Sydney
+Yan Sun,2023,NeurIPS,Understanding How Consistency Works in Federated Learning via Stage-wise Relaxed Initialization,University of Sydney
+Yan Sun,2024,NeurIPS,A-FedPD: Aligning Dual-Drift is All Federated Primal-Dual Learning Needs,University of Sydney
+Yan Sun,2026,ICLR,Convergent Differential Privacy Analysis for General Federated Learning,University of Sydney
+Yang Chen,2025,NeurIPS,Trust Region Reward Optimization and Proximal Inverse Reward Optimization Algorithm,University of New South Wales
+Yang Qian,2024,NeurIPS,MG-Net: Learn to Customize QAOA with Circuit Depth Awareness,University of Sydney
+Yang Yang,2024,ICLR,Bounding Box Stability against Feature Dropout Reflects Detector Generalization across Environments,Australian National University
+Yanpeng Ye,2024,NeurIPS,Construction and Application of Materials Knowledge Graph in Multidisciplinary Materials Science via Large Language Model,University of New South Wales
+Yanxi Li,2020,ICML,Neural Architecture Search in A Proxy Validation Loss Landscape,University of Sydney
+Yanxi Li,2020,NeurIPS,Adapting Neural Architectures Between Domains,University of Sydney
+Yanxi Li,2021,NeurIPS,Neural Architecture Dilation for Adversarial Robustness,University of Sydney
+Yanxi Li,2022,ICML,Spatial-Channel Token Distillation for Vision MLPs,University of Sydney
+Yanxiang Ma,2023,NeurIPS,Adversarial Robustness through Random Weight Sampling,University of Sydney
+Yanxiang Ma,2025,ICML,Adversarial Robustness via Deformable Convolution with Stochasticity,University of Sydney
+Yanyuan Qiao,2025,NeurIPS,NavBench: Probing Multimodal Large Language Models for Embodied Navigation,University of Adelaide
+Yao Ni,2023,NeurIPS,NICE: NoIse-modulated Consistency rEgularization for Data-Efficient GANs,Australian National University
+Yasin Abbasi Yadkori,2013,NeurIPS,Online Learning in Markov Decision Processes with Adversarially Chosen Transition Probability Distributions,Queensland University of Technology
+Yasin Abbasi-Yadkori,2014,ICML,Tracking Adversarial Targets,Queensland University of Technology
+Yasin Abbasi-Yadkori,2015,ICML,Large-Scale Markov Decision Problems with KL Control Cost and its Application to Crowdsourcing,Queensland University of Technology
+Yevgeny Seldin,2014,ICML,One Practical Algorithm for Both Stochastic and Adversarial Bandits,Queensland University of Technology
+Yevgeny Seldin,2014,ICML,Prediction with Limited Advice and Multiarmed Bandits with Paid Observations,Queensland University of Technology
+Yexiong Lin,2023,NeurIPS,CS-Isolate: Extracting Hard Confident Examples by Content and Style Isolation,University of Sydney
+Yexiong Lin,2024,NeurIPS,Learning the Latent Causal Structure for Modeling Label Noise,University of Sydney
+Yi Wang,2015,ICML,Metadata Dependent Mondrian Processes,University of New South Wales; NICTA
+Yichao Cai,2025,NeurIPS,On the Value of Cross-Modal Misalignment in Multimodal Representation Learning,University of Adelaide
+Yicong Hong,2020,NeurIPS,Language and Visual Entity Relationship Graph for Agent Navigation,Australian National University
+Yididiya Y. Nadew,2024,ICML,Conditionally-Conjugate Gaussian Process Factor Analysis for Spike Count Data via Data Augmentation,Macquarie University
+Yijun Yang,2022,ICLR,Pareto Policy Pool for Model-based Offline Reinforcement Learning,University of Technology Sydney
+Yijun Yang,2023,ICML,Continual Task Allocation in Meta-Policy Network via Sparse Prompting,University of Technology Sydney
+Ying Yang,2002,ICML,Non-Disjoint Discretization for Naive-Bayes Classifiers,Deakin University
+Yingbin Bai,2021,NeurIPS,Understanding and Improving Early Stopping for Learning with Noisy Labels,University of Sydney
+Yingbin Bai,2022,NeurIPS,RSA: Reducing Semantic Shift from Aggressive Augmentations for Self-supervised Learning,University of Sydney
+Yingbin Bai,2023,NeurIPS,Subclass-Dominant Label Noise: A Counterexample for the Success of Early Stopping,University of Sydney
+Yiqun Duan,2023,NeurIPS,DeWave: Discrete Encoding of EEG Waves for EEG to Text Translation,University of Technology Sydney
+Yixin Liu,2023,NeurIPS,Towards Self-Interpretable Graph-Level Anomaly Detection,Monash University
+Yixin Liu,2024,NeurIPS,ARC: A Generalist Graph Anomaly Detector with In-Context Learning,Monash University
+Yongbo Chen,2023,NeurIPS,POMDP Planning for Object Search in Partially Unknown Environment,Australian National University
+Yongcheng Jing,2024,NeurIPS,Deep Graph Mating,University of Sydney
+Youjian Zhang,2020,NeurIPS,Video Frame Interpolation without Temporal Priors,University of Sydney
+Young Lee,2016,ICML,Hawkes Processes with Stochastic Excitations,NICTA; CSIRO (Data61)
+Yu Ding,2022,NeurIPS,Domain Generalization by Learning and Removing Domain-specific Features,University of Wollongong
+Yu Guang Wang,2020,ICML,Haar Graph Pooling,University of New South Wales
+Yu Lu,2024,NeurIPS,FreeLong: Training-Free Long Video Generation with SpectralBlend Temporal Attention,University of Technology Sydney
+Yu Pan,2025,NeurIPS,What Matters in Data for DPO?,University of Sydney
+Yu Yao,2020,NeurIPS,Dual T: Reducing Estimation Error for Transition Matrix in Label-noise Learning,University of Sydney
+Yu Yao,2021,NeurIPS,Instance-dependent Label-noise Learning under a Structural Causal Model,University of Sydney
+Yu Yao,2022,ICLR,Rethinking Class-Prior Estimation for Positive-Unlabeled Learning,University of Sydney
+Yu Yao,2023,ICML,Which is Better for Learning with Noisy Labels: The Semi-supervised Method or Modeling Label Noise?,University of Sydney
+Yu Yao,2025,NeurIPS,Can Dependencies Induced by LLM-Agent Workflows Be Trusted?,University of Sydney
+Yuan Li,2019,ICML,Exploiting Worker Correlation for Label Aggregation in Crowdsourcing,University of Melbourne
+Yuan Sun,2023,ICLR,Learning to Generate Columns with Application to Vertex Coloring,La Trobe University
+Yuanyuan Wang,2023,NeurIPS,Generator Identification for Linear SDEs with Additive and Multiplicative Noise,University of Melbourne
+Yuanyuan Wang,2024,NeurIPS,Identifiability Analysis of Linear ODE Systems with Hidden Confounders,University of Melbourne
+Yudong Chen,2022,NeurIPS,Improved Feature Distillation via Projector Ensemble,University of Queensland
+Yue Tan,2022,NeurIPS,Federated Learning from Pre-Trained Models: A Contrastive Learning Approach,University of Technology Sydney
+Yue Tan,2023,NeurIPS,Is Heterogeneity Notorious? Taming Heterogeneity to Handle Test-Time Shift in Federated Learning,University of Technology Sydney
+Yue Tan,2025,NeurIPS,Bisecle: Binding and Separation in Continual Learning for Video Language Understanding,University of New South Wales
+Yue Yang,2025,NeurIPS,Feature Unlearning: Theoretical Foundations and Practical Applications with Shuffling,Monash University
+Yuedong Chen,2024,NeurIPS,MVSplat360: Feed-Forward 360 Scene Synthesis from Sparse Views,Monash University
+Yueming LYU,2020,NeurIPS,Subgroup-based Rank-1 Lattice Quasi-Monte Carlo,University of Technology Sydney
+Yufei Xu,2021,NeurIPS,ViTAE: Vision Transformer Advanced by Exploring Intrinsic Inductive Bias,University of Sydney
+Yufei Xu,2022,NeurIPS,ViTPose: Simple Vision Transformer Baselines for Human Pose Estimation,University of Sydney
+Yuhang Liu,2024,ICLR,Identifiable Latent Polynomial Causal Models through the Lens of Change,University of Adelaide
+Yuhao Sun,2025,ICML,Sample-specific Noise Injection for Diffusion-based Adversarial Purification,University of Melbourne
+Yuhao Wu,2024,ICML,Mitigating Label Noise on Graphs via Topological Sample Selection,University of Sydney
+Yuhao Wu,2024,ICML,Unraveling the Impact of Heterophilic Structures on Graph Positive-Unlabeled Learning,University of Sydney
+Yuhong Guo,2008,NeurIPS,Supervised Exponential Family Principal Component Analysis via Convex Optimization,Australian National University
+Yujiao Shi,2019,NeurIPS,Spatial-Aware Feature Aggregation for Image based Cross-View Geo-Localization,Australian National University
+Yunqiu Xu,2020,NeurIPS,Deep Reinforcement Learning with Stacked Hierarchical Attention for Text-based Games,University of Technology Sydney
+Yunzhuang Shen,2024,ICML,Adaptive Stabilization Based on Machine Learning for Column Generation,University of Technology Sydney
+Yuren Mao,2020,ICML,Adaptive Adversarial Multi-task Representation Learning,University of New South Wales
+Zac Cranko,2019,ICML,Boosted Density Estimation Remastered,Australian National University
+Zac Cranko,2019,ICML,Monge blunts Bayes: Hardness Results for Adversarial Training,University of Sydney; Australian National University; CSIRO (Data61)
+Zahra Zamani,2012,NeurIPS,Symbolic Dynamic Programming for Continuous State and Observation POMDPs,Australian National University; NICTA
+Zakaria Mhammedi,2017,ICML,Efficient Orthogonal Parametrisation of Recurrent Neural Networks Using Householder Reflections,University of Melbourne; CSIRO (Data61)
+Zakaria Mhammedi,2018,NeurIPS,"Constant Regret, Generalized Mixability, and Mirror Descent",Australian National University; CSIRO (Data61)
+Zakaria Mhammedi,2019,NeurIPS,PAC-Bayes Un-Expected Bernstein Inequality,Australian National University; CSIRO (Data61)
+Zakaria Mhammedi,2020,NeurIPS,Learning the Linear Quadratic Regulator from Nonlinear Observations,Australian National University; CSIRO (Data61)
+Zakaria Mhammedi,2020,NeurIPS,PAC-Bayesian Bound for the Conditional Value at Risk,Australian National University; CSIRO (Data61)
+Zeyu Zhang,2025,NeurIPS,FlashMo: Geometric Interpolants and Frequency-Aware Sparsity for Scalable Efficient Motion Generation,Australian National University
+Zhangkai Wu,2025,NeurIPS,SCoT: Unifying Consistency Models and Rectified Flows via Straight-Consistent Trajectories,Macquarie University
+Zhaoqing Wang,2023,ICLR,Mosaic Representation Learning for Self-supervised Visual Pre-training,University of Sydney
+Zhen Fang,2021,ICML,Learning Bounds for Open-Set Learning,University of Technology Sydney
+Zhen Zhang,2020,NeurIPS,Factor Graph Neural Networks,University of Adelaide
+Zhen Zhang,2022,NeurIPS,Truncated Matrix Power Iteration for Differentiable DAG Learning,University of Adelaide
+Zhen Zhang,2025,NeurIPS,Solving the Asymmetric Traveling Salesman Problem via Trace-Guided Cost Augmentation,University of Adelaide
+Zhengyang Yu,2024,NeurIPS,DreamSteerer: Enhancing Source Image Conditioned Editability using Personalized Diffusion Models,Australian National University
+Zhibin Li,2020,NeurIPS,Field-wise Learning for Multi-field Categorical Data,University of Technology Sydney
+Zhifang Zhang,2025,NeurIPS,Defending Multimodal Backdoored Models by Repulsive Visual Prompt Tuning,University of Queensland
+Zhijian Zhou,2025,NeurIPS,Anchor-based Maximum Discrepancy for Relative Similarity Testing,University of Melbourne
+Zhijian Zhou,2025,NeurIPS,DUAL: Learning Diverse Kernels for Aggregated Two-sample and Independence Testing,University of Melbourne
+Zhilin Zhao,2023,NeurIPS,R-divergence for Estimating Model-oriented Distribution Discrepancy,University of Technology Sydney
+Zhilin Zhao,2024,NeurIPS,Revealing Distribution Discrepancy by Sampling Transfer in Unlabeled Data,Macquarie University
+Zhiwei Li,2024,ICLR,Federated Recommendation with Additive Personalization,University of Technology Sydney
+Zhixun Chen,2025,NeurIPS,MuRating: A High Quality Data Selecting Approach to Multilingual Large Language Model Pretraining,University of Technology Sydney
+Zhizhen Zhang,2025,NeurIPS,Provable Ordering and Continuity in Vision-Language Pretraining for Generalizable Embodied Agents,University of Queensland
+Zhongxing Xu,2025,NeurIPS,"More Thinking, Less Seeing? Assessing Amplified Hallucination in Multimodal Reasoning Models",Monash University
+Zhuo Cao,2025,NeurIPS,When One Moment Isn't Enough: Multi-Moment Retrieval with Cross-Moment Interactions,University of Queensland
+Zhuo Huang,2023,ICLR,Harnessing Out-Of-Distribution Examples via Augmenting Content and Style,University of Sydney
+Zhuo Huang,2023,NeurIPS,FlatMatch: Bridging Labeled Data and Unlabeled Data with Cross-Sharpness for Semi-Supervised Learning,University of Sydney
+Zhuo Huang,2024,ICML,Machine Vision Therapy: Multimodal Large Language Models Can Enhance Visual Robustness via Denoising In-Context Learning,University of Sydney
+Zhuoqun Huang,2023,NeurIPS,RS-Del: Edit Distance Robustness Certificates for Sequence Classifiers via Randomized Deletion,University of Melbourne
+Zhuoqun Huang,2025,NeurIPS,AdaptDel: Adaptable Deletion Rate Randomized Smoothing for Certified Robustness,University of Melbourne
+Zijing Shi,2023,ICLR,Stay Moral and Explore: Learn to Behave Morally in Text-based Games,University of Technology Sydney
+Ziliang Zhang,2025,NeurIPS,Online Portfolio Selection with ML Predictions,University of Sydney
+Ziming Hong,2024,ICLR,Improving Non-Transferable Representation Learning by Harnessing Content and Style,University of Sydney
+Ziming Hong,2025,ICML,When Data-Free Knowledge Distillation Meets Non-Transferable Teacher: Escaping Out-of-Distribution Trap is All You Need,University of Sydney
+Zinuo Li,2025,NeurIPS,Watch and Listen: Understanding Audio-Visual-Speech Moments with Multimodal LLM,University of Western Australia
+Ziqi Xu,2024,ICLR,Causal Inference with Conditional Front-Door Adjustment and Identifiable Variational Autoencoder,University of South Australia
+Zizheng Pan,2022,NeurIPS,Fast Vision Transformers with HiLo Attention,Monash University
+Zongxin Yang,2021,NeurIPS,Associating Objects with Transformers for Video Object Segmentation,University of Technology Sydney
+Zongxin Yang,2022,NeurIPS,Decoupling Features in Hierarchical Propagation for Video Object Segmentation,University of Technology Sydney
+Zunzhi You,2023,NeurIPS,Beyond Pretrained Features: Noisy Image Modeling Provides Adversarial Defense,University of Sydney
+yiyuan yang,2024,NeurIPS,Dual-Personalizing Adapter for Federated Foundation Models,University of Technology Sydney
